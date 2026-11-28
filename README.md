@@ -1,13 +1,12 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.92
+# Pixel Stadium Soccer: Public Beta 1.5.93
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
 
-**Install in two steps: the base game first, then the newest patch on top.**
+**Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Base game 1.5.85 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.85-beta)**: you only download this once.
-2. **[Newest patch (11 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest)**: currently 1.5.92.
+1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first).
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -15,29 +14,10 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
 ## How to install
 
-The game is installed in two steps: the **base version** (a full download) first, then any **patches** on top. A patch only works on top of its base version, so always install the base first.
-
-### Step 1: install the base version (1.5.85)
-
-1. Download `PixelStadiumSoccer_Beta.zip` from the [1.5.85 release](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.85-beta).
+1. Download `PixelStadiumSoccer_Beta.zip` from the [1.5.93 release](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta).
 2. Unzip it to a folder. Keep `PixelStadiumSoccer_Beta.exe` and `PixelStadiumSoccer_Beta.pck` together.
-3. Run `PixelStadiumSoccer_Beta.exe` once to check it starts. Windows may show a SmartScreen warning because the game is not code-signed. Choose **More info → Run anyway**. The main menu shows `v1.5.85`.
-
-### Step 2: add the newest patch on top
-
-1. Download the patch file from the [latest release](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest), for example `PixelStadiumSoccer_Beta_patch_1.5.92_base_1.5.85.pck`.
-2. Make a folder called `patches` next to `PixelStadiumSoccer_Beta.exe` and put the patch file in it:
-
-   ```
-   PixelStadiumSoccer_Beta/
-   ├── PixelStadiumSoccer_Beta.exe
-   ├── PixelStadiumSoccer_Beta.pck
-   └── patches/
-       └── PixelStadiumSoccer_Beta_patch_1.5.92_base_1.5.85.pck
-   ```
-3. Start the game. The main menu now shows the new version followed by "(patch)", for example `v1.5.92 (patch)`.
-
-Do not unzip or rename the patch, and do not put it next to the `.pck` of the base game: it must be inside `patches`.
+3. Run `PixelStadiumSoccer_Beta.exe`. Windows may show a SmartScreen warning because the game is not code-signed. Choose **More info → Run anyway**. The main menu shows `v1.5.93`.
+4. The main menu asks whether the game may check GitHub for updates. Choose **Check for updates** to get new patches automatically, or **No thanks** to keep the game offline. You can change this later in **Settings → Updates**.
 
 **You need:**
 - Windows 10 or 11, 64-bit
@@ -47,11 +27,55 @@ Do not unzip or rename the patch, and do not put it next to the `.pck` of the ba
 
 ## Updating
 
-- **New patch out?** Download it, put it in the `patches` folder and delete the older patch file. Patches are cumulative: the newest one includes every change since the base version, so you only ever need one.
-- **Already on 1.5.85?** You have the base. Just add the newest patch (step 2).
-- **Still on 1.5.84?** That version cannot load patches. Install the 1.5.85 base once (step 1), then the patch. Your saves are kept, because they live in `%APPDATA%\Poly Football Stadium Edition\`, not in the game folder.
-- **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.85` part of the name must match your full download). The game then simply runs the base version.
-- **A new base version:** now and then a new full download replaces the base. When that happens, this page says so, and older patches stop applying.
+- **With update checks on:** when a new patch is out, the main menu offers it. Choose **Download and install**, then **Restart now**. The game checks the patch's checksum and signature before installing it, and removes the old patch. **Settings → Updates → Check now** looks straight away.
+- **With update checks off:** download the newest patch `.pck` from the [latest release](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest), make a folder called `patches` next to `PixelStadiumSoccer_Beta.exe` and put the patch in it, without unzipping or renaming it:
+
+   ```
+   PixelStadiumSoccer_Beta/
+   ├── PixelStadiumSoccer_Beta.exe
+   ├── PixelStadiumSoccer_Beta.pck
+   └── patches/
+       └── PixelStadiumSoccer_Beta_patch_1.5.94_base_1.5.93.pck
+   ```
+   Restart the game. The main menu shows the version followed by "(patch)". Patches are cumulative, so you only ever need the newest one.
+- **Coming from 1.5.85 (with or without a patch)?** 1.5.93 is a new full download: replace your old game folder with the new one. Your saves are kept, because they live in `%APPDATA%\Poly Football Stadium Edition\`, not in the game folder. Patches made for 1.5.85 no longer apply.
+- **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.93` part of the name must match your full download). The game then simply runs the base version.
+- **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
+- **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.93
+
+**One download, and it keeps itself up to date.** 1.5.93 is a new full download with every patch since 1.5.85 rolled in, so you no longer need the base game plus a patch. On the first start the game asks whether it may check GitHub for new beta patches. Say yes, and when a new patch comes out the main menu offers to download and install it for you, then asks you to restart. You can turn this on or off in Settings > Updates, where there is also a Check now button.
+
+![The first start: the game asks before it ever goes online](screenshots/1.5.93/01_update_question.png)
+
+![A new patch is ready to install](screenshots/1.5.93/02_update_ready.png)
+
+**What it sends, and how it stays safe.** The game asks GitHub for the latest release once per start: one request, with nothing about you or your saves. If you say no, it never goes online at all. A patch is installed only if its size and checksum match what GitHub publishes and its signature matches the key built into the game, so a file that was changed or swapped is refused. The old patch is removed for you.
+
+![Settings > Updates](screenshots/1.5.93/03_update_settings.png)
+
+**Winning the league is news.** Win the title with games to spare and, until now, the only sign was a "Champions!" message in the inbox, with an ordinary match report on top of it. Now the full-time screen carries a champions banner, and the match report's headline and opening are about the title: the score, your points, how many games are left and why nobody can catch you, followed by the usual report.
+
+![The full-time screen on the day the title is won](screenshots/1.5.93/04_full_time.png)
+
+**The supporters celebrate.** Terrace Talk opens with your fans celebrating (and a word from the other side's), the club's fan mood jumps, and the supporters send their own message to your inbox.
+
+![The match report and Terrace Talk](screenshots/1.5.93/05_report.png)
+
+![The supporters' message](screenshots/1.5.93/06_fans.png)
+
+**The papers and the cameras.** Every newspaper leads on the title, and the first question in the post-match interview is about it, with answers in all four tones.
+
+![The newspaper's front page](screenshots/1.5.93/07_paper.png)
+
+![The post-match interview](screenshots/1.5.93/08_interview.png)
+
+**Decided elsewhere, and promotion.** If other results settle it (your draw, a rival's defeat), the inbox report says so once the round is in. Promotion gets the same treatment in divisions that go up.
+
+![Promotion on the full-time screen](screenshots/1.5.93/09_promotion.png)
+
+**Fixed:** the pitch invasion after a title or promotion could start before it was actually won, because rivals who had not played that round were given one game too few. It could also start for promotion in a division nobody leaves upwards.
 
 ## What's new in 1.5.92
 
@@ -248,11 +272,12 @@ Do not unzip or rename the patch, and do not put it next to the `.pck` of the ba
 - Hair shapes show mainly in the outline of the head (ponytails and braids do not hang over the shirt).
 - CPU dribblers mostly use step-overs, and only you can use the flick-up.
 - Saves from this beta may not work in later versions.
+- At 1280×720 the first-start update question pushes the version line below the bottom of the main menu until you answer it.
 
 ## Feedback
 
 - **Bugs and ideas:** please open an [issue](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/issues). Say what you were doing, which club you were managing, and attach a screenshot if you can.
-- **In the game:** the *Beta complete* screen lets you write a note. It is saved on your PC as `beta_feedback.txt`, next to your saves in `%APPDATA%\Poly Football Stadium Edition\`, and you can attach it to an issue. The game never sends anything over the internet.
+- **In the game:** the *Beta complete* screen lets you write a note. It is saved on your PC as `beta_feedback.txt`, next to your saves in `%APPDATA%\Poly Football Stadium Edition\`, and you can attach it to an issue. The game never sends it anywhere. The only time the game goes online is the optional update check (see Updating).
 
 ## Notes
 
