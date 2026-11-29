@@ -1,12 +1,12 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.96
+# Pixel Stadium Soccer: Public Beta 1.5.97
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.96 (0.8 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
+1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.97 (1.2 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -35,13 +35,31 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
    ├── PixelStadiumSoccer_Beta.exe
    ├── PixelStadiumSoccer_Beta.pck
    └── patches/
-       └── PixelStadiumSoccer_Beta_patch_1.5.96_base_1.5.93.pck
+       └── PixelStadiumSoccer_Beta_patch_1.5.97_base_1.5.93.pck
    ```
    Restart the game. The main menu shows the version followed by "(patch)". Patches are cumulative, so you only ever need the newest one.
 - **Coming from 1.5.85 (with or without a patch)?** 1.5.93 is a new full download: replace your old game folder with the new one. Your saves are kept, because they live in `%APPDATA%\Poly Football Stadium Edition\`, not in the game folder. Patches made for 1.5.85 no longer apply.
 - **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.93` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.97
+
+**Your players are paid now.** Until now player wages only limited how much you could offer a new signing; they never came out of the club's money. From this version the whole squad is paid every week (the wage budget still caps new contracts), so a big wage bill costs you all season. Gate money still comes in after every home game, sponsorship and kit money as it arrives, and the board's TV, central and prize money for the season when it ends.
+
+**Club > Finances.** A new page shows the club's balance and this season's result, the weekly wage bill (players and staff), a projection to the end of the season, the transfer budget and the board's mood. Below it: the balance day by day as a chart, a statement by month with every category of income and spending (gate receipts, sponsors, kit sales, TV and central payments, prize money, transfers and loans, player wages, staff wages, the academy, stadium works, the board, scouting, fines), and the latest transactions.
+
+![Club > Finances](screenshots/1.5.97/01_finances.png)
+
+![The statement by month and the latest transactions](screenshots/1.5.97/02_statement.png)
+
+**The board watches the books.** It judges the running costs, everything except transfers and building work. If they outstrip the income over three months, the board writes to you and keeps eight weeks' wages back from your transfer budget until things turn round. A healthy profit pleases it.
+
+**Every penny is accounted for.** Every credit and debit goes into the ledger under its category, and once a day the ledger is checked against the club's money, so the statement always adds up.
+
+**Balanced at every level.** In a simulated season, a mid-table club stays solvent in every division: in the top flight about £19M at the gate and £41M from TV against £4.8M of wages; in the third tier £1.7M at the gate and £3.7M from TV against £0.8M. AI clubs keep the simpler model they always had.
+
+**Older saves** start the ledger from the club's current money on the first day.
 
 ## What's new in 1.5.96
 
