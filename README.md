@@ -1,12 +1,12 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.95
+# Pixel Stadium Soccer: Public Beta 1.5.96
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.95 (0.7 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
+1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.96 (0.8 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -35,13 +35,37 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
    ├── PixelStadiumSoccer_Beta.exe
    ├── PixelStadiumSoccer_Beta.pck
    └── patches/
-       └── PixelStadiumSoccer_Beta_patch_1.5.95_base_1.5.93.pck
+       └── PixelStadiumSoccer_Beta_patch_1.5.96_base_1.5.93.pck
    ```
    Restart the game. The main menu shows the version followed by "(patch)". Patches are cumulative, so you only ever need the newest one.
 - **Coming from 1.5.85 (with or without a patch)?** 1.5.93 is a new full download: replace your old game folder with the new one. Your saves are kept, because they live in `%APPDATA%\Poly Football Stadium Edition\`, not in the game folder. Patches made for 1.5.85 no longer apply.
 - **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.93` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.96
+
+**Team talks.** Before every career match you now go to the dressing room. Pick a tone for the team (calm, encourage, demand more, praise or criticise) and, if you like, have a word with one player. Each starter reacts, shown beside his pixel headshot: fired up, motivated, unmoved, nervous or deflated. Or just kick off without a talk.
+
+![The dressing room before kick-off](screenshots/1.5.96/01_dressing_room.png)
+
+**What makes a good talk.** It depends on the situation and on the player. Underdogs want calming down, favourites want pushing; a big lead earns praise, but praising a team that is losing backfires. Every player has a temperament: fiery players respond to being pushed and even to a rollicking, sensitive ones need support, steady ones barely change. Low morale makes criticism land badly. A word with one player counts for more, either way. Temperaments never change, so you can learn your squad.
+
+**At half-time** the menu offers TEAM TALK first. Pick a tone and a word with one player, then see how they took it.
+
+![The half-time team talk: the players, their temperament and morale](screenshots/1.5.96/02_halftime_choice.png)
+
+![Their reactions, the manager's words and the player's reply](screenshots/1.5.96/03_halftime_reactions.png)
+
+**Small and short-lived.** A good reaction gives a player a small edge in passing, shooting, tackling and stamina (a few per cent), and a bad one a small dip. A pre-match talk fades over the first 25 minutes, a half-time talk over the 25 minutes after the restart. AI managers give their own talks, so a good talk keeps you level and a bad one costs you.
+
+**Touchline shouts.** During a match, press **D-pad up** (key 1) to tell the team to push up, **D-pad down** (key 2) to keep it tight, or **D-pad right** (key 3) to focus. Push up moves the whole team up and squeezes the back line; Keep it tight drops it in; Focus sharpens everyone and lifts anyone a talk upset. Each lasts six minutes, one at a time, with four minutes before the next. AI managers shout too when they are chasing a game or protecting a lead late on.
+
+![A touchline shout](screenshots/1.5.96/04_shout.png)
+
+**Echoed after the match.** The talk goes into the match timeline. If your half-time talk turned the second half around (or it went wrong after the break), the press asks about it in the post-match interview and the supporters have their say on Terrace Talk.
+
+**Older saves** carry on as before: there is nothing to set up.
 
 ## What's new in 1.5.95
 
