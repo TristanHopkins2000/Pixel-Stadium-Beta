@@ -1,12 +1,12 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.93
+# Pixel Stadium Soccer: Public Beta 1.5.94
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first).
+1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.94 (0.3 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -42,6 +42,30 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 - **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.93` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.94
+
+**Players develop every month.** Until now a player changed once a season, by a roll on his age and potential. Playing time, form, training and coaching made no difference. Now every player in the world develops a little at the start of each month. Young players with room to grow improve fastest; from about 30 they start to slow down.
+
+**What makes a player better.** Regular football matters most: in a test of the whole world, young players who start most games improved by 3 points a season, against under 2 for those who rarely play (before, both improved by 2.5), so a loan can be the making of him. Good match ratings help, and so do a hard training week and good coaches; a light week or a rest slows it down. A good fitness coach slows a veteran's decline. Your team focus steers which attributes improve (an attacking week brings on shooting and dribbling, a defending week tackling and marking), and a player's own programme steers it further. Age takes the legs first.
+
+![A player's development on his profile](screenshots/1.5.94/01_player_card.png)
+
+**See it on the player card.** Each profile has a Development section: the overall month by month, how fast he is developing now and, for your own players, what is driving it (room to grow, playing time, ratings, training, coaching, age) and which attributes moved.
+
+**The coaches' monthly report.** At the start of every month your assistant manager sends a development report: who is coming on, a young player who needs games, a veteran feeling his age and the pick of the academy, with a table of everyone who moved. The words do not repeat in a season.
+
+![The coaches' development report](screenshots/1.5.94/02_report.png)
+
+**On the Training page.** A Player development card lists the squad's (and the academy's) biggest movers, how fast each is developing and the coaches' view. The plan's effects now include development too: a hard week speeds it up by 12% and the team focus shows which attributes it brings on.
+
+![The Player development card on the Training page](screenshots/1.5.94/03_training.png)
+
+![A hard week: development +12%, more passing and defending](screenshots/1.5.94/04_training_plan.png)
+
+**A world that stays in balance.** Every club's players develop the same way, with coaches of their club's level. In a five-season test of the whole world (17,000 players) the spread of abilities holds, the best players end up where they did before, and the average ability creeps up less than it did with the old once-a-season roll.
+
+**Older saves** catch up on the months of this season they have already played on the first day, with a "season so far" report.
 
 ## What's new in 1.5.93
 
