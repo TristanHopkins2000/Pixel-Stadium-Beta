@@ -1,12 +1,12 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.94
+# Pixel Stadium Soccer: Public Beta 1.5.95
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.94 (0.3 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
+1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.95 (0.7 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -35,13 +35,43 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
    ├── PixelStadiumSoccer_Beta.exe
    ├── PixelStadiumSoccer_Beta.pck
    └── patches/
-       └── PixelStadiumSoccer_Beta_patch_1.5.94_base_1.5.93.pck
+       └── PixelStadiumSoccer_Beta_patch_1.5.95_base_1.5.93.pck
    ```
    Restart the game. The main menu shows the version followed by "(patch)". Patches are cumulative, so you only ever need the newest one.
 - **Coming from 1.5.85 (with or without a patch)?** 1.5.93 is a new full download: replace your old game folder with the new one. Your saves are kept, because they live in `%APPDATA%\Poly Football Stadium Edition\`, not in the game folder. Patches made for 1.5.85 no longer apply.
 - **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.93` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.95
+
+**Tactics that change how your team plays.** Until now the only tactic a match used was mentality, which moved the whole team up or down the pitch. Now you set four team instructions and give each player a role, and your team plays to them in every match you play, AI team-mates included. Everything is on a new **Squad > Tactics** page.
+
+![The Tactics page: team instructions, your shape with the ball and the next opponent](screenshots/1.5.95/01_tactics_page.png)
+
+**Four team instructions**, each with three settings:
+- **Pressing.** A *high* press sends two players to hunt the ball and pushes the team up in the other half: you win the ball back higher, but your players tire faster. A *low* block leaves their defenders alone and only closes down from halfway, which saves legs but wins the ball back deeper. *Mid* closes down the man on the ball with a team-mate covering behind.
+- **Defensive line.** A *high* line squeezes up behind the press (and leaves space behind it for a quick forward); a *deep* line sits back.
+- **Width.** *Wide* stretches the pitch when you have the ball: wide players hug the line, full-backs overlap and the team crosses more. *Narrow* keeps the team compact and works it through the middle.
+- **Tempo.** *Direct* gets it forward quickly, with longer balls and more runs in behind; *patient* keeps the ball with short, safe passes.
+
+**A role for every player.** Full-backs can be wing-backs (they bomb on and overlap) or defensive full-backs (they stay back and tuck in). Central midfielders can be holding midfielders, box-to-box midfielders who arrive late in the box, or playmakers the team plays through. Wingers can stay wide and cross or cut inside as inside forwards. Strikers can be target men (the out ball for long passes and crosses), poachers on the last defender's shoulder, or false nines who drop into midfield. Each role tells you whether it suits the player, from his attributes, and each formation keeps its own roles.
+
+![Player roles, with advice on who suits each one](screenshots/1.5.95/02_player_roles.png)
+
+**In the match.** The pause menu's Tactics tab now has the four instructions under mentality, with the other team's approach under the pitch, and a new Roles tab lets you change any player's role. AI managers change approach at half-time by the score: chasing the game they press higher and go direct, protecting a lead they drop deeper and keep the ball. The change is shown as the teams come out and goes into the match timeline.
+
+![The pause menu's Tactics tab, with the other manager's half-time change](screenshots/1.5.95/03_pause_tactics.png)
+
+![The pause menu's new Roles tab](screenshots/1.5.95/04_pause_roles.png)
+
+**On the Line-up page** your instructions are summed up in a line, with a button to the Tactics page.
+
+![The Line-up page](screenshots/1.5.95/05_lineup.png)
+
+**Tested in AI matches.** In matches between AI teams with the same squads, each setting does what it says: a high press wins the ball back several metres higher and gets more players around the man on the ball, at a clear cost in stamina; a high line defends about 8 metres further up than a deep one; wide play stretches the team about 10 metres wider; direct play passes the ball further forward with three times as many long balls, while patient play makes nearly three times as many passes. Goals, shots, fouls and penalties stay in their usual ranges with any combination of instructions and roles.
+
+**Older saves:** every club starts on the instructions that match its natural style, which is set from its squad as before, so your team begins where it was. Your choices are kept from the first time you open the Tactics page. Quick-simulated results still go by the teams' strength.
 
 ## What's new in 1.5.94
 
