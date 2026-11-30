@@ -1,12 +1,12 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.97
+# Pixel Stadium Soccer: Public Beta 1.5.98
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.97 (1.2 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
+1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.98 (1.2 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -35,13 +35,25 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
    ├── PixelStadiumSoccer_Beta.exe
    ├── PixelStadiumSoccer_Beta.pck
    └── patches/
-       └── PixelStadiumSoccer_Beta_patch_1.5.97_base_1.5.93.pck
+       └── PixelStadiumSoccer_Beta_patch_1.5.98_base_1.5.93.pck
    ```
    Restart the game. The main menu shows the version followed by "(patch)". Patches are cumulative, so you only ever need the newest one.
 - **Coming from 1.5.85 (with or without a patch)?** 1.5.93 is a new full download: replace your old game folder with the new one. Your saves are kept, because they live in `%APPDATA%\Poly Football Stadium Edition\`, not in the game folder. Patches made for 1.5.85 no longer apply.
 - **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.93` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.98
+
+**A commentary ticker.** Matches now have a slim strip at the bottom of the screen with a line for every shot, save, foul, card, corner, goal, substitution and injury, and the half-time and full-time whistles: the minute, a word from the commentary box and what happened. No line is used twice in a match. Turn it off in **Settings > Match > Commentary**.
+
+![The commentary ticker](screenshots/1.5.98/01_ticker.png)
+
+**Expected goals.** Every shot is now rated for how likely it was to go in, from where it was taken (the distance and the angle the goal presents), whether it was a header or a volley, a clear one-on-one, under pressure from a defender, a free kick through a wall, or a penalty. The full-time statistics show each side's expected goals, and the match report says whether the result matched the chances. The model is set to this game's finishing, so over a run of matches the expected goals average out close to the goals actually scored.
+
+**A shot map and heat maps on the full-time screen.** Every shot of the match on one pitch, sized by its expected goals: filled when it was on target, with a gold ring for a goal. Beside it, each team's heat map shows where its outfielders played.
+
+![The full-time screen: expected goals, the shot map and both heat maps](screenshots/1.5.98/02_full_time.png)
 
 ## What's new in 1.5.97
 
