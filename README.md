@@ -1,12 +1,12 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.98
+# Pixel Stadium Soccer: Public Beta 1.5.99
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.98 (1.2 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
+1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.99 (1.4 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -35,13 +35,33 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
    ├── PixelStadiumSoccer_Beta.exe
    ├── PixelStadiumSoccer_Beta.pck
    └── patches/
-       └── PixelStadiumSoccer_Beta_patch_1.5.98_base_1.5.93.pck
+       └── PixelStadiumSoccer_Beta_patch_1.5.99_base_1.5.93.pck
    ```
    Restart the game. The main menu shows the version followed by "(patch)". Patches are cumulative, so you only ever need the newest one.
 - **Coming from 1.5.85 (with or without a patch)?** 1.5.93 is a new full download: replace your old game folder with the new one. Your saves are kept, because they live in `%APPDATA%\Poly Football Stadium Edition\`, not in the game folder. Patches made for 1.5.85 no longer apply.
 - **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.93` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.99
+
+A round of fixes.
+
+**Floated crosses are fought for again.** Keepers used to catch almost every floated cross: 96% of them in our test of crosses into a defended box. The cross was aimed at the near-post run and dropped into the six-yard box, and the keeper came for anything he could reach. Now:
+
+- A floated cross goes beyond the six-yard box and looks for the far post.
+- The keeper comes only for a ball he can get to first, through little traffic. Otherwise he reads where it will drop and sets himself for the header.
+- The defender best placed attacks the ball in the air, and an attacker who meets it with a run gets a better chance in the duel.
+
+Against a set defence the driven low cross is still the better ball, but a floated one is now a real contest in the air.
+
+![A floated cross fought for at the far post, the keeper on his line](screenshots/1.5.99/02_floated_cross.png)
+
+**The newspaper reports the match you just played.** From about two-thirds of the way through a season, the paper's match report and the fans' posts on Terrace Talk could describe an old game every week. Your results stopped being recorded once other clubs' minor news had used up the season's allowance. Your own club's matches and news now always count, so the reports follow every game. A save that was affected reports correctly from your next match.
+
+**The update card fits on the main menu.** With update checks on, the card pushed the version line and the controls bar off the bottom of the main menu at every widescreen size. It now sits beside the menu buttons, and the buttons stay centred.
+
+![The main menu with the update card beside the buttons](screenshots/1.5.99/01_update_card.png)
 
 ## What's new in 1.5.98
 
