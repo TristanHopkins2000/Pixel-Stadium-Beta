@@ -1,12 +1,12 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.100
+# Pixel Stadium Soccer: Public Beta 1.5.101
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.100 (1.5 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
+1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.101 (6.4 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -35,13 +35,35 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
    ├── PixelStadiumSoccer_Beta.exe
    ├── PixelStadiumSoccer_Beta.pck
    └── patches/
-       └── PixelStadiumSoccer_Beta_patch_1.5.100_base_1.5.93.pck
+       └── PixelStadiumSoccer_Beta_patch_1.5.101_base_1.5.93.pck
    ```
    Restart the game. The main menu shows the version followed by "(patch)". Patches are cumulative, so you only ever need the newest one.
 - **Coming from 1.5.85 (with or without a patch)?** 1.5.93 is a new full download: replace your old game folder with the new one. Your saves are kept, because they live in `%APPDATA%\Poly Football Stadium Edition\`, not in the game folder. Patches made for 1.5.85 no longer apply.
 - **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.93` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.101
+
+**Faces.** When the camera comes close, players are now drawn at twice the detail, with faces: eyes, brows and a mouth, and the shading of the nose and jaw. This covers 128 poses: the walk-out, the handshake, standing, running, applause and every celebration. In the normal match view players look exactly as before.
+
+![Faces on the line-up before kick-off](screenshots/1.5.101/01_lineup_faces.png)
+
+**Close shots.** Matches have two new camera moments so you can see the faces: a slow pan along the line-ups before kick-off, and a close-up of the scorer a moment into his celebration. Hold A to speed up the walk-out, press A to skip a celebration, or turn the close shots off in **Settings > Match > Close-ups**.
+
+![The scorer's close-up](screenshots/1.5.101/02_scorer_closeup.png)
+
+The newspaper's press photos show the faces too.
+
+![Before and after: the same players today and with faces](screenshots/1.5.101/03_faces_before_after.png)
+
+The detailed players use about 72 MB of video memory, loaded at kick-off (twice that when a long-haired player is on the pitch). With Close-ups off, nothing extra loads during matches.
+
+**Tighter nets.** The nets are tighter: a hard shot now springs back out of the goal onto the pitch instead of dying in the back of the net, while a tap-in still drops in and stays there. Every net style does it, the sloping continental and stanchion nets included.
+
+![A goal: the ball has sprung back out of the net](screenshots/1.5.101/04_net_rebound.png)
+
+**A settings fix.** Since 1.5.98 the patch could mix up four settings once the game had started: the bench cutaways after goals and substitutions didn't show, the controls layout followed the gameplay style instead of your choice, and the gameplay style wasn't applied. 1.5.101 puts them right. If you changed any settings while on 1.5.98, 1.5.99 or 1.5.100, check **Controls layout**, **Gameplay style**, **Bench cutaways** and **Commentary** in Settings: they may be back at their defaults.
 
 ## What's new in 1.5.100
 
