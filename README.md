@@ -1,12 +1,12 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.101
+# Pixel Stadium Soccer: Public Beta 1.5.102
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.101 (6.4 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
+1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.102 (21.7 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -35,13 +35,31 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
    ├── PixelStadiumSoccer_Beta.exe
    ├── PixelStadiumSoccer_Beta.pck
    └── patches/
-       └── PixelStadiumSoccer_Beta_patch_1.5.101_base_1.5.93.pck
+       └── PixelStadiumSoccer_Beta_patch_1.5.102_base_1.5.93.pck
    ```
    Restart the game. The main menu shows the version followed by "(patch)". Patches are cumulative, so you only ever need the newest one.
 - **Coming from 1.5.85 (with or without a patch)?** 1.5.93 is a new full download: replace your old game folder with the new one. Your saves are kept, because they live in `%APPDATA%\Poly Football Stadium Edition\`, not in the game folder. Patches made for 1.5.85 no longer apply.
 - **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.93` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.102
+
+**Winter kit.** On cold days players now dress for the weather: long sleeves, an undershirt under short sleeves, tights and gloves. The colder it gets, the more of them cover up: in the snow or on a frosty night nearly everyone wears something, while on a mild day only a few wear long sleeves out of habit. Each player has his own habits, so the same players reach for gloves every winter. Keepers prefer long sleeves too.
+
+![The walk-out in the snow: long sleeves and gloves on both teams](screenshots/1.5.102/01_walkout_snow.png)
+
+Long sleeves come in the shirt's colours, with a cuff at the wrist. An undershirt usually matches the sleeves, tights match the shorts, and gloves are mostly black. Faces are never covered.
+
+![Before and after: the same three players with bare arms, then in winter kit](screenshots/1.5.102/02_winter_before_after.png)
+
+**Studs.** When a boot comes off the ground you can see its studs, in close shots and replays. Planted feet show none.
+
+![A boot's studs, off and on](screenshots/1.5.102/03_studs.png)
+
+**A fix for bearded players in the broadcast view.** Since 1.5.91, with **Player sprites** on Sharp or Detailed (the default), players with facial hair had much of their skin drawn in their hair colour when far from the camera: a full beard turned the whole face dark, and a moustache darkened the thighs. Their skin is drawn properly again. Facial hair still shows when the camera comes close.
+
+![The broadcast view: a full beard, a moustache and a clean-shaven player, in 1.5.101 and now](screenshots/1.5.102/04_farview_fix.png)
 
 ## What's new in 1.5.101
 
