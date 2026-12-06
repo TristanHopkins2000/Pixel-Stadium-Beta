@@ -1,12 +1,12 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.104
+# Pixel Stadium Soccer: Public Beta 1.5.105
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.104 (21.9 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
+1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.105 (23.2 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -35,13 +35,43 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
    ├── PixelStadiumSoccer_Beta.exe
    ├── PixelStadiumSoccer_Beta.pck
    └── patches/
-       └── PixelStadiumSoccer_Beta_patch_1.5.104_base_1.5.93.pck
+       └── PixelStadiumSoccer_Beta_patch_1.5.105_base_1.5.93.pck
    ```
    Restart the game. The main menu shows the version followed by "(patch)". Patches are cumulative, so you only ever need the newest one.
 - **Coming from 1.5.85 (with or without a patch)?** 1.5.93 is a new full download: replace your old game folder with the new one. Your saves are kept, because they live in `%APPDATA%\Poly Football Stadium Edition\`, not in the game folder. Patches made for 1.5.85 no longer apply.
 - **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.93` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.105
+
+**The ball flies like a real ball.** It now meets the air the way a real size-5 ball does. A struck shot loses pace on its way to goal: a 30 m/s strike is down to about 21 m/s after 30 metres. A long ball rises, hangs and then drops steeply as it slows, instead of following a floaty arc. The wind is moving air, so kicking into it costs far more than kicking with it gains.
+
+![A long ball before and after, in the wind, and a lofted pass with spin](screenshots/1.5.105/01_ball_flight.png)
+
+**Spin.** Lofted passes, long balls and goal kicks are struck with backspin: they float a little further and check up when they land. A drive from range dips with topspin, and a chip floats and stops. Crosses and corners curl off the crosser's foot, so a right-footer's cross from the right swings away from goal and a left-footer's swings in. About one player in five is left-footed.
+
+**The woodwork.** A ball that clips the inside of the post keeps most of its pace and can still go in. A square hit comes back off the post.
+
+**The wind.** Each match has its own wind from one direction, with gusts, instead of one that slowly turned round. On a windy day the captain who wins the toss chooses ends by it, and the commentary says what he chose. Teams play the longer pass when the wind is behind them.
+
+**Ricochets.** Passes, crosses and clearances can now hit a player in the way, not just shots: a pass charged down as it's played, a cross off the first defender for a corner, a clearance off someone's back. A ball a player could control is still his to take.
+
+In 80 test matches each, scoring stays where it was (2.7 goals a match before, 2.6 now, well within the usual variation). Passes are completed more often, and the ball hits the woodwork less often.
+
+**Players keep the ball in view.** A defender backing off the man on the ball, or moving across, now faces it and backpedals or side-steps instead of turning his back on it. On a long recovery he still turns and runs.
+
+![A defender backing off the ball, before and after](screenshots/1.5.105/02_backpedal.png)
+
+**New moves.** Players flat out without the ball now sprint, with a forward lean, high knees and pumping arms, and a more realistic stride. Skilful passers sometimes use the outside of the foot or a backheel, a shot scrambled in close can be a toe-poke, and a header that sends the ball on is a flick-on.
+
+![The new moves on a player in his kit](screenshots/1.5.105/03_new_moves.png)
+
+**Life at stoppages.** When the ball is dead, tired players stand hands on hips or bend over with their hands on their knees, and walk back heavily. At a corner or free kick near his goal the keeper organises, pointing, and defenders point out runners. Attackers put an arm up for the corner, and team-mates call for a throw-in or a quick free kick. Defenders' arms go up when offside is given, at their own goal kick the defenders wave the team up, and now and then someone pulls his socks up.
+
+![A corner: the keeper organising, an arm up, a defender pointing](screenshots/1.5.105/04_corner.png)
+
+**Match sounds.** You can now hear the ball: a soft side-foot pass, the thump of a struck shot, a glove on a save, a block, the clang of the woodwork and the swish of the net. The crowd reacts too. It "ooh"s at a shot just wide, gasps when the woodwork is hit and applauds a save. The home crowd boos the visitors' fouls and its own players' bookings, and cheers when a visitor is booked.
 
 ## What's new in 1.5.104
 
