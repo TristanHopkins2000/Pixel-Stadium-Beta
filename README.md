@@ -1,12 +1,12 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.102
+# Pixel Stadium Soccer: Public Beta 1.5.103
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.102 (21.7 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
+1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.103 (21.9 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -35,13 +35,56 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
    ├── PixelStadiumSoccer_Beta.exe
    ├── PixelStadiumSoccer_Beta.pck
    └── patches/
-       └── PixelStadiumSoccer_Beta_patch_1.5.102_base_1.5.93.pck
+       └── PixelStadiumSoccer_Beta_patch_1.5.103_base_1.5.93.pck
    ```
    Restart the game. The main menu shows the version followed by "(patch)". Patches are cumulative, so you only ever need the newest one.
 - **Coming from 1.5.85 (with or without a patch)?** 1.5.93 is a new full download: replace your old game folder with the new one. Your saves are kept, because they live in `%APPDATA%\Poly Football Stadium Edition\`, not in the game folder. Patches made for 1.5.85 no longer apply.
 - **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.93` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.103
+
+**First-time shots and passes.** When a pass is on its way to your player, press shoot, pass, through ball or cross before it arrives and he hits it first time, without stopping the ball. Hold shoot as the ball comes in to choose the power, and use the stick to aim until he makes contact. "FIRST-TIME SHOT" (or PASS, THROUGH, CROSS) shows above his name while it's set. Press nothing and he controls the ball as before.
+
+![A first-time shot set as the pass comes in](screenshots/1.5.103/01_first_time.png)
+
+**The power bar sits above the player's name.** Your shot and pass power now fills a bar above your player's card in the bottom left, instead of under his boots. The bottom right shows the opponent's: you can see how hard he is about to hit it as he shapes up to shoot.
+
+![Your power bar on the left, the opponent's on the right](screenshots/1.5.103/02_power_bars.png)
+
+**Kick-off.** Every player now faces the ball at kick-off, including when they walk back into position after a goal.
+
+![Lined up for kick-off, everyone facing the ball](screenshots/1.5.103/03_kickoff_facing.png)
+
+**The commentary** has moved to the top right, beside the scoreboard. Long lines now run onto a second or third line instead of being cut off, and it still shows only the latest two comments. The weather line that used to sit at the top right is gone.
+
+![The commentary at the top right, both comments in full](screenshots/1.5.103/04_commentary.png)
+
+**Ask the board to sign off a contract.** When a player's wage demand is more than your wage budget can carry, the negotiation screen now offers **Ask the board to sign off** instead of simply stopping you. The board looks at:
+
+- how far over budget the wage is (it won't go more than a quarter over the weekly limit);
+- how much it trusts you;
+- whether the player would improve the side;
+- his age;
+- whether he's one of your own players renewing;
+- whether the club can afford it.
+
+It may say yes, say yes if half a season of the extra wages comes out of your transfer allocation, or say no and tell you why. A sign-off lasts two weeks, and you can get three a season. Its answer also arrives in your inbox.
+
+![Asking the board, and its answer](screenshots/1.5.103/05_board_signoff.png)
+
+**The squads page before kick-off** now has the same background as the home page.
+
+![The team sheet before and after](screenshots/1.5.103/06_team_sheet.png)
+
+**Building work.** When a stand is being rebuilt, the old stand's banners, flags, signs and boards no longer hang in mid-air over the building site, and a stand closed for work has no fan banners. The background also no longer warps through the gap: that was the hot-day heat shimmer, which slid the distant streets and rooftops sideways. It's now switched off everywhere, and hot days keep their warm haze.
+
+![A stand being rebuilt: nothing floating over the site](screenshots/1.5.103/07_building_site.png)
+
+![A hot day through the building site, before and after](screenshots/1.5.103/08_hot_day.png)
+
+**The picture no longer darkens at kick-off.** On grey, rainy, snowy or foggy days, the team sheet and walk-out used to show a brighter picture that darkened as the match kicked off. The weather's look now applies from the start.
 
 ## What's new in 1.5.102
 
