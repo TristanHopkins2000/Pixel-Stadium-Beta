@@ -1,12 +1,12 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.103
+# Pixel Stadium Soccer: Public Beta 1.5.104
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.103 (21.9 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
+1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.104 (21.9 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -35,13 +35,23 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
    ├── PixelStadiumSoccer_Beta.exe
    ├── PixelStadiumSoccer_Beta.pck
    └── patches/
-       └── PixelStadiumSoccer_Beta_patch_1.5.103_base_1.5.93.pck
+       └── PixelStadiumSoccer_Beta_patch_1.5.104_base_1.5.93.pck
    ```
    Restart the game. The main menu shows the version followed by "(patch)". Patches are cumulative, so you only ever need the newest one.
 - **Coming from 1.5.85 (with or without a patch)?** 1.5.93 is a new full download: replace your old game folder with the new one. Your saves are kept, because they live in `%APPDATA%\Poly Football Stadium Edition\`, not in the game folder. Patches made for 1.5.85 no longer apply.
 - **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.93` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.104
+
+**The high press pushes the whole team up.** With **Pressing: High** on the Tactics page, the midfield now steps up with the forwards while the opponent has the ball in his own half, so the team squeezes the space around the ball instead of leaving a gap behind its two pressers. Until now only the pressers and the strikers went: the central midfielders stayed where a low block would leave them, because a rule that keeps the midfield at least 4 m in front of the back line was cancelling the press's push.
+
+In a 4-4-2, with the opponent's centre-back on the ball well inside his own half, the central midfielders now stand about 7 m further up the pitch than before. Across six sets of test matches, a high-pressing side's front six stood 11 to 16 m into the opponent's half on average, against 6 to 10 m for a low block. Before, the two overlapped, and in one set the low block stood further up than the high press.
+
+A holding midfielder still sits in front of the back line, and a mid press, a low block and your team's shape with the ball are exactly as they were. The trade-off is unchanged: a high press wins the ball back higher up but tires your players sooner.
+
+![A high press in 1.5.103 and in 1.5.104: the ringed central midfielders now step up](screenshots/1.5.104/01_high_press.png)
 
 ## What's new in 1.5.103
 
