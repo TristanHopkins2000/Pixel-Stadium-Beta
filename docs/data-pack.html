@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Data pack guide: rename clubs, players and kits · Pixel Stadium Soccer</title>
+<meta name="description" content="How to use the Pixel Stadium Soccer data pack: export the game's clubs, players, competitions and kits, edit them in a spreadsheet, add crests, then check and import them.">
+<link rel="canonical" href="https://tristanhopkins2000.github.io/Pixel-Stadium-Beta/data-pack.html">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pixel Stadium Soccer">
+<meta property="og:title" content="Data pack guide: rename clubs, players and kits">
+<meta property="og:description" content="Export the game's clubs, players, competitions and kits, edit them in a spreadsheet, add crests, then check and import them.">
+<meta property="og:url" content="https://tristanhopkins2000.github.io/Pixel-Stadium-Beta/data-pack.html">
+<meta property="og:image" content="https://tristanhopkins2000.github.io/Pixel-Stadium-Beta/img/datapack/hub_after.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Manrope:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="guides.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="in">
+    <a class="home" href="./"><img src="img/favicon.png" alt="" width="34" height="34">Pixel Stadium Soccer</a>
+    <nav aria-label="Site">
+      <a href="./">Trailer and features</a>
+      <a href="guide.html">User guide</a>
+      <a href="data-pack.html" aria-current="page">Data pack guide</a>
+      <a href="https://github.com/TristanHopkins2000/Pixel-Stadium-Beta">Download</a>
+    </nav>
+  </div>
+</header>
+
+<div class="pagehead">
+  <div class="in">
+    <p class="eyebrow">Guide · Data pack</p>
+    <h1>Rename clubs, players and kits</h1>
+    <p class="lede">The data pack lets you change the names of clubs, players, grounds and competitions, recolour kits, add your own crests and change shirt sponsors. You export the game's data to files, edit them, then import them back.</p>
+    <p class="meta">For the public beta, version 1.5.107. The screenshots show a test career with made-up names.</p>
+  </div>
+</div>
+
+<div class="layout">
+  <nav class="toc" aria-label="On this page">
+    <h2>On this page</h2>
+    <ol>
+      <li><a href="#overview">How it works</a></li>
+      <li><a href="#open">Open the data pack screen</a></li>
+      <li><a href="#export">Export the files</a></li>
+      <li><a href="#edit">Edit the files</a>
+        <ol>
+          <li><a href="#spreadsheets">Spreadsheet tips</a></li>
+          <li><a href="#clubs">clubs.csv</a></li>
+          <li><a href="#players">players.csv</a></li>
+          <li><a href="#competitions">competitions.csv</a></li>
+          <li><a href="#kits">kits.json</a></li>
+          <li><a href="#sponsors">sponsors.csv</a></li>
+          <li><a href="#crests">Crests (logos)</a></li>
+          <li><a href="#text">Text rules</a></li>
+        </ol>
+      </li>
+      <li><a href="#check">Check the pack</a></li>
+      <li><a href="#import">Import it</a></li>
+      <li><a href="#result">What changes in the game</a></li>
+      <li><a href="#later">Change it later or undo it</a></li>
+      <li><a href="#ai">Using an AI assistant</a></li>
+      <li><a href="#problems">Problems and fixes</a></li>
+    </ol>
+  </nav>
+
+  <article>
+    <section id="overview">
+      <h2><span class="num">1</span>How it works</h2>
+      <ol class="steps">
+        <li><strong>Export.</strong> The game writes its clubs, players, competitions, kits and sponsors to a folder of files.</li>
+        <li><strong>Edit.</strong> Change the names in a spreadsheet program, the kit colours in a text editor, and drop crest pictures into a folder.</li>
+        <li><strong>Check.</strong> The game reads your folder and lists anything it can't use. Nothing changes yet.</li>
+        <li><strong>Import.</strong> Apply the pack to the career you have loaded, or set it for every new career you start.</li>
+      </ol>
+      <p>Everything happens on your own PC. The game never uploads your pack, and you can go back to the game's own data at any time.</p>
+      <div class="note">
+        <p><b class="tag">Please note</b>Every club, player, ground and competition in Pixel Stadium Soccer is invented. Real club names, player names, crests and kits can be protected by trademark and copyright. A pack you fill with real-world names is for your own private use, and you are responsible for what you import. Please don't share or sell packs that contain real names, crests or kits.</p>
+      </div>
+    </section>
+
+    <section id="open">
+      <h2><span class="num">2</span>Open the data pack screen</h2>
+      <p>The data pack is a tab in Settings, and it appears once a career is loaded.</p>
+      <ol>
+        <li>Start a new career or load one from the main menu.</li>
+        <li>Choose <strong>Settings</strong> near the bottom of the menu on the left.</li>
+        <li>Switch to the <strong>Data pack</strong> tab at the top right with <kbd>RB</kbd> on a controller, <kbd>E</kbd> on the keyboard, or a mouse click.</li>
+      </ol>
+      <figure class="wide">
+        <img src="img/datapack/where.png" alt="The Data pack tab in Settings: an Export card on the left and an Import card on the right" width="1600" height="900" loading="lazy">
+        <figcaption>Settings › Data pack. Export is on the left; checking and importing are on the right.</figcaption>
+      </figure>
+    </section>
+
+    <section id="export">
+      <h2><span class="num">3</span>Export the files</h2>
+      <p>Press <strong>Export data pack</strong>. The game writes every club, player, competition, kit and shirt sponsor in your current world and tells you where it put them. Press <strong>Open export folder</strong> to open that folder in File Explorer.</p>
+      <figure class="wide">
+        <img src="img/datapack/exported.png" alt="After exporting: the status reads Exported 660 clubs, 17230 players and 660 kit sets" width="1600" height="900" loading="lazy">
+        <figcaption>The export reports how many clubs, players and kit sets it wrote, and the folder.</figcaption>
+      </figure>
+      <p>The folder is <code>%APPDATA%\Poly Football Stadium Edition\data_pack</code>. You can paste that path into the File Explorer address bar.</p>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>File or folder</th><th>What it holds</th></tr></thead>
+          <tbody>
+            <tr><td><code>clubs.csv</code></td><td>One row per club: name, short name, abbreviation, city and ground.</td></tr>
+            <tr><td><code>players.csv</code></td><td>One row per player: first name, last name and an optional "known as" name.</td></tr>
+            <tr><td><code>competitions.csv</code></td><td>The name of every league and cup.</td></tr>
+            <tr><td><code>kits.json</code></td><td>Each club's home, away, third and two goalkeeper kits: colours and styles.</td></tr>
+            <tr><td><code>sponsors.csv</code></td><td>Each club's shirt sponsor name and the short wordmark printed on the shirt.</td></tr>
+            <tr><td><code>sponsor_logos\</code></td><td>The current shirt sponsor logos as pictures. Replace one to change it.</td></tr>
+            <tr><td><code>logos\</code></td><td>Empty. Put club crests here.</td></tr>
+            <tr><td><code>README.txt</code></td><td>The rules and limits, a short version of this page.</td></tr>
+            <tr><td><code>pack_info.json</code></td><td>Which game version and world the pack came from. Don't edit it.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note tip">
+        <p><b class="tag">Tip</b>Exporting again overwrites the files in <code>data_pack</code>. Before you start editing, copy the whole folder somewhere safe, such as your Documents folder, and edit the copy. You can import from any folder (see <a href="#check">Check the pack</a>).</p>
+      </div>
+    </section>
+
+    <section id="edit">
+      <h2><span class="num">4</span>Edit the files</h2>
+      <p>You only change what you want to change. Rows you leave alone keep the game's own names. These rules apply to every file:</p>
+      <ul>
+        <li>Keep the first row (the column names) exactly as it is.</li>
+        <li>Don't add, delete or reorder rows, and never change an <code>id</code>. The id is how the game knows which club or player a row belongs to.</li>
+        <li>Only the editable columns listed below are imported. The game ignores changes anywhere else, so you can't change ratings, ages, nationalities or which league a club plays in.</li>
+      </ul>
+
+      <h3 id="spreadsheets">Spreadsheet tips</h3>
+      <p>The <code>.csv</code> files open in any spreadsheet program. How you save them matters:</p>
+      <ul>
+        <li><strong>Microsoft Excel:</strong> use <strong>File › Save As</strong> and pick <strong>CSV UTF-8 (Comma delimited)</strong>. The plain "CSV (Comma delimited)" type loses accents.</li>
+        <li><strong>LibreOffice Calc</strong> (free): when you save, choose <strong>Keep current format</strong>, set the character set to <strong>Unicode (UTF-8)</strong> and the field delimiter to a comma.</li>
+        <li><strong>Google Sheets:</strong> use <strong>File › Import</strong> to open the file, and <strong>File › Download › Comma-separated values</strong> to save it.</li>
+      </ul>
+      <p>On PCs set to some European languages, Excel saves CSV files with semicolons instead of commas. If the game then skips every line, see <a href="#problems">Problems and fixes</a>.</p>
+
+      <h3 id="clubs">clubs.csv</h3>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Column</th><th>Editable</th><th>Rule</th></tr></thead>
+          <tbody>
+            <tr><td><code>name</code></td><td>Yes</td><td>Up to 30 characters. Two clubs can't share a name.</td></tr>
+            <tr><td><code>short_name</code></td><td>Yes</td><td>Up to 24 characters. Used where space is tight.</td></tr>
+            <tr><td><code>abbrev</code></td><td>Yes</td><td>2 to 4 letters or digits, shown on scoreboards. It is changed to capitals for you.</td></tr>
+            <tr><td><code>city</code></td><td>Yes</td><td>Up to 24 characters.</td></tr>
+            <tr><td><code>stadium</code></td><td>Yes</td><td>Up to 40 characters.</td></tr>
+            <tr><td><code>id</code>, <code>league</code>, <code>country</code>, <code>home_primary</code>, <code>home_secondary</code></td><td>No</td><td>For reference only. Kit colours are changed in <code>kits.json</code>.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>An example: club 0, before and after.</p>
+<pre><code>id,name,short_name,abbrev,city,stadium,league,country,home_primary,home_secondary
+0,North London Cannons,North London Cannons,NLC,North London,North London Lane,Prime Division,ENG,#e32636,#ffffff
+0,Kingsmere Athletic,Kingsmere,KMA,Kingsmere,Mere Lane,Prime Division,ENG,#e32636,#ffffff</code></pre>
+
+      <h3 id="players">players.csv</h3>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Column</th><th>Editable</th><th>Rule</th></tr></thead>
+          <tbody>
+            <tr><td><code>first_name</code></td><td>Yes</td><td>Up to 16 characters. May be left blank.</td></tr>
+            <tr><td><code>last_name</code></td><td>Yes</td><td>Up to 20 characters. Required.</td></tr>
+            <tr><td><code>known_as</code></td><td>Yes</td><td>Up to 22 characters, optional. When filled in, it is shown instead of the first and last name, for example a nickname.</td></tr>
+            <tr><td><code>id</code>, <code>club_id</code>, <code>nationality</code>, <code>position</code>, <code>age</code>, <code>overall</code></td><td>No</td><td>For reference, to help you find the right player. Ratings are never imported.</td></tr>
+          </tbody>
+        </table>
+      </div>
+<pre><code>id,club_id,first_name,last_name,known_as,nationality,position,age,overall
+5,0,Michał,Zarecki,,Brazil,CB,26,89
+12,0,Tyler,Radcliffe,Kaz,England,CM,24,89</code></pre>
+      <div class="note">
+        <p><b class="tag">Important</b>Every career generates its own players, so a players.csv only fits the career it was exported from. To rename players, export from the career you want to change, edit, then use <strong>Apply to current career</strong>. Club names, competitions, kits, crests and sponsors work in any career.</p>
+      </div>
+
+      <h3 id="competitions">competitions.csv</h3>
+      <p>One row per competition. Change only the <code>name</code> (up to 34 characters). Keep <code>key</code> and <code>kind</code> as they are. Leagues have keys like <code>league:0</code>; cups have keys like <code>cup:ENG</code>. Two competitions can't share a name.</p>
+<pre><code>key,kind,name
+league:0,league,Crownfield League
+cup:ENG,cup,Albion Challenge Cup</code></pre>
+
+      <h3 id="kits">kits.json</h3>
+      <p>Open <code>kits.json</code> in a text editor such as Notepad. Each club has an entry under <code>"clubs"</code>, found by its id, with up to five kits: <code>home</code>, <code>away</code>, <code>third</code>, <code>keeper</code> and <code>keeper_alt</code>. Change the values and leave the names in quotes on the left as they are.</p>
+<pre><code>"0": {
+  "club": "North London Cannons",
+  "home": {
+    "primary": "#122a5c",
+    "secondary": "#408cde",
+    "accent": "#f5f5f0",
+    "shorts": "#f5f5f0",
+    "socks": "#122a5c",
+    "sock_trim": "#408cde",
+    "sleeves": "#408cde",
+    "collar": "#f5f5f0",
+    "trim": "#f5f5f0",
+    "shorts_trim": "",
+    "pattern": 0,
+    "sock_style": 1,
+    "neck": 1,
+    "sleeve_style": 2
+  },
+  ...</code></pre>
+      <ul>
+        <li><strong>Colours</strong> are written <code>#rrggbb</code>, as in any colour picker (for example <code>#d62839</code> for red). <code>primary</code>, <code>secondary</code>, <code>accent</code>, <code>shorts</code> and <code>socks</code> must be filled in. The others can be left as <code>""</code>, and then they follow the main colours.</li>
+        <li><strong>Styles</strong> are numbers. The <code>"legend"</code> block at the top of the file lists them all:</li>
+      </ul>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Setting</th><th>Numbers</th></tr></thead>
+          <tbody>
+            <tr><td><code>pattern</code></td><td>0 plain, 1 stripes, 2 hoops, 3 sash, 4 halves, 5 chevron, 6 centre stripe, 7 chest band, 8 bordered reverse sash, 9 pinstripes, 10 central pinstripes, 11 quarters, 12 thin hoops, 13 wide hoops, 14 diagonal stripes, 15 chest stripe, 16 fade stripes, 17 side panels, 18 shoulder yoke, 19 broad stripes, 20 three-colour stripes, 21 twin bands, 22 cross, 23 diagonal halves</td></tr>
+            <tr><td><code>neck</code></td><td>0 crew, 1 V-neck, 2 polo</td></tr>
+            <tr><td><code>sleeve_style</code></td><td>0 plain, 1 cuffs, 2 band, 3 cuffs and band</td></tr>
+            <tr><td><code>sock_style</code></td><td>0 plain, 1 cuff, 2 double band, 3 hoops</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Imported kits become the club's own designs. The game still varies them a little each season, and you can still redesign your own club's kits in the kit editor.</p>
+      <div class="note tip"><p><b class="tag">Tip</b>Be careful with commas and quote marks: a missing comma makes the whole file unreadable, and the check will say "not valid JSON". Change values only, and keep the punctuation around them.</p></div>
+
+      <h3 id="sponsors">sponsors.csv and sponsor logos</h3>
+      <ul>
+        <li><code>sponsor_name</code>: up to 28 characters.</li>
+        <li><code>mark</code>: the short wordmark on the shirt, 1 to 7 capital letters A to Z.</li>
+        <li><code>sponsor_logos\</code>: to change a club's shirt logo, replace its picture with a PNG named after the club id, such as <code>0.png</code>. 16 to 1024 pixels, no more than 4 times as wide as it is tall.</li>
+      </ul>
+<pre><code>club_id,club,sponsor_name,mark
+0,North London Cannons,Mere Lane Motors,MERE</code></pre>
+
+      <h3 id="crests">Crests (logos)</h3>
+      <div class="pair">
+        <div>
+          <p>Put a PNG picture in the <code>logos</code> folder, named after the club id. For club 0 that's <code>logos\0.png</code>.</p>
+          <ul>
+            <li>PNG only (not JPG, WebP or SVG).</li>
+            <li>Square works best: 64×64 to 1024×1024 pixels, with a transparent background.</li>
+            <li>Each side must be 32 to 4096 pixels, and no more than twice as long as the other.</li>
+            <li>Large pictures are shrunk to 384 pixels when imported.</li>
+          </ul>
+          <p>The crest replaces the club's badge everywhere: the menus, the scoreboard and the stadium.</p>
+        </div>
+        <figure>
+          <img src="img/datapack/crest_example.png" alt="An example pixel-art crest: a navy and sky-blue shield with a gold crown and white waves" width="384" height="384" loading="lazy" style="max-width:260px;margin:auto;border:0;background:transparent">
+          <figcaption>An example crest, saved as <code>logos\0.png</code> (384×384, transparent background).</figcaption>
+        </figure>
+      </div>
+
+      <h3 id="text">Text rules</h3>
+      <ul>
+        <li>The game's pixel font can draw letters with common accents, such as é, ñ, ç, ö, ł and š.</li>
+        <li>Emoji and non-Latin scripts (for example Cyrillic, Greek or Japanese) can't be drawn.</li>
+        <li>With <strong>Fold unsupported characters to plain letters</strong> ticked (it is ticked when the screen opens), characters the font can't draw are swapped for their plain version or removed, and the check lists each change. Untick it to have those lines skipped instead.</li>
+        <li>Extra spaces at the start and end of a name are removed.</li>
+      </ul>
+    </section>
+
+    <section id="check">
+      <h2><span class="num">5</span>Check the pack</h2>
+      <p>Back in the game, on the right of the Data pack screen:</p>
+      <ol>
+        <li><strong>Pack folder</strong> holds the export folder already. If you edited a copy elsewhere, type or paste that folder's path here.</li>
+        <li>Press <strong>Check pack</strong>.</li>
+      </ol>
+      <p>The game reads the folder and shows how many clubs, players, kit sets, crests and competitions differ from the game's current data. Checking never changes anything in the game.</p>
+      <figure class="wide">
+        <img src="img/datapack/checked.png" alt="Check pack result: 1 clubs, 2 players, 1 kit sets, 1 crests, 1 competitions to import, with one skipped line" width="1600" height="900" loading="lazy">
+        <figcaption>A checked pack. One line is skipped because a stadium name is longer than 40 characters; the rest will still import.</figcaption>
+      </figure>
+      <p>Below the summary, the game lists anything it found:</p>
+      <ul>
+        <li><strong>SKIPPED</strong>: a line that breaks a rule. It won't be imported, but the rest of the pack will. The message gives the file and line number.</li>
+        <li><strong>WARNING</strong>: something worth knowing, such as a missing file or a crest that isn't square.</li>
+        <li><strong>NOTE</strong>: a change the game made for you, such as an accent it folded to a plain letter.</li>
+      </ul>
+      <p>Fix the files, save them and press <strong>Check pack</strong> again until you're happy.</p>
+    </section>
+
+    <section id="import">
+      <h2><span class="num">6</span>Import it</h2>
+      <p>There are two buttons. Each one checks the pack again first.</p>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Button</th><th>What it does</th></tr></thead>
+          <tbody>
+            <tr><td class="nowrap"><strong>Apply to current career</strong></td><td>Changes the career you have loaded straight away. The game first copies your save as a backup next to it (named like <code>career_….save.pre_datapack.bak</code>) and adds a "Data pack applied" message to your inbox. Player names apply when the pack was exported from this career.</td></tr>
+            <tr><td class="nowrap"><strong>Use for new careers</strong></td><td>Stores the pack, and every new career you start uses its club names, competition names, kits, crests and sponsors. It doesn't change the career you have loaded.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Both buttons also make this pack the one that new careers use.</p>
+      <figure class="wide">
+        <img src="img/datapack/applied.png" alt="After Apply to current career: Applied to this career, with the name of the backup file and the counts" width="1600" height="900" loading="lazy">
+        <figcaption>Applied to the current career. The status names the backup of your save.</figcaption>
+      </figure>
+    </section>
+
+    <section id="result">
+      <h2><span class="num">7</span>What changes in the game</h2>
+      <p>The new names, crest and kit appear on every screen and in matches: the header, the league table, the line-up, fixtures, newspapers and the scoreboard. Old inbox messages keep the names they were written with.</p>
+      <div class="pair">
+        <figure><img src="img/datapack/hub_before.png" alt="The career hub before: North London Cannons, top of the Prime Division" width="1600" height="900" loading="lazy"><figcaption>Before: the game's own club.</figcaption></figure>
+        <figure><img src="img/datapack/hub_after.png" alt="The career hub after: Kingsmere Athletic with a new crest and navy kit, top of the Crownfield League" width="1600" height="900" loading="lazy"><figcaption>After: new name, crest, kit, sponsor, ground and league name.</figcaption></figure>
+      </div>
+      <div class="pair">
+        <figure><img src="img/datapack/squad_before.png" alt="The line-up before, with Wesley Macedo at centre-back" width="1600" height="900" loading="lazy"><figcaption>Before: the line-up.</figcaption></figure>
+        <figure><img src="img/datapack/squad_after.png" alt="The line-up after, with Michal Zarecki at centre-back and Kaz on the bench" width="1600" height="900" loading="lazy"><figcaption>After: a renamed player, and "Kaz" from the known_as column.</figcaption></figure>
+      </div>
+      <figure class="wide">
+        <img src="img/datapack/kits_after.png" alt="The Kits page showing the new navy and sky-blue home kit with the MERE sponsor" width="1600" height="900" loading="lazy">
+        <figcaption>Club › Kits: the imported home kit and the new shirt sponsor wordmark.</figcaption>
+      </figure>
+    </section>
+
+    <section id="later">
+      <h2><span class="num">8</span>Change it later or undo it</h2>
+      <ul>
+        <li><strong>To change more:</strong> export again from the same career. The export includes the changes you already made, so you can keep editing from there. Then check and apply again.</li>
+        <li><strong>To undo everything:</strong> press <strong>Restore default data</strong>. New careers go back to the game's own data. If the loaded career wears a pack, the game backs up the save and puts back the game's own names, kits, crests, competitions and sponsors.</li>
+        <li><strong>Your own kit designs</strong> made in the kit editor stay yours. The pack only replaces the club's base kits.</li>
+      </ul>
+    </section>
+
+    <section id="ai">
+      <h2><span class="num">9</span>Using an AI assistant</h2>
+      <p>Editing hundreds of names by hand takes a while, and an AI chat assistant can help. The <code>README.txt</code> in the export folder ends with a ready-to-copy prompt that explains the file rules to the assistant. Fill in the last line with what you want.</p>
+      <p>For example, to give one league a set of invented names:</p>
+      <div class="copyblock">
+        <button type="button" data-copy="prompt">Copy</button>
+<pre id="prompt">I am customising a football video game with a data pack. Attached is clubs.csv. Give every club in the league "Prime Division" a new invented name in the style of English coastal towns. Rules: keep the header row, the column names, every row and every id; change only name (up to 30 characters), short_name (up to 24), abbrev (2-4 letters or digits), city (up to 24) and stadium (up to 40). No two clubs may share a name. Use plain Latin letters (accents are fine, no emoji). Return the complete file as CSV, not just the changes.</pre>
+      </div>
+      <ul>
+        <li>Attach only the files you need. <code>players.csv</code> has about 17,000 rows, which is more than some assistants can handle at once. Work one club or one league at a time.</li>
+        <li>Always run <strong>Check pack</strong> on the result. Assistants sometimes drop rows, add commas or go over a length limit, and the check catches these.</li>
+        <li>For crests, ask the assistant which club id each crest belongs to, then save the pictures in <code>logos</code> yourself as <code>&lt;club id&gt;.png</code>.</li>
+      </ul>
+    </section>
+
+    <section id="problems">
+      <h2><span class="num">10</span>Problems and fixes</h2>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>What you see</th><th>Why, and what to do</th></tr></thead>
+          <tbody>
+            <tr><td>I can't find the Data pack tab</td><td>It appears inside a career. Load or start a career, then open Settings and switch to the Data pack tab.</td></tr>
+            <tr><td>Every line is skipped with "unknown club id" or "unknown player id"</td><td>The file was saved with semicolons instead of commas, or the id column was changed. Save it again as CSV UTF-8 with commas (see <a href="#spreadsheets">Spreadsheet tips</a>), or use LibreOffice or Google Sheets.</td></tr>
+            <tr><td>Accented letters look wrong, like <code>Ã©</code></td><td>The file wasn't saved as UTF-8. Save it again as CSV UTF-8.</td></tr>
+            <tr><td>"characters the game font cannot draw"</td><td>Remove the symbol or emoji, or tick <strong>Fold unsupported characters to plain letters</strong>.</td></tr>
+            <tr><td>"longer than 30 characters (34)"</td><td>Shorten the name. The limits are in the tables above.</td></tr>
+            <tr><td>"name … is already used by another club"</td><td>Every club needs its own name, and so does every competition.</td></tr>
+            <tr><td>"abbrev needs 2-4 characters"</td><td>Use 2 to 4 letters or digits.</td></tr>
+            <tr><td>"not valid JSON with a "clubs" object"</td><td>A comma, quote mark or bracket is missing in kits.json. Undo your last change, or start again from a fresh export.</td></tr>
+            <tr><td>"only PNG crests are supported"</td><td>Save the crest as PNG.</td></tr>
+            <tr><td>"file name must be an existing club id, like 400.png"</td><td>Name the crest after the club's id from clubs.csv, with nothing else in the name.</td></tr>
+            <tr><td>"… px is outside 32-4096" or "too stretched"</td><td>Resize the crest: square is best, at least 32 pixels on each side.</td></tr>
+            <tr><td>"Player names were not applied"</td><td>The pack's players.csv came from a different career. Export from the career you want to change and edit that file.</td></tr>
+            <tr><td>"Nothing to import"</td><td>Nothing in the folder differs from the game's data. Check that you saved your edits, and that <strong>Pack folder</strong> points at the folder you edited.</td></tr>
+            <tr><td>"made by a newer game version"</td><td>Update the game, or export a fresh pack from this version.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Still stuck? Open an <a href="https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/issues">issue on GitHub</a> with a screenshot of the check result.</p>
+      <p><a class="totop" href="#">Back to the top</a></p>
+    </section>
+  </article>
+</div>
+
+<footer>
+  <div class="in">
+    <p>Every club, player, ground, competition, sponsor and broadcaster in Pixel Stadium Soccer is fictional. The game is not affiliated with or endorsed by any real club, league or organisation.</p>
+    <p>Made with the Godot Engine. © 2026 the Pixel Stadium Soccer developer.</p>
+  </div>
+</footer>
+<script>
+  document.querySelectorAll("button[data-copy]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var text = document.getElementById(b.getAttribute("data-copy")).textContent;
+      if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { b.textContent = "Copied"; setTimeout(function () { b.textContent = "Copy"; }, 1600); });
+    });
+  });
+</script>
+</body>
+</html>

@@ -139,6 +139,16 @@ figcaption { font-size: var(--step--1); color: var(--muted); margin-top: 6px; }
 .ticket dd { margin: 0; }
 .ticket .btn-primary { justify-content: center; }
 .ticket .url { font-size: .8rem; color: #5a6390; word-break: break-all; }
+/* Guides */
+.guides { padding-block: 64px 8px; }
+.guide-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.guide-card { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 18px; align-items: center; background: var(--stand); border: 2px solid var(--line); border-radius: var(--radius); padding: 16px; text-decoration: none; color: var(--floodlight); }
+.guide-card:hover { border-color: var(--muted); }
+.guide-card img { border-radius: 4px; border: 2px solid var(--line); aspect-ratio: 16 / 9; object-fit: cover; width: 100%; }
+.guide-card h3 { font-size: var(--step-1); margin-bottom: 6px; }
+.guide-card p { color: var(--muted); font-size: var(--step--1); }
+.guide-card .go { display: inline-block; margin-top: 10px; font-family: var(--display); font-size: .85rem; color: var(--gold); }
+footer a { color: var(--floodlight); }
 footer { border-top: 2px solid var(--line); }
 footer .wrap { padding-block: 28px 40px; display: grid; gap: 8px; color: var(--muted); font-size: var(--step--1); }
 
@@ -146,6 +156,7 @@ footer .wrap { padding-block: 28px 40px; display: grid; gap: 8px; color: var(--m
   .hero .wrap, .half, .join .wrap { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .half.flip .pics { order: 0; }
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .guide-cards { grid-template-columns: minmax(0, 1fr); }
   .board .wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 14px; }
   .stat:nth-child(3) { border-left: 0; }
   section { padding-block: 52px; }
@@ -153,6 +164,7 @@ footer .wrap { padding-block: 28px 40px; display: grid; gap: 8px; color: var(--m
 @media (max-width: 520px) {
   .grid { grid-template-columns: minmax(0, 1fr); }
   .pics .pair { grid-template-columns: minmax(0, 1fr); }
+  .guide-card { grid-template-columns: minmax(0, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
 
@@ -305,6 +317,25 @@ body { margin: 0; }
     </div>
   </section>
 
+  <section class="guides" id="guides" aria-labelledby="guides-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Guides</p>
+        <h2 id="guides-title">Learn the game</h2>
+      </div>
+      <div class="guide-cards">
+        <a class="guide-card" href="guide.html">
+          <img src="img/guide/hub.png" alt="" loading="lazy" width="1600" height="900">
+          <div><h3>User guide</h3><p>Installing and updating, every control, playing matches, running a career, saves, replays and settings.</p><span class="go">Read the guide →</span></div>
+        </a>
+        <a class="guide-card" href="data-pack.html">
+          <img src="img/datapack/hub_after.png" alt="" loading="lazy" width="1600" height="900">
+          <div><h3>Data pack guide</h3><p>Rename clubs, players, grounds and competitions, recolour kits and add your own crests.</p><span class="go">Read the guide →</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <section class="join" id="join" aria-labelledby="join-title">
     <div class="wrap">
       <div>
@@ -338,6 +369,7 @@ body { margin: 0; }
 <footer>
   <div class="wrap">
     <p>Every club, player, ground, competition, sponsor and broadcaster in Pixel Stadium Soccer is fictional. The game is not affiliated with or endorsed by any real club, league or organisation.</p>
+    <p><a href="guide.html">User guide</a> · <a href="data-pack.html">Data pack guide</a> · <a href="https://github.com/TristanHopkins2000/Pixel-Stadium-Beta">Beta page on GitHub</a></p>
     <p>Made with the Godot Engine. © 2026 the Pixel Stadium Soccer developer.</p>
   </div>
 </footer>

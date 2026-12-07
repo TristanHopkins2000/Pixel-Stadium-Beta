@@ -1,0 +1,740 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>User guide · Pixel Stadium Soccer</title>
+<meta name="description" content="The complete Pixel Stadium Soccer user guide: installing and updating, controls, playing matches, running a career, saves, replays, settings and the data pack.">
+<link rel="canonical" href="https://tristanhopkins2000.github.io/Pixel-Stadium-Beta/guide.html">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pixel Stadium Soccer">
+<meta property="og:title" content="Pixel Stadium Soccer user guide">
+<meta property="og:description" content="Installing and updating, controls, playing matches, running a career, saves, replays, settings and the data pack.">
+<meta property="og:url" content="https://tristanhopkins2000.github.io/Pixel-Stadium-Beta/guide.html">
+<meta property="og:image" content="https://tristanhopkins2000.github.io/Pixel-Stadium-Beta/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Manrope:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="guides.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="in">
+    <a class="home" href="./"><img src="img/favicon.png" alt="" width="34" height="34">Pixel Stadium Soccer</a>
+    <nav aria-label="Site">
+      <a href="./">Trailer and features</a>
+      <a href="guide.html" aria-current="page">User guide</a>
+      <a href="data-pack.html">Data pack guide</a>
+      <a href="https://github.com/TristanHopkins2000/Pixel-Stadium-Beta">Download</a>
+    </nav>
+  </div>
+</header>
+
+<div class="pagehead">
+  <div class="in">
+    <p class="eyebrow">User guide</p>
+    <h1>How to play Pixel Stadium Soccer</h1>
+    <p class="lede">Everything in the public beta: installing and updating, the controls, playing matches, running a club through a season, saves, replays and settings.</p>
+    <p class="meta">For the public beta, version 1.5.107. Controller buttons use Xbox names (A, B, X, Y). The screenshots come from a test career with a made-up manager.</p>
+  </div>
+</div>
+
+<div class="layout">
+  <nav class="toc" aria-label="Contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#start">Getting started</a>
+        <ol>
+          <li><a href="#install">Install</a></li>
+          <li><a href="#first-start">First start and updates</a></li>
+          <li><a href="#main-menu">The main menu</a></li>
+          <li><a href="#beta">What the beta includes</a></li>
+        </ol>
+      </li>
+      <li><a href="#controls">Controls</a>
+        <ol>
+          <li><a href="#menu-controls">Menus</a></li>
+          <li><a href="#attacking">Passing and crossing</a></li>
+          <li><a href="#shooting">Shooting</a></li>
+          <li><a href="#moving">Moving and skills</a></li>
+          <li><a href="#defending">Defending</a></li>
+          <li><a href="#keeper">Goalkeeper</a></li>
+          <li><a href="#set-pieces">Set pieces</a></li>
+          <li><a href="#keyboard">Keyboard in matches</a></li>
+          <li><a href="#layouts">Layouts and styles</a></li>
+        </ol>
+      </li>
+      <li><a href="#match">Playing a match</a>
+        <ol>
+          <li><a href="#kickoff">Before kick-off</a></li>
+          <li><a href="#on-pitch">On the pitch</a></li>
+          <li><a href="#referee">Referees and VAR</a></li>
+          <li><a href="#goals">Goals and replays</a></li>
+          <li><a href="#pause">The pause menu</a></li>
+          <li><a href="#full-time">Full time</a></li>
+        </ol>
+      </li>
+      <li><a href="#quick-match">Quick match</a></li>
+      <li><a href="#career">Career: getting started</a>
+        <ol>
+          <li><a href="#new-career">A new career</a></li>
+          <li><a href="#first-job">Your first job</a></li>
+          <li><a href="#getting-around">Getting around</a></li>
+          <li><a href="#season">How a season moves</a></li>
+          <li><a href="#matchday">Match day</a></li>
+        </ol>
+      </li>
+      <li><a href="#sections">Career: the sections</a>
+        <ol>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#squad">Squad</a></li>
+          <li><a href="#transfers">Transfers</a></li>
+          <li><a href="#club">Club</a></li>
+          <li><a href="#competitions">Competitions</a></li>
+          <li><a href="#inbox">Inbox and the press</a></li>
+          <li><a href="#manager">Manager</a></li>
+        </ol>
+      </li>
+      <li><a href="#jobs">Jobs, sackings and the end of the beta</a></li>
+      <li><a href="#saves">Saving and loading</a></li>
+      <li><a href="#replays">Replays</a></li>
+      <li><a href="#settings">Settings</a></li>
+      <li><a href="#data-pack">Data pack</a></li>
+      <li><a href="#files">Where your files are</a></li>
+      <li><a href="#help">Problems and help</a></li>
+    </ol>
+  </nav>
+
+  <article>
+    <!-- 1 -->
+    <section id="start">
+      <h2><span class="num">1</span>Getting started</h2>
+
+      <h3 id="install">Install</h3>
+      <p>You need Windows 10 or 11 (64-bit), a graphics card with Vulkan support (most cards from 2016 onwards) and about 1.5 GB of free space. A controller is recommended; keyboard and mouse work too.</p>
+      <ol class="steps">
+        <li>Download <code>PixelStadiumSoccer_Beta.zip</code> from the <a href="https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta">1.5.93 release</a> (1.1 GB). You only download the full game once.</li>
+        <li>Unzip it to a folder of your choice. Keep <code>PixelStadiumSoccer_Beta.exe</code> and <code>PixelStadiumSoccer_Beta.pck</code> together.</li>
+        <li>Run <code>PixelStadiumSoccer_Beta.exe</code>. Windows may show a SmartScreen warning because the game is not code-signed: choose <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
+      </ol>
+
+      <h3 id="first-start">First start and updates</h3>
+      <p>The first time the game starts, the main menu asks whether it may check GitHub for updates.</p>
+      <ul>
+        <li><strong>Check for updates:</strong> when a new patch is out, the main menu offers it. Choose <strong>Download and install</strong>, then <strong>Restart now</strong>. The game checks the patch's checksum and signature before installing it.</li>
+        <li><strong>No thanks:</strong> the game stays offline. You can install patches by hand: download the newest patch <code>.pck</code> from the <a href="https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest">latest release</a>, make a folder called <code>patches</code> next to the game's <code>.exe</code>, put the file in it without renaming it, and restart.</li>
+      </ul>
+      <p>You can change your choice later in <strong>Settings › Updates</strong>. The update check asks GitHub for the latest beta release and nothing else: nothing about you or your saves is sent. When a patch is installed, the main menu shows the version followed by "(patch)". Patches include all earlier fixes, so you only ever need the newest one.</p>
+      <figure class="wide">
+        <img src="img/guide/update_question.png" alt="The main menu with the first-start question: Check for updates or No thanks" width="1600" height="900" loading="lazy">
+        <figcaption>The first-start update question, under the main menu.</figcaption>
+      </figure>
+
+      <h3 id="main-menu">The main menu</h3>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Option</th><th>What it does</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Continue career</strong></td><td>Opens the career you played last, where you left it.</td></tr>
+            <tr><td><strong>New career</strong></td><td>Starts a new career. Your other careers stay as they are. See <a href="#career">Career: getting started</a>.</td></tr>
+            <tr><td><strong>Quick match</strong></td><td>A one-off friendly. See <a href="#quick-match">Quick match</a>.</td></tr>
+            <tr><td><strong>Load career</strong></td><td>Lists every career save; press <kbd>A</kbd> on one to continue it.</td></tr>
+            <tr><td><strong>Replays</strong></td><td>Watch the goals and moments you saved. See <a href="#replays">Replays</a>.</td></tr>
+            <tr><td><strong>Settings</strong></td><td>Match, display, sound, controls and updates. See <a href="#settings">Settings</a>.</td></tr>
+            <tr><td><strong>Quit</strong></td><td>Closes the game.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 id="beta">What the beta includes</h3>
+      <div class="note beta">
+        <p><b class="tag">Beta</b>The public beta is the whole game, with two limits:</p>
+        <ul>
+          <li><strong>One season per career.</strong> At the end of the season a <em>Beta complete</em> screen sums up your season. The save stays open so you can look around.</li>
+          <li><strong>Friendlies use the English top-flight clubs.</strong> Career matches use every league.</li>
+        </ul>
+        <p>Some things are opened up so you can try them in one season: the stadium builder works from day one (the board approves projects and building runs about four times faster), and the kit editor stays open all season.</p>
+      </div>
+      <p><a class="totop" href="#">Back to the top</a></p>
+    </section>
+
+    <!-- 2 -->
+    <section id="controls">
+      <h2><span class="num">2</span>Controls</h2>
+      <p>Everything works with a controller, a keyboard or a mouse, and you can switch between them at any time. The pause menu and <strong>Settings › Controls</strong> list the controls for your chosen layout.</p>
+
+      <h3 id="menu-controls">Menus</h3>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Action</th><th>Controller</th><th>Keyboard</th></tr></thead>
+          <tbody>
+            <tr><td>Move between items</td><td>Left stick or D-pad</td><td><kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd> or <kbd>Tab</kbd></td></tr>
+            <tr><td>Select</td><td><kbd>A</kbd></td><td><kbd>Enter</kbd></td></tr>
+            <tr><td>Back</td><td><kbd>B</kbd></td><td><kbd>Esc</kbd></td></tr>
+            <tr><td>Previous / next tab</td><td><kbd>LB</kbd> / <kbd>RB</kbd></td><td><kbd>Q</kbd> / <kbd>E</kbd></td></tr>
+            <tr><td>Previous / next career section</td><td><kbd>LT</kbd> / <kbd>RT</kbd></td><td><kbd>1</kbd> to <kbd>7</kbd> jump straight to a section</td></tr>
+            <tr><td>Main action (Continue, Play match …)</td><td><kbd>Y</kbd></td><td><kbd>C</kbd></td></tr>
+            <tr><td>Adjust a slider</td><td>Left / right</td><td><kbd>←</kbd> / <kbd>→</kbd></td></tr>
+            <tr><td>Game menu in a career</td><td><kbd>Start</kbd></td><td><kbd>Esc</kbd> on the Home screen</td></tr>
+            <tr><td>Pause a match</td><td><kbd>Start</kbd></td><td><kbd>Esc</kbd></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The bar at the bottom of each screen shows the buttons that work there.</p>
+
+      <h3 id="attacking">Passing and crossing</h3>
+      <p>These tables use the default <strong>FC style</strong> layout. Where the <strong>Classic pixel</strong> layout differs, it is in brackets.</p>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Move</th><th>Controller</th><th>What it does</th></tr></thead>
+          <tbody>
+            <tr><td>Pass</td><td><kbd>A</kbd></td><td>A ground pass to the team-mate you aim at.</td></tr>
+            <tr><td>Lofted pass</td><td><kbd>A</kbd> <kbd>A</kbd> (quick double tap, FC style only)</td><td>Lifts the pass over opponents.</td></tr>
+            <tr><td>Driven pass</td><td><kbd>RB</kbd> + <kbd>A</kbd></td><td>A firmer, flatter pass that leaves at once.</td></tr>
+            <tr><td>Pass and go</td><td><kbd>LB</kbd> + <kbd>A</kbd></td><td>The passer runs on. Press <kbd>A</kbd> with no direction within about three seconds for the return ball into his path.</td></tr>
+            <tr><td>Through ball</td><td><kbd>Y</kbd></td><td>Into space ahead of a runner.</td></tr>
+            <tr><td>Lofted through ball</td><td><kbd>LB</kbd> + <kbd>Y</kbd>, or <kbd>Y</kbd> <kbd>Y</kbd> in FC style</td><td>Over the defence.</td></tr>
+            <tr><td>Cross</td><td><kbd>X</kbd> (<kbd>B</kbd>)</td><td>A floated cross from a wide position.</td></tr>
+            <tr><td>Whipped cross</td><td><kbd>X</kbd> <kbd>X</kbd> (<kbd>B</kbd> <kbd>B</kbd>)</td><td>Faster and flatter.</td></tr>
+            <tr><td>Driven cross</td><td><kbd>LB</kbd> + <kbd>RB</kbd> + <kbd>X</kbd> (<kbd>B</kbd>)</td><td>Leaves at once, low and hard.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 id="shooting">Shooting</h3>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Move</th><th>Controller</th><th>What it does</th></tr></thead>
+          <tbody>
+            <tr><td>Shot, header or volley</td><td>Hold and release <kbd>B</kbd> (<kbd>X</kbd>)</td><td>Hold longer for more power. Aim with the left stick. A light tap keeps it low; more power lifts it.</td></tr>
+            <tr><td>Low driven shot</td><td>Press <kbd>B</kbd> again before the strike</td><td>Keeps the shot low (FC style only).</td></tr>
+            <tr><td>Finesse shot</td><td><kbd>RB</kbd> + <kbd>B</kbd> (<kbd>RB</kbd> + <kbd>X</kbd>)</td><td>A curled, placed shot.</td></tr>
+            <tr><td>Chip</td><td><kbd>LB</kbd> + <kbd>B</kbd> (double-tap <kbd>X</kbd>)</td><td>Lifts it over the keeper.</td></tr>
+            <tr><td>Power shot</td><td><kbd>LB</kbd> + <kbd>RB</kbd> + <kbd>B</kbd> (<kbd>X</kbd>)</td><td>A short wind-up for extra pace, but less accurate.</td></tr>
+            <tr><td>Diving header or bicycle kick</td><td><kbd>LT</kbd> + <kbd>B</kbd> (<kbd>X</kbd>)</td><td>An acrobatic finish when the ball is in the air and there is space around you.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <figure>
+        <img src="img/guide/power_bars.png" alt="The power bar above a player's name, labelled HIGH for a shot and DRIVEN SHOT for an opponent" width="820" height="388" loading="lazy">
+        <figcaption>While you charge a pass or shot, a bar under your player's name fills and names the move (for example LOW, MID, HIGH, CHIP or FINESSE).</figcaption>
+      </figure>
+
+      <h3 id="moving">Moving and skills</h3>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Move</th><th>Controller</th><th>What it does</th></tr></thead>
+          <tbody>
+            <tr><td>Sprint</td><td>Hold <kbd>RT</kbd></td><td>Full speed. Tiring.</td></tr>
+            <tr><td>Controlled sprint</td><td>Hold <kbd>RB</kbd></td><td>Slightly slower, with tighter touches and sharper turns.</td></tr>
+            <tr><td>Stop the ball</td><td><kbd>RT</kbd> with no direction</td><td>Plants the ball and stops.</td></tr>
+            <tr><td>Close control, shield</td><td>Hold <kbd>LT</kbd></td><td>Small touches; near an opponent, puts your body between him and the ball. Hold it as a pass arrives for a softer first touch.</td></tr>
+            <tr><td>Step-over</td><td>Right stick left or right</td><td>A feint to one side.</td></tr>
+            <tr><td>Knock-on</td><td>Right stick up</td><td>Pushes the ball past a defender and bursts after it.</td></tr>
+            <tr><td>Drag-back</td><td>Right stick down</td><td>Pulls the ball back away from a challenge.</td></tr>
+            <tr><td>Roulette</td><td>Right stick down, then to the side</td><td>Spins away from the defender.</td></tr>
+            <tr><td>Body feint</td><td>Right stick up, then to the side</td><td>A shoulder drop that sends him the wrong way.</td></tr>
+            <tr><td>Flick-up</td><td>Click the right stick (<kbd>R3</kbd>)</td><td>Lifts the ball over a lunging tackle.</td></tr>
+            <tr><td>Touchline shouts</td><td>D-pad up / down / right</td><td>Push up, Keep it tight, Focus. Each lasts six minutes, one at a time, with a short rest before the next.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>With a defender close by, a skill move is a contest between the dribbler's skill and the defender's tackling: win it and he stumbles, lose it and he takes the ball. With nobody near, skill moves always work.</p>
+
+      <h3 id="defending">Defending</h3>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Move</th><th>Controller</th><th>What it does</th></tr></thead>
+          <tbody>
+            <tr><td>Standing tackle or shoulder challenge</td><td><kbd>B</kbd> (<kbd>X</kbd>)</td><td>A tackle from behind is much more likely to be a foul.</td></tr>
+            <tr><td>Slide tackle</td><td><kbd>X</kbd> (<kbd>B</kbd>)</td><td>Committed and risky.</td></tr>
+            <tr><td>Contain</td><td>Hold <kbd>A</kbd></td><td>Your player jockeys goal-side, about two metres off the man with the ball.</td></tr>
+            <tr><td>Team-mate contain</td><td>Hold <kbd>RB</kbd></td><td>The best-placed team-mate presses the ball carrier.</td></tr>
+            <tr><td>Switch player</td><td><kbd>LB</kbd>, or flick the right stick</td><td>A right-stick flick picks the team-mate in that direction.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 id="keeper">Goalkeeper</h3>
+      <p>When your keeper catches the ball, you take control of him.</p>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Move</th><th>Controller</th></tr></thead>
+          <tbody>
+            <tr><td>Short throw</td><td><kbd>A</kbd>; the stick picks the team-mate</td></tr>
+            <tr><td>Long kick</td><td><kbd>X</kbd> (<kbd>B</kbd>); the stick aims</td></tr>
+            <tr><td>Dive at a penalty</td><td>Left stick to the side (up for high) and <kbd>B</kbd> (<kbd>X</kbd>). Going too early is a guess a composed taker may punish; no dive means staying in the middle.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 id="set-pieces">Set pieces</h3>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Set piece</th><th>Controller</th><th>What it does</th></tr></thead>
+          <tbody>
+            <tr><td>Aim a free kick or penalty</td><td>Left stick</td><td>Moves a small marker on the goal (direct free kicks within 35 m).</td></tr>
+            <tr><td>Free-kick shot</td><td>Hold and release <kbd>B</kbd> (<kbd>X</kbd>)</td><td>The bar fills in about a second. The red end is over-hit: it climbs over your aim and, near full power, over the bar. The default strike dips over the wall.</td></tr>
+            <tr><td>Curled free kick</td><td><kbd>RB</kbd> + shoot</td><td>Slower, bent round the wall.</td></tr>
+            <tr><td>Driven free kick</td><td><kbd>LB</kbd> + <kbd>RB</kbd> + shoot</td><td>Flat and fast; needs a gap.</td></tr>
+            <tr><td>Bend during the run-up</td><td>Left stick across</td><td>Curls the ball towards that side.</td></tr>
+            <tr><td>Short free kick or cross</td><td><kbd>A</kbd> or <kbd>X</kbd> (<kbd>B</kbd>)</td><td>To the nearest free team-mate, or into the box on the side you aim.</td></tr>
+            <tr><td>Penalty</td><td>Hold and release <kbd>B</kbd> (<kbd>X</kbd>)</td><td>Too much power skies it; too little is weak.</td></tr>
+            <tr><td>Chipped penalty</td><td><kbd>LB</kbd> + shoot</td><td>Floats it down the middle.</td></tr>
+            <tr><td>Throw-in</td><td><kbd>LB</kbd> to cycle the options, then pass</td><td>Two to four team-mates show for the ball; the hint names the one you picked.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 id="keyboard">Keyboard in matches</h3>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Key</th><th>Action</th><th>Key</th><th>Action</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></td><td>Move and aim</td><td><kbd>Shift</kbd></td><td>Sprint (RT)</td></tr>
+            <tr><td><kbd>J</kbd></td><td>Pass; slide tackle when defending</td><td><kbd>Ctrl</kbd></td><td>RB</td></tr>
+            <tr><td><kbd>K</kbd></td><td>Shoot; standing tackle when defending</td><td><kbd>Q</kbd></td><td>LB, switch player</td></tr>
+            <tr><td><kbd>L</kbd></td><td>Through ball</td><td><kbd>Alt</kbd></td><td>LT</td></tr>
+            <tr><td><kbd>I</kbd></td><td>Cross, long ball, keeper's long kick</td><td><kbd>Space</kbd></td><td>Hold to contain; keeper's short throw</td></tr>
+            <tr><td><kbd>Z</kbd> <kbd>C</kbd> <kbd>R</kbd> <kbd>F</kbd></td><td>Skill moves (the right stick: left, right, up, down; two keys together for the roulette and body feint)</td><td><kbd>V</kbd></td><td>Flick-up</td></tr>
+            <tr><td><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></td><td>Touchline shouts</td><td><kbd>Esc</kbd></td><td>Pause</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Keyboard keys are the same in both controller layouts.</p>
+
+      <h3 id="layouts">Layouts and styles</h3>
+      <ul>
+        <li><strong>Controller layout:</strong> <em>FC style</em> (A pass, B shoot, X cross) is the default. <em>Classic pixel</em> (A pass, X shoot, B cross) swaps the shoot and cross buttons.</li>
+        <li><strong>Gameplay style:</strong> <em>Authentic</em> has a realistic tempo and normal tiredness for everyone. <em>Competitive</em> is quicker and snappier, the AI tackles and blocks a little less, and your controlled player ignores tiredness.</li>
+      </ul>
+      <p>Both are in <strong>Settings › Controls</strong> and apply at once.</p>
+      <p><a class="totop" href="#">Back to the top</a></p>
+    </section>
+
+    <!-- 3 -->
+    <section id="match">
+      <h2><span class="num">3</span>Playing a match</h2>
+
+      <h3 id="kickoff">Before kick-off</h3>
+      <p>Matches open with the team sheet. The teams then walk out with child mascots, line up and shake hands, and the camera pans along the line-ups (turn this off with <strong>Close-ups</strong> in Settings). In a career, <strong>Play match</strong> takes you to the dressing room first for a team talk (see <a href="#matchday">Match day</a>).</p>
+
+      <h3 id="on-pitch">On the pitch</h3>
+      <p>You control the player nearest the ball, marked with his number and name. The score and clock are at the top left and a radar of the whole pitch is at the bottom. The commentary ticker, if switched on, adds a line for each shot, save, foul, card, corner, goal, substitution and injury.</p>
+      <figure class="wide">
+        <img src="img/guide/ticker.jpg" alt="Live play: the score at the top left, the commentary ticker and radar at the bottom, and the controlled player's tag at the bottom right" width="1600" height="1000" loading="lazy">
+        <figcaption>Live play. The ticker runs along the bottom, with the radar in the middle and your player's tag on the right.</figcaption>
+      </figure>
+      <p>The weather changes how the match plays: wet and snowy turf changes grip, passing and bounce, puddles hold the ball up and wind carries long balls. Players tire as the match goes on, and fresh legs from the bench make a difference late on.</p>
+
+      <h3 id="referee">Referees and VAR</h3>
+      <ul>
+        <li>Each referee has a personality: some are strict, some show cards readily, some like to play advantage. When he plays advantage, an <em>Advantage</em> banner shows. If the advantage doesn't pay off within a couple of seconds, he brings play back for the foul, and he can still show a card at the next stoppage.</li>
+        <li>Fouls are acted out before the whistle: a shirt pull, a push, a trip or a tackle through the back.</li>
+        <li>VAR checks goals and penalty decisions, including fouls in the area the referee missed and offsides the assistant missed. It is used where real football uses it: top divisions and the later rounds of big cups. Hold <kbd>A</kbd> to speed up a review. You can switch VAR off in Settings.</li>
+        <li>After a substitution or a red card, the player leaving walks off before play restarts. Hold <kbd>A</kbd> to hurry him along.</li>
+      </ul>
+      <div class="pair">
+        <figure><img src="img/freekick.jpg" alt="A free kick: the taker lines up in front of the defensive wall" width="1440" height="810" loading="lazy"><figcaption>A free kick: aim the marker, then strike.</figcaption></figure>
+        <figure><img src="img/var.jpg" alt="A VAR check on a goal" width="1440" height="810" loading="lazy"><figcaption>A VAR check. Hold A to speed it up.</figcaption></figure>
+      </div>
+
+      <h3 id="goals">Goals and replays</h3>
+      <p>After a goal, the scorer runs to his fans and celebrates, his team-mates join him, and a replay follows. Press <kbd>A</kbd> to skip the celebration, <kbd>A</kbd> again to skip the replay, and once more to skip the walk back for kick-off. To keep a goal, save it from the pause menu (see <a href="#replays">Replays</a>).</p>
+
+      <h3 id="pause">The pause menu</h3>
+      <p>Press <kbd>Start</kbd> or <kbd>Esc</kbd> to pause.</p>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Option</th><th>What it does</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Resume</strong></td><td>Back to the match.</td></tr>
+            <tr><td><strong>Team talk</strong></td><td>At half-time in a career: pick a tone (calm, encourage, demand more, praise or criticise) and, if you like, a word with one player. Each player's reaction shows beside his name.</td></tr>
+            <tr><td><strong>Substitutions</strong></td><td>Your eleven with their condition and cards, and the bench beside them. Pick the player to come off, then the one to go on.</td></tr>
+            <tr><td><strong>Tactics</strong></td><td>Formation, mentality (from very defensive to very attacking) and the four team instructions, plus player roles. <kbd>LB</kbd> / <kbd>RB</kbd> switch between Substitutions, Tactics and Roles.</td></tr>
+            <tr><td><strong>Settings</strong></td><td>Volume, the controls list, <strong>Save goal replay</strong> and <strong>Save last 6 seconds</strong>.</td></tr>
+            <tr><td><strong>Quit</strong></td><td>Leave the match (it asks you to confirm).</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="pair">
+        <figure><img src="img/guide/pause_tactics.png" alt="The pause menu's Tactics page: formation list, mentality and instructions beside a pitch preview" width="1600" height="1000" loading="lazy"><figcaption>Pause › Tactics: formation, mentality and instructions.</figcaption></figure>
+        <figure><img src="img/guide/halftime.jpg" alt="The half-time team talk: tones on the left, the players' reactions on the right" width="1600" height="1000" loading="lazy"><figcaption>The half-time team talk.</figcaption></figure>
+      </div>
+
+      <h3 id="full-time">Full time</h3>
+      <p>The full-time screen shows the score, scorers, match statistics, a shot map and heat maps. In a career the result counts once you press <strong>Continue</strong> here, whether you played the match or simulated it. Before that you can give an optional TV interview: pick an answer for each question, or leave it and come back. Your answers can turn up in the papers and in later press conferences.</p>
+      <div class="pair">
+        <figure><img src="img/guide/full_time.png" alt="The full-time screen with statistics, a shot map and heat maps" width="1600" height="1000" loading="lazy"><figcaption>Full time: statistics, shot map and heat maps.</figcaption></figure>
+        <figure><img src="img/guide/interview.png" alt="The post-match TV interview with answer choices" width="1600" height="900" loading="lazy"><figcaption>The optional post-match interview.</figcaption></figure>
+      </div>
+      <p><a class="totop" href="#">Back to the top</a></p>
+    </section>
+
+    <!-- 4 -->
+    <section id="quick-match">
+      <h2><span class="num">4</span>Quick match</h2>
+      <p>A one-off friendly with no career attached. Choose <strong>Quick match</strong> on the main menu, then:</p>
+      <ol>
+        <li>Pick your club from the list.</li>
+        <li>Pick the opponent and choose your kit.</li>
+        <li>Press <strong>Kick off</strong>.</li>
+      </ol>
+      <p>Your settings for difficulty, half length, weather, lighting and stadium apply. In the beta, friendlies use the English top-flight clubs.</p>
+      <figure class="wide">
+        <img src="img/guide/quick_match.png" alt="Quick match: the club list in the middle and the match set-up with kits and opponent on the right" width="1600" height="900" loading="lazy">
+        <figcaption>Quick match: clubs in the middle, kits and opponent on the right.</figcaption>
+      </figure>
+      <p><a class="totop" href="#">Back to the top</a></p>
+    </section>
+
+    <!-- 5 -->
+    <section id="career">
+      <h2><span class="num">5</span>Career: getting started</h2>
+      <p>In a career you manage a club through a season: you play its matches (or simulate them) and run everything around them, from the squad and transfers to the stadium and the press.</p>
+
+      <h3 id="new-career">A new career</h3>
+      <ol class="steps">
+        <li><strong>You.</strong> On the main menu choose <strong>New career</strong>. Enter your name, age and nationality, and an optional name for the career, then press <strong>Start new career</strong>. Name, age and nationality are fixed once the career starts.</li>
+        <li><strong>Outfit.</strong> Choose what you wear on the touchline: a suit, a tracksuit, a coat and more, in colours of your choice. You can skip this and change it later under <strong>Manager › Outfit</strong>.</li>
+        <li><strong>First job.</strong> You start as an unattached manager. Apply for a job in the job centre (below).</li>
+      </ol>
+      <figure class="wide">
+        <img src="img/guide/new_career.png" alt="The Careers screen with the New career card: name, age, nationality and career name" width="1600" height="900" loading="lazy">
+        <figcaption>New career: your details, then Start new career.</figcaption>
+      </figure>
+
+      <h3 id="first-job">Your first job</h3>
+      <p>The job centre (<strong>Manager › Jobs</strong>) lists clubs by country and division, with each club's squad strength and budget. Clubs marked <em>Vacant</em> have a caretaker in charge.</p>
+      <ol>
+        <li>Press <strong>Interview</strong> beside a club. The board explains what it wants, then asks you questions.</li>
+        <li>Boards take a few days to reply. Press <strong>Advance</strong> (or the main action, <strong>Wait for a reply</strong>) to let the days pass; it stops when a board answers.</li>
+        <li>When an offer arrives, choose <strong>Review offer</strong> to negotiate and accept it.</li>
+      </ol>
+      <p>Bigger jobs need managerial experience (XP). A button that says "XP needed" shows how much. You earn experience from results, and more from trophies and good seasons.</p>
+      <figure class="wide">
+        <img src="img/guide/jobs.png" alt="The job centre: vacancies with Interview buttons on the left, the manager profile and applications on the right" width="1600" height="900" loading="lazy">
+        <figcaption>Manager › Jobs: vacancies on the left, your profile and applications on the right.</figcaption>
+      </figure>
+
+      <h3 id="getting-around">Getting around</h3>
+      <ul>
+        <li><strong>The menu on the left</strong> holds the sections: Home, Squad, Transfers, Club, Competitions, Inbox and Manager, then Settings and Save &amp; exit. <kbd>LT</kbd> / <kbd>RT</kbd> or the number keys <kbd>1</kbd>–<kbd>7</kbd> jump between sections.</li>
+        <li><strong>Tabs</strong> along the top right switch the pages of a section, with <kbd>LB</kbd> / <kbd>RB</kbd> or <kbd>Q</kbd> / <kbd>E</kbd>.</li>
+        <li><strong>The header</strong> shows your club, league position, the date, the next match and the main action button. Press <kbd>Y</kbd> or <kbd>C</kbd> to use it from any screen.</li>
+        <li><strong>The game menu</strong> (<kbd>Start</kbd>, or <kbd>Esc</kbd> on Home) has Back to game, Save now, Settings, Save and go to main menu, and Save and quit game.</li>
+      </ul>
+      <figure class="wide">
+        <img src="img/guide/hub.png" alt="The career hub: the next match, to-do list, league table and club pulse" width="1600" height="900" loading="lazy">
+        <figcaption>Home › Dashboard. Next match, things to do, the latest news, the league and the club's mood.</figcaption>
+      </figure>
+
+      <h3 id="season">How a season moves</h3>
+      <p>The main action button moves the career on. It changes with the situation:</p>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Button</th><th>When</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Continue</strong></td><td>Most days. Moves to the next event and says how many days are left to kick-off. It stops when something needs you, such as a message to answer.</td></tr>
+            <tr><td><strong>Play match</strong> / <strong>Simulate</strong></td><td>On match day. Play it yourself, or simulate it and go straight to the result.</td></tr>
+            <tr><td><strong>Set new kits</strong></td><td>At the start of the season, while you choose this season's kits.</td></tr>
+            <tr><td><strong>Deadline day</strong></td><td>The last day of a transfer window, when the final hours play out on the Transfers screen.</td></tr>
+            <tr><td><strong>Find a club</strong> / <strong>Wait for a reply</strong></td><td>When you are out of work.</td></tr>
+            <tr><td><strong>Season review</strong></td><td>When the season is over.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The game saves your career each time you press Continue and after every match. Transfer windows follow each country's real dates; in England the summer window closes on 1 September and the winter window runs through January.</p>
+
+      <h3 id="matchday">Match day</h3>
+      <ol class="steps">
+        <li><strong>Pick your team.</strong> Check the line-up and tactics (Squad). The Home dashboard has a <strong>Pick line-up</strong> button and lets you choose which kit to wear.</li>
+        <li><strong>Play match</strong> opens the dressing room. Pick a tone for the team talk and, if you like, a word with one player. Each player reacts by his temperament, mood and the occasion, and the effect is small and fades during the first half. <strong>Kick off</strong> without a talk skips it.</li>
+        <li><strong>Play.</strong> At half-time, the pause menu offers a second team talk.</li>
+        <li><strong>Full time.</strong> Give the TV interview if you like, then press <strong>Continue</strong> to confirm the result. A round-up of the other results follows.</li>
+      </ol>
+      <figure class="wide">
+        <img src="img/guide/dressing_room.png" alt="The dressing room before kick-off: team-talk tones and each player's reaction" width="1600" height="1000" loading="lazy">
+        <figcaption>The dressing room: the team talk before kick-off.</figcaption>
+      </figure>
+      <p><a class="totop" href="#">Back to the top</a></p>
+    </section>
+
+    <!-- 6 -->
+    <section id="sections">
+      <h2><span class="num">6</span>Career: the sections</h2>
+      <div class="cards">
+        <a href="#home"><strong>Home</strong><span>Dashboard and fixtures</span></a>
+        <a href="#squad"><strong>Squad</strong><span>Line-up, tactics, training, contracts, academy, medical</span></a>
+        <a href="#transfers"><strong>Transfers</strong><span>Search, bids, loans, scouting</span></a>
+        <a href="#club"><strong>Club</strong><span>Board, fans, kits, sponsors, stadium, finances</span></a>
+        <a href="#competitions"><strong>Competitions</strong><span>League, cups, media and newspapers</span></a>
+        <a href="#inbox"><strong>Inbox</strong><span>Messages and press conferences</span></a>
+        <a href="#manager"><strong>Manager</strong><span>Jobs, international, outfit, honours</span></a>
+      </div>
+
+      <h3 id="home">Home</h3>
+      <ul>
+        <li><strong>Dashboard:</strong> the next match and which kit you'll wear, a to-do list, the latest news, the league table and the club's mood (fans, board, squad morale, budget).</li>
+        <li><strong>Fixtures:</strong> the whole season, with your record and form so far.</li>
+      </ul>
+      <figure class="wide"><img src="img/guide/hub_fixtures.png" alt="Home › Fixtures: the season's league fixtures and the season record" width="1600" height="900" loading="lazy"><figcaption>Home › Fixtures.</figcaption></figure>
+
+      <h3 id="squad">Squad</h3>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Tab</th><th>What you do there</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Line-up</strong></td><td>Choose the formation and mentality, the starting eleven and substitutes. Select or drag a player onto a spot on the pitch to swap. Set the captain, vice-captain and the takers for penalties, free kicks and corners, or leave them on Auto. Each player shows his fitness, morale and form.</td></tr>
+            <tr><td><strong>Tactics</strong></td><td>Team instructions (pressing, defensive line, width, tempo), a role for each position with advice on who suits it, your shape with the ball, and how the next opponent plays.</td></tr>
+            <tr><td><strong>Training</strong></td><td>The week's intensity and focus, with a table of its effects; hire and release coaches; individual programmes for up to five players. Hard training brings more injury risk.</td></tr>
+            <tr><td><strong>Contracts</strong></td><td>Every contract and when it ends. Contracts are never renewed automatically: a player you don't re-sign leaves as a free agent, and from 1 January other clubs can agree pre-contracts with him. Open talks to offer a new deal.</td></tr>
+            <tr><td><strong>Player talks</strong></td><td>Players come to you with worries and good news. Your answers can mean promises (more games, a new contract) with a deadline. Keep them, or face the consequences.</td></tr>
+            <tr><td><strong>Academy</strong></td><td>Your youth squad, their development plans and youth trials. Promote players to the first team when they are ready.</td></tr>
+            <tr><td><strong>Medical</strong></td><td>Hire a head physio, sports scientist and club doctor; see who is in the treatment room, the injury-risk list and this season's injuries.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="pair">
+        <figure><img src="img/guide/squad.png" alt="Squad › Line-up: the player list, the pitch and the selected player's card" width="1600" height="900" loading="lazy"><figcaption>Squad › Line-up.</figcaption></figure>
+        <figure><img src="img/guide/tactics.png" alt="Squad › Tactics: team instructions, player roles and the shape with the ball" width="1600" height="900" loading="lazy"><figcaption>Squad › Tactics.</figcaption></figure>
+      </div>
+      <div class="pair">
+        <figure><img src="img/guide/training.png" alt="Squad › Training: intensity, focus, effects and coaching staff" width="1600" height="900" loading="lazy"><figcaption>Squad › Training.</figcaption></figure>
+        <figure><img src="img/guide/contracts.png" alt="Squad › Contracts: every contract with its end date and status" width="1600" height="900" loading="lazy"><figcaption>Squad › Contracts.</figcaption></figure>
+      </div>
+      <div class="pair">
+        <figure><img src="img/guide/academy.png" alt="Squad › Academy: the youth squad and the selected prospect" width="1600" height="900" loading="lazy"><figcaption>Squad › Academy.</figcaption></figure>
+        <figure><img src="img/guide/medical.png" alt="Squad › Medical: the medical department, injury risk and staff to hire" width="1600" height="900" loading="lazy"><figcaption>Squad › Medical.</figcaption></figure>
+      </div>
+
+      <h3 id="transfers">Transfers</h3>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Tab</th><th>What you do there</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Overview</strong></td><td>Whether the window is open and when it closes, your budget and wage room, your live deals and offers, loans in and out, and the league's transfer news.</td></tr>
+            <tr><td><strong>Search</strong></td><td>Filter the world's players by name, position and rating, or show only players within your budget, free agents, contracts ending in June, wonderkids or under-21s. Open a player to bid, shortlist him or send a scout.</td></tr>
+            <tr><td><strong>Scouting</strong></td><td>Hire scouts, give them assignments and read their reports. A scout's judgement decides how sure his report is.</td></tr>
+            <tr><td><strong>Shortlist</strong></td><td>Players you are watching.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>Buying a player</strong> happens in two steps: agree a fee with his club, then agree personal terms with the player's agent, who tells you what the player needs before he says yes. Talks stay open if you step away. <strong>Loans</strong> work the same way, and you can propose the loan's length, the share of his wages you pay, a loan fee and an option to buy.</p>
+      <div class="pair">
+        <figure><img src="img/guide/transfers.png" alt="Transfers › Overview: the window, budget, deals and the league wire" width="1600" height="900" loading="lazy"><figcaption>Transfers › Overview.</figcaption></figure>
+        <figure><img src="img/guide/transfer_search.png" alt="Transfers › Search: filters, results and a player profile" width="1600" height="900" loading="lazy"><figcaption>Transfers › Search.</figcaption></figure>
+      </div>
+      <figure class="wide"><img src="img/guide/scouting.png" alt="Transfers › Scouting: the recruitment desk and scouts available to hire" width="1600" height="900" loading="lazy"><figcaption>Transfers › Scouting: hire scouts and send them on assignments.</figcaption></figure>
+
+      <h3 id="club">Club</h3>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Tab</th><th>What you do there</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Board</strong></td><td>The board's confidence in you, its direction and the season objectives (which you can negotiate at a board meeting), decisions waiting in meetings, and requests for investment.</td></tr>
+            <tr><td><strong>Fans</strong></td><td>Supporter mood, ticket and matchday prices for the season, matchday business, the supporter forum and tifos.</td></tr>
+            <tr><td><strong>Kits</strong></td><td>This season's kits, past seasons, and the kit for the next match. <strong>Change kits</strong> lets you keep last season's, design your own in the kit editor, or generate a set from a colour scheme. Fans give their verdict, and you set the replica shirt price.</td></tr>
+            <tr><td><strong>Sponsors</strong></td><td>The shirt sponsor's deal, offers to choose from when a deal ends, renewals, and where the sponsor sits on the shirt.</td></tr>
+            <tr><td><strong>Stadium</strong></td><td>Your ground, building work under way and the project desk: pick a project (expand a stand, hospitality boxes, catering, a club shop and more), choose how to pay for it and send it to the board. Name a finished stand, or sell the naming rights.</td></tr>
+            <tr><td><strong>History</strong></td><td>The club's story, its records, the season archive and a gallery.</td></tr>
+            <tr><td><strong>Finances</strong></td><td>The balance and this season's result, the wage bill, a projection to the end of the season, a monthly statement and the latest transactions. Each country uses its own currency.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="pair">
+        <figure><img src="img/guide/board.png" alt="Club › Board: opinion, confidence, objectives and investment" width="1600" height="900" loading="lazy"><figcaption>Club › Board.</figcaption></figure>
+        <figure><img src="img/guide/fans.png" alt="Club › Fans: mood tiles and season pricing sliders" width="1600" height="900" loading="lazy"><figcaption>Club › Fans.</figcaption></figure>
+      </div>
+      <div class="pair">
+        <figure><img src="img/guide/kits.png" alt="Club › Kits: this season's five kits and the selected strip" width="1600" height="900" loading="lazy"><figcaption>Club › Kits.</figcaption></figure>
+        <figure><img src="img/guide/kit_editor.png" alt="The kit editor: strips, pattern and colour controls and a preview" width="1600" height="900" loading="lazy"><figcaption>The kit editor.</figcaption></figure>
+      </div>
+      <div class="pair">
+        <figure><img src="img/guide/stadium.png" alt="Club › Stadium: the ground, stand names and new projects" width="1600" height="900" loading="lazy"><figcaption>Club › Stadium.</figcaption></figure>
+        <figure><img src="img/guide/finances.png" alt="Club › Finances: balance, wages, projection and the board's view" width="1600" height="900" loading="lazy"><figcaption>Club › Finances.</figcaption></figure>
+      </div>
+      <div class="pair">
+        <figure><img src="img/guide/sponsors.png" alt="Club › Sponsors: four sponsor offers to choose from and the shirt preview" width="1600" height="900" loading="lazy"><figcaption>Club › Sponsors: choosing a shirt sponsor.</figcaption></figure>
+        <figure><img src="img/guide/history.png" alt="Club › History: the club's story as a timeline beside a club card" width="1600" height="900" loading="lazy"><figcaption>Club › History.</figcaption></figure>
+      </div>
+
+      <h3 id="competitions">Competitions</h3>
+      <ul>
+        <li><strong>League:</strong> any division's table, with promotion and relegation places marked, and the top scorers.</li>
+        <li><strong>Cups:</strong> one card per cup you are in, with the next tie and the route so far.</li>
+        <li><strong>Media:</strong> the team of the week, the writers and pundits who cover your division, and what they have written about your club. The <strong>Papers</strong> page shows today's newspapers, one per style (tabloid, broadsheet, local), reporting the matches you played.</li>
+      </ul>
+      <div class="pair">
+        <figure><img src="img/guide/table.png" alt="Competitions › League: the table and top scorers" width="1600" height="900" loading="lazy"><figcaption>Competitions › League.</figcaption></figure>
+        <figure><img src="img/guide/paper.png" alt="A newspaper front page in the Media section" width="1600" height="900" loading="lazy"><figcaption>Competitions › Media › Papers.</figcaption></figure>
+      </div>
+      <div class="pair">
+        <figure><img src="img/guide/cups.png" alt="Competitions › Cups: a card for each cup with the next tie" width="1600" height="900" loading="lazy"><figcaption>Competitions › Cups.</figcaption></figure>
+        <figure><img src="img/guide/media.png" alt="Competitions › Media: the writers and pundits of the division" width="1600" height="900" loading="lazy"><figcaption>Competitions › Media.</figcaption></figure>
+      </div>
+
+      <h3 id="inbox">Inbox and the press</h3>
+      <p>Messages arrive from the board, staff, players, other clubs and the press. Filter them by All, Unread, Action, Transfers, Club or Matches; a message is marked read when you open it. Messages under <em>Action</em> need an answer.</p>
+      <p><strong>Press conferences</strong> come before matches. Each question has answers in different tones; you can also write your own answer, or leave and come back later. Reporters chase headlines and quote your old answers back at you, and the papers print the story afterwards.</p>
+      <figure class="wide"><img src="img/guide/inbox.png" alt="The inbox: filter chips, the message list and the reading pane" width="1600" height="900" loading="lazy"><figcaption>The inbox.</figcaption></figure>
+
+      <h3 id="manager">Manager</h3>
+      <ul>
+        <li><strong>Jobs:</strong> vacancies, your applications and approaches from other clubs, and <strong>Resign</strong> (it asks you to confirm).</li>
+        <li><strong>International:</strong> national teams can offer you a job once you have enough experience and a completed club season.</li>
+        <li><strong>Outfit:</strong> your touchline outfit. Save up to three, or choose <em>Auto</em> to wear a coat in rain and cold and a polo in the sun.</li>
+        <li><strong>Honours:</strong> your trophy cabinet. Choose <strong>Celebrate again</strong> on a trophy to replay its celebration.</li>
+      </ul>
+      <div class="pair">
+        <figure><img src="img/guide/outfit.png" alt="Manager › Outfit: the manager sprite with style and colour choices" width="1600" height="900" loading="lazy"><figcaption>Manager › Outfit.</figcaption></figure>
+        <figure><img src="img/guide/honours.png" alt="Manager › Honours: an empty trophy cabinet waiting for the first trophy" width="1600" height="900" loading="lazy"><figcaption>Manager › Honours.</figcaption></figure>
+      </div>
+      <p><a class="totop" href="#">Back to the top</a></p>
+    </section>
+
+    <!-- 7 -->
+    <section id="jobs">
+      <h2><span class="num">7</span>Jobs, sackings and the end of the beta</h2>
+      <ul>
+        <li><strong>Job security:</strong> the board judges results, the season objectives and what the fans think. If things go badly it warns you first, then can dismiss you. AI clubs sack their managers too. You can switch sackings off with <strong>Manager sackings</strong> in Settings.</li>
+        <li><strong>Out of work:</strong> after a sacking or a resignation you go back to the job centre with your experience. The season carries on while you look for a new club.</li>
+        <li><strong>Moving on:</strong> other clubs may approach you with an offer. Review, negotiate, accept or decline it in <strong>Manager › Jobs</strong> within seven days.</li>
+        <li><strong>End of the beta season:</strong> the <em>Beta complete</em> screen sums up your season: every club you managed with its record, the final table, the top scorer, your honours and any stands you built. You can write a note there, saved on your PC as <code>beta_feedback.txt</code> for you to attach to a bug report if you want. The game never sends it anywhere.</li>
+      </ul>
+      <p><a class="totop" href="#">Back to the top</a></p>
+    </section>
+
+    <!-- 8 -->
+    <section id="saves">
+      <h2><span class="num">8</span>Saving and loading</h2>
+      <ul>
+        <li><strong>Automatic saving:</strong> your career is saved each time you press Continue, after every match and after many single actions. To save at any moment, open the game menu (<kbd>Start</kbd>, or <kbd>Esc</kbd> on Home) and choose <strong>Save now</strong>.</li>
+        <li><strong>Leaving:</strong> <strong>Save &amp; exit</strong> at the bottom of the left menu saves and returns to the main menu.</li>
+        <li><strong>Several careers:</strong> each career has its own save. <strong>Load career</strong> lists them; press <kbd>A</kbd> on one to continue it.</li>
+        <li><strong>Backups:</strong> every save keeps the previous one as a backup. If a save is ever damaged, the game opens it from the backup, keeps the damaged copy and tells you. If a save fails (a full disk, for example), the game says so and your previous save stays as it was.</li>
+        <li><strong>Versions:</strong> a save made by 1.5.107 can't be opened by older versions of the game. Saves from the beta may not work in later versions.</li>
+      </ul>
+      <figure class="wide"><img src="img/guide/careers.png" alt="The Careers screen listing a saved career beside the New career card" width="1600" height="900" loading="lazy"><figcaption>Load career: your saved careers on the left, a new career on the right.</figcaption></figure>
+      <p><a class="totop" href="#">Back to the top</a></p>
+    </section>
+
+    <!-- 9 -->
+    <section id="replays">
+      <h2><span class="num">9</span>Replays</h2>
+      <p>To keep a highlight, pause the match, open <strong>Settings</strong> and choose <strong>Save goal replay</strong> (the latest goal) or <strong>Save last 6 seconds</strong>. Watch them under <strong>Replays</strong> on the main menu, where you can scrub through the timeline and change the speed.</p>
+      <p>Replays are recordings of the players' movements, not video files: the stadium is rebuilt around them, and the crowd and sound are not recorded. They stay after you restart the game.</p>
+      <figure class="wide"><img src="img/guide/replays.png" alt="The Replays screen with no saved replays yet and a Quick match button" width="1600" height="900" loading="lazy"><figcaption>Replays, before any are saved.</figcaption></figure>
+      <p><a class="totop" href="#">Back to the top</a></p>
+    </section>
+
+    <!-- 10 -->
+    <section id="settings">
+      <h2><span class="num">10</span>Settings</h2>
+      <p>Open <strong>Settings</strong> from the main menu, the left menu in a career, the game menu, or the pause menu in a match (volume and controls only). Changes save at once.</p>
+      <div class="tablewrap">
+        <table>
+          <caption>Match</caption>
+          <thead><tr><th>Setting</th><th>Choices and what it does</th></tr></thead>
+          <tbody>
+            <tr><td>Difficulty</td><td>Amateur, Semi-Pro (default), Professional, World Class. Raises the skill of every AI footballer on the pitch.</td></tr>
+            <tr><td>Half length</td><td>30 to 600 seconds per half (default 150).</td></tr>
+            <tr><td>Stadium</td><td>Automatic (by the club's division), or one stadium size for every match.</td></tr>
+            <tr><td>Weather</td><td>Dynamic fronts, Clear, Overcast, Rain, Heavy rain, Snow, Fog, Hot sun. Applies from the next match.</td></tr>
+            <tr><td>Match lighting</td><td>Automatic (varied kick-off times), Daylight, Dusk, Night with floodlights.</td></tr>
+            <tr><td>Shirt sponsors</td><td>On or off: invented sponsor logos on shirts.</td></tr>
+            <tr><td>Commentary</td><td>The ticker with a line for each shot, save, foul, card and goal.</td></tr>
+            <tr><td>Close-ups</td><td>Close shots of faces: the line-ups before kick-off and the scorer after a goal.</td></tr>
+            <tr><td>Manager sackings</td><td>Whether the board can dismiss you (and AI managers).</td></tr>
+            <tr><td>Bench cutaways</td><td>A short shot of the dugout after goals and substitutions. Press <kbd>A</kbd> to skip it.</td></tr>
+            <tr><td>Pitch invasions</td><td>Home fans run on after a title, promotion, great escape, cup final or semi-final win.</td></tr>
+            <tr><td>VAR</td><td>On where real football uses it, or off.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="tablewrap">
+        <table>
+          <caption>Display, sound, controls and updates</caption>
+          <thead><tr><th>Setting</th><th>Choices and what it does</th></tr></thead>
+          <tbody>
+            <tr><td>Appearance</td><td>Stadium navy or Midnight navy menus.</td></tr>
+            <tr><td>Player sprites</td><td>Classic; Sharp (cleaner far-away players); Detailed (Sharp with darker edges, kit lines and richer shading).</td></tr>
+            <tr><td>Volume</td><td>0 to 100%.</td></tr>
+            <tr><td>Controller layout</td><td>FC style or Classic pixel (see <a href="#layouts">Layouts and styles</a>).</td></tr>
+            <tr><td>Gameplay style</td><td>Authentic or Competitive.</td></tr>
+            <tr><td>Check for updates</td><td>On or off, plus <strong>Check now</strong>. Shown in the downloadable beta.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="pair">
+        <figure><img src="img/guide/settings.png" alt="Settings: match options on the left, controls on the right" width="1600" height="900" loading="lazy"><figcaption>Settings: match options and controls.</figcaption></figure>
+        <figure><img src="img/guide/update_settings.png" alt="Settings › Updates: Check for updates and Check now" width="1600" height="900" loading="lazy"><figcaption>Settings › Updates.</figcaption></figure>
+      </div>
+      <p>In a career, Settings has two more tabs: <strong>Data pack</strong> (see <a href="#data-pack">below</a>) and <strong>Rules</strong>, a guide to the laws of the game as the referees apply them.</p>
+      <figure class="wide"><img src="img/guide/rules.png" alt="Settings › Rules: a contents list and the rules guide" width="1600" height="900" loading="lazy"><figcaption>Settings › Rules.</figcaption></figure>
+      <p><a class="totop" href="#">Back to the top</a></p>
+    </section>
+
+    <!-- 11 -->
+    <section id="data-pack">
+      <h2><span class="num">11</span>Data pack</h2>
+      <p>The data pack lets you rename clubs, players, grounds and competitions, recolour kits, add crests and change shirt sponsors. Export the game's data from <strong>Settings › Data pack</strong> in a career, edit the files in a spreadsheet, then check and import them.</p>
+      <p><a href="data-pack.html"><strong>Read the data pack guide</strong></a> for step-by-step instructions, the rules for each file and fixes for common problems.</p>
+      <figure class="wide"><img src="img/datapack/hub_after.png" alt="The career hub after importing a data pack: a renamed club with its own crest and kit" width="1600" height="900" loading="lazy"><figcaption>A club renamed with the data pack, with its own crest, kit and sponsor.</figcaption></figure>
+      <p><a class="totop" href="#">Back to the top</a></p>
+    </section>
+
+    <!-- 12 -->
+    <section id="files">
+      <h2><span class="num">12</span>Where your files are</h2>
+      <p>Your saves and settings live in <code>%APPDATA%\Poly Football Stadium Edition\</code>, not in the game folder. That means you can replace the game folder with a new download and keep your careers. Paste the path into the File Explorer address bar to open it.</p>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>What</th><th>Where</th></tr></thead>
+          <tbody>
+            <tr><td>Career saves and their backups</td><td><code>careers\</code></td></tr>
+            <tr><td>Settings</td><td><code>settings.cfg</code></td></tr>
+            <tr><td>Saved replays</td><td><code>replays\</code></td></tr>
+            <tr><td>Data pack export</td><td><code>data_pack\</code></td></tr>
+            <tr><td>Installed data packs</td><td><code>data_packs\</code></td></tr>
+            <tr><td>Your beta feedback note</td><td><code>beta_feedback.txt</code></td></tr>
+            <tr><td>Patches</td><td>The <code>patches</code> folder next to <code>PixelStadiumSoccer_Beta.exe</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><a class="totop" href="#">Back to the top</a></p>
+    </section>
+
+    <!-- 13 -->
+    <section id="help">
+      <h2><span class="num">13</span>Problems and help</h2>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Problem</th><th>What to do</th></tr></thead>
+          <tbody>
+            <tr><td>Windows says it protected your PC</td><td>The game isn't code-signed. Choose <strong>More info › Run anyway</strong>.</td></tr>
+            <tr><td>The game doesn't start, or the screen stays black</td><td>The game needs a graphics card with Vulkan support. Update your graphics driver from the card maker's website.</td></tr>
+            <tr><td>A patch doesn't show</td><td>Check that the main menu says "(patch)" after the version. If not, the file is in the wrong folder, was renamed, or is for a different base version (the <code>base_1.5.93</code> part of its name must match your download).</td></tr>
+            <tr><td>I can't find the Data pack tab</td><td>It appears in Settings once a career is loaded.</td></tr>
+            <tr><td>A save was "opened from its backup"</td><td>The latest save was damaged, so the game used the backup. The damaged file is kept beside it.</td></tr>
+            <tr><td>At 1280×720 the version line is pushed off the main menu</td><td>A known issue while the first-start update question is showing. Answer the question and it goes away.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>Report a bug or share an idea</h3>
+      <p>Open an <a href="https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/issues">issue on GitHub</a>. Say what you were doing and which club you were managing, and attach a screenshot if you can. The <a href="https://github.com/TristanHopkins2000/Pixel-Stadium-Beta#known-issues">known issues</a> are listed on the beta page.</p>
+      <p><a class="totop" href="#">Back to the top</a></p>
+    </section>
+  </article>
+</div>
+
+<footer>
+  <div class="in">
+    <p>Every club, player, ground, competition, sponsor and broadcaster in Pixel Stadium Soccer is fictional. The game is not affiliated with or endorsed by any real club, league or organisation.</p>
+    <p>Made with the Godot Engine. © 2026 the Pixel Stadium Soccer developer.</p>
+  </div>
+</footer>
+</body>
+</html>
