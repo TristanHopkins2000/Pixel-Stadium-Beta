@@ -1,12 +1,12 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.106
+# Pixel Stadium Soccer: Public Beta 1.5.107
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.106 (23.4 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
+1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.107 (23.4 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -42,6 +42,18 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 - **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.93` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.107
+
+**Saving is about three times faster again.** A new career now saves in about half a second, down from 1.4 seconds in 1.5.106 and 3.2 seconds before that. Loading takes about half as long as before, and save files are about a quarter of the size. The game saves after many single actions, so this cuts out a lot of small pauses.
+
+![Time to save a new career: 3.2 s in 1.5.105, 1.4 s in 1.5.106, 0.5 s in 1.5.107](screenshots/1.5.107/02_save_times.png)
+
+Your saves are converted to the new format the next time the game saves them. A save made by 1.5.107 can't be opened by an older version of the game, which reports it as unreadable. If you want to keep a career playable in an older version, make a copy of its save first.
+
+**Indirect free kicks close to goal.** Sometimes an indirect free kick is given inside the box, closer to goal than the 9.15 m a wall has to keep, for example for a back-pass the keeper picked up. The wall used to try to stand behind the goal, and the kick could hang for ten seconds before going ahead. Now the wall lines up on the goal line between the posts, as the Laws of the Game allow, and the kick goes ahead straight away.
+
+![An indirect free kick close to goal: the wall on the goal line between the posts](screenshots/1.5.107/01_goal_line_wall.png)
 
 ## What's new in 1.5.106
 
