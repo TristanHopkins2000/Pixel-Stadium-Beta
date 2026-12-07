@@ -4,6 +4,8 @@
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
 
+**[Watch the trailer and see what's in the game](https://tristanhopkins2000.github.io/Pixel-Stadium-Beta/)**
+
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
 1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.107 (23.4 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).

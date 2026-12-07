@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pixel Stadium Soccer</title>
+<meta name="description" content="Retro pixel football: play the matches yourself and run the club. Free public beta for Windows, with one full season and any of 660 clubs.">
+<link rel="canonical" href="https://tristanhopkins2000.github.io/Pixel-Stadium-Beta/">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pixel Stadium Soccer">
+<meta property="og:title" content="Pixel Stadium Soccer: free public beta">
+<meta property="og:description" content="Retro pixel football: play the matches yourself and run the club. Free public beta for Windows, with one full season and any of 660 clubs.">
+<meta property="og:url" content="https://tristanhopkins2000.github.io/Pixel-Stadium-Beta/">
+<meta property="og:image" content="https://tristanhopkins2000.github.io/Pixel-Stadium-Beta/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Pixel Stadium Soccer logo over a goal celebration, with the words Free public beta">
+<meta property="og:video" content="https://tristanhopkins2000.github.io/Pixel-Stadium-Beta/trailer.mp4">
+<meta property="og:video:type" content="video/mp4">
+<meta property="og:video:width" content="1280">
+<meta property="og:video:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pixel Stadium Soccer: free public beta">
+<meta name="twitter:description" content="Retro pixel football: play the matches yourself and run the club. Free public beta for Windows, with one full season and any of 660 clubs.">
+<meta name="twitter:image" content="https://tristanhopkins2000.github.io/Pixel-Stadium-Beta/img/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Manrope:wght@400;500;700;800&display=swap">
+<style>
+/* Layout: a night match. A floodlit hero with the trailer, an LED scoreboard strip, four feature "halves" that alternate
+   picture and list, a gallery like a stack of match photos, and the ticket office (how to join) at full time.
+   One deliberate dark look: the game's own navy, team red and trophy gold. */
+:root {
+  color-scheme: dark;
+  --ground: #0b1029;      /* the stadium at night */
+  --stand: #141b3f;       /* panels, like the game's menus */
+  --line: #283160;        /* hairlines and frames */
+  --floodlight: #f3f5ff;  /* main text */
+  --muted: #a9b2d6;       /* secondary text */
+  --red: #d62839;         /* home kit red: actions */
+  --red-hi: #ef3e4f;
+  --gold: #ffd666;        /* trophy gold: highlights only */
+  --led: #ffb347;         /* scoreboard amber */
+  --pitch-a: #1d6b33;
+  --pitch-b: #23793b;
+  --display: "Silkscreen", "Courier New", ui-monospace, monospace;
+  --body: "Manrope", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --step--1: .875rem;
+  --step-0: 1.0625rem;
+  --step-1: 1.3rem;
+  --step-2: 1.75rem;
+  --step-3: clamp(2.1rem, 4.2vw, 3.2rem);
+  --radius: 6px;
+}
+body { background: var(--ground); color: var(--floodlight); font-family: var(--body); font-size: var(--step-0); line-height: 1.6; }
+a { color: inherit; }
+img { display: block; max-width: 100%; height: auto; }
+.wrap { max-width: 1180px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.1; text-wrap: balance; margin: 0; letter-spacing: .02em; }
+p { margin: 0; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+/* Hero: floodlights over the pitch */
+.hero { position: relative; overflow: hidden; background:
+    radial-gradient(60% 55% at 15% -5%, rgba(243,245,255,.16), transparent 70%),
+    radial-gradient(60% 55% at 85% -5%, rgba(243,245,255,.13), transparent 70%),
+    linear-gradient(180deg, #0e1536 0%, var(--ground) 72%); }
+.hero::after { content: ""; position: absolute; inset: auto 0 0 0; height: 64px; opacity: .55;
+  background: repeating-linear-gradient(90deg, var(--pitch-a) 0 80px, var(--pitch-b) 80px 160px);
+  mask-image: linear-gradient(transparent, #000); -webkit-mask-image: linear-gradient(transparent, #000); }
+.hero .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 44px; align-items: center; padding-block: 56px 88px; }
+.brand { display: grid; gap: 22px; min-width: 0; }
+.brand .logo { width: min(300px, 70%); filter: drop-shadow(0 10px 24px rgba(0,0,0,.45)); }
+.eyebrow { font-family: var(--display); font-size: var(--step--1); color: var(--gold); letter-spacing: .14em; text-transform: uppercase; }
+.brand h1 { font-size: var(--step-3); }
+.lede { font-size: var(--step-1); color: var(--floodlight); max-width: 34ch; }
+.sub { color: var(--muted); max-width: 46ch; }
+.ctas { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.btn { display: inline-flex; align-items: center; gap: 10px; font-family: var(--display); font-size: 1rem; text-decoration: none; padding: 14px 20px; border-radius: var(--radius); border: 2px solid transparent; }
+.btn-primary { background: var(--red); color: #fff; box-shadow: 0 4px 0 #8e1422; }
+.btn-primary:hover { background: var(--red-hi); }
+.btn-ghost { border-color: var(--line); color: var(--floodlight); }
+.btn-ghost:hover { border-color: var(--muted); }
+.facts { font-size: var(--step--1); color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.facts span::before { content: "■ "; color: var(--red); font-size: .7em; vertical-align: .15em; }
+.screen { min-width: 0; }
+.screen .frame { position: relative; border-radius: var(--radius); overflow: hidden; border: 2px solid var(--line); background: #000; box-shadow: 0 22px 60px rgba(0,0,0,.55); aspect-ratio: 16 / 9; max-width: 100%; }
+.screen video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.screen .cap { margin-top: 10px; font-size: var(--step--1); color: var(--muted); }
+
+/* LED scoreboard */
+.board { background: #05070f; border-block: 2px solid #1b2147; }
+.board .wrap { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding-block: 22px; }
+.stat { text-align: center; padding: 6px 8px; border-left: 1px dashed #1f2650; }
+.stat:first-child { border-left: 0; }
+.stat b { display: block; font-family: var(--display); font-size: clamp(1.9rem, 4vw, 2.8rem); color: var(--led); letter-spacing: .06em; font-variant-numeric: tabular-nums;
+  text-shadow: 0 0 12px rgba(255,179,71,.45); background-image: radial-gradient(rgba(5,7,15,.55) 30%, transparent 32%); background-size: 4px 4px; -webkit-background-clip: text; }
+.stat span { font-family: var(--display); font-size: .78rem; letter-spacing: .14em; color: var(--muted); text-transform: uppercase; }
+
+/* Feature halves */
+section { padding-block: 72px; }
+.section-head { display: grid; gap: 10px; margin-bottom: 36px; max-width: 62ch; }
+.section-head h2 { font-size: var(--step-2); }
+.section-head p { color: var(--muted); }
+.half { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 40px; align-items: center; }
+.half + .half { margin-top: 72px; }
+.half.flip .pics { order: 2; }
+.pics { display: grid; gap: 12px; min-width: 0; }
+.pics figure { margin: 0; }
+.pics img { border-radius: var(--radius); border: 2px solid var(--line); }
+.pics .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+figcaption { font-size: var(--step--1); color: var(--muted); margin-top: 6px; }
+.copy { display: grid; gap: 16px; min-width: 0; }
+.copy h3 { font-size: var(--step-2); }
+.copy h3 small { display: block; font-family: var(--display); font-size: var(--step--1); color: var(--gold); letter-spacing: .14em; margin-bottom: 8px; font-weight: 400; }
+.copy ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.copy li { position: relative; padding-left: 26px; }
+.copy li::before { content: ""; position: absolute; left: 2px; top: .55em; width: 10px; height: 10px; background: var(--red); box-shadow: 3px 3px 0 #8e1422; }
+
+/* Gallery */
+.gallery { background: var(--stand); border-block: 2px solid var(--line); }
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.grid figure { margin: 0; }
+.grid img { border-radius: var(--radius); border: 2px solid var(--line); aspect-ratio: 16 / 9; object-fit: cover; width: 100%; }
+
+/* Ticket office */
+.join .wrap { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 40px; align-items: start; }
+.steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; counter-reset: step; }
+.steps li { counter-increment: step; display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 16px; align-items: start; background: var(--stand); border: 2px solid var(--line); border-radius: var(--radius); padding: 16px; }
+.steps li::before { content: counter(step); font-family: var(--display); font-size: 1.6rem; color: var(--ground); background: var(--gold); width: 48px; height: 48px; display: grid; place-items: center; border-radius: 4px; }
+.steps strong { display: block; margin-bottom: 2px; }
+.steps p { color: var(--muted); }
+.ticket { background: var(--floodlight); color: var(--ground); border-radius: var(--radius); padding: 24px; display: grid; gap: 14px; position: relative;
+  background-image: radial-gradient(circle at 0 50%, var(--ground) 11px, transparent 12px), radial-gradient(circle at 100% 50%, var(--ground) 11px, transparent 12px); }
+.ticket h3 { font-size: var(--step-1); color: var(--ground); }
+.ticket dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 14px; font-size: var(--step--1); }
+.ticket dt { font-family: var(--display); color: #5a6390; letter-spacing: .08em; text-transform: uppercase; font-size: .75rem; padding-top: 2px; }
+.ticket dd { margin: 0; }
+.ticket .btn-primary { justify-content: center; }
+.ticket .url { font-size: .8rem; color: #5a6390; word-break: break-all; }
+footer { border-top: 2px solid var(--line); }
+footer .wrap { padding-block: 28px 40px; display: grid; gap: 8px; color: var(--muted); font-size: var(--step--1); }
+
+@media (max-width: 900px) {
+  .hero .wrap, .half, .join .wrap { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .half.flip .pics { order: 0; }
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .board .wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 14px; }
+  .stat:nth-child(3) { border-left: 0; }
+  section { padding-block: 52px; }
+}
+@media (max-width: 520px) {
+  .grid { grid-template-columns: minmax(0, 1fr); }
+  .pics .pair { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+
+/* Page reset (the artifact host supplied these). */
+*, *::before, *::after { box-sizing: border-box; }
+:root { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+body { margin: 0; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">
+      <img class="logo" src="img/logo.png" alt="Pixel Stadium Soccer logo" width="636" height="640">
+      <p class="eyebrow">Free public beta · Windows</p>
+      <h1>Pixel Stadium Soccer</h1>
+      <p class="lede">Retro pixel football. You play the matches yourself and run the club around them.</p>
+      <p class="sub">The free beta gives you one full season with any of 660 clubs in 33 divisions, and every feature is unlocked.</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="https://github.com/TristanHopkins2000/Pixel-Stadium-Beta" target="_blank" rel="noopener">Download the free beta</a>
+        <a class="btn btn-ghost" href="#join">How to join</a>
+      </div>
+      <p class="facts"><span>Windows 10 and 11</span><span>1.1 GB</span><span>Updates itself</span><span>Controller or keyboard</span></p>
+    </div>
+    <div class="screen">
+      <div class="frame">
+        <video id="trailer" src="trailer.mp4" poster="img/celebration.jpg" controls playsinline muted autoplay loop preload="metadata" aria-label="Pixel Stadium Soccer trailer"></video>
+      </div>
+      <p class="cap">The trailer is recorded straight from the game, sound included (press the speaker icon to hear the crowd).</p>
+    </div>
+  </div>
+</header>
+
+<div class="board" aria-label="The game in numbers">
+  <div class="wrap">
+    <div class="stat"><b>660</b><span>Clubs and grounds</span></div>
+    <div class="stat"><b>33</b><span>Divisions</span></div>
+    <div class="stat"><b>11</b><span>Countries</span></div>
+    <div class="stat"><b>7</b><span>Kinds of weather</span></div>
+  </div>
+</div>
+
+<main>
+  <section aria-labelledby="features">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">What's in the game</p>
+        <h2 id="features">Ninety minutes, then the whole club</h2>
+        <p>Every club, player, ground and competition is the game's own. Here is what you can do with them.</p>
+      </div>
+
+      <div class="half">
+        <div class="pics">
+          <figure><img src="img/freekick.jpg" alt="A free kick: the taker lines up in front of the defensive wall" loading="lazy" width="1440" height="810"><figcaption>Free kicks you aim yourself, against a wall that jumps.</figcaption></figure>
+          <div class="pair">
+            <figure><img src="img/penalty.jpg" alt="A penalty seen from behind the taker" loading="lazy" width="1440" height="810"></figure>
+            <figure><img src="img/var.jpg" alt="A VAR check on a goal" loading="lazy" width="1440" height="810"></figure>
+          </div>
+        </div>
+        <div class="copy">
+          <h3><small>On the pitch</small>Fast arcade football with a real ball</h3>
+          <ul>
+            <li>Planted running, close control and a classic pixel run cycle.</li>
+            <li>The ball has drag, spin and wind, so long balls hang, drives dip and crosses swing.</li>
+            <li>Six skill moves on the right stick, from the step-over to the roulette.</li>
+            <li>Referees with their own personalities, advantage, cards, penalties and VAR.</li>
+            <li>Free kicks, corners and penalties you aim, and keepers who come out big in one-on-ones.</li>
+            <li>Rain, snow, fog, wind and heat haze that change how the match plays.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="half flip">
+        <div class="pics">
+          <figure><img src="img/flares.jpg" alt="Players celebrating a goal in front of fans with red flares" loading="lazy" width="1440" height="810"><figcaption>A goal in front of the home end, with flares in the stand.</figcaption></figure>
+          <div class="pair">
+            <figure><img src="img/mascot_walkout.jpg" alt="Teams lined up with child mascots before kick-off" loading="lazy" width="1440" height="810"></figure>
+            <figure><img src="img/ultras.jpg" alt="Ultras with a giant banner behind the goal" loading="lazy" width="1440" height="810"></figure>
+          </div>
+        </div>
+        <div class="copy">
+          <h3><small>Matchday atmosphere</small>A ground that feels alive</h3>
+          <ul>
+            <li>660 grounds, each built for its own club.</li>
+            <li>Ultras with their own banners, flags and pyro, and smoke that drifts with the wind.</li>
+            <li>Walk-outs with child mascots, handshakes and a costumed mascot for every club.</li>
+            <li>You hear the game: the thump of a shot, the clang of the post, the crowd's "ooh" at a near miss.</li>
+            <li>Stewards, ball kids, photographers and police in each country's uniform.</li>
+            <li>Cup finals end with medals, a trophy lift, confetti and a pitch invasion.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="half">
+        <div class="pics">
+          <figure><img src="img/hub.jpg" alt="The career hub with the next match, the league table and club news" loading="lazy" width="1440" height="810"><figcaption>The career hub: next match, table, news and the club's mood.</figcaption></figure>
+          <div class="pair">
+            <figure><img src="img/builder.jpg" alt="A new stand being built around the pitch" loading="lazy" width="1440" height="810"></figure>
+            <figure><img src="img/tactics.jpg" alt="The squad and tactics screen" loading="lazy" width="1440" height="810"></figure>
+          </div>
+        </div>
+        <div class="copy">
+          <h3><small>Your club</small>Run everything between matches</h3>
+          <ul>
+            <li>Squad, tactics, transfers, contracts, scouting and an academy that brings players through.</li>
+            <li>Team talks before kick-off and at half-time.</li>
+            <li>Board meetings, season objectives and job security. Get sacked, resign or take a bigger job.</li>
+            <li>Build a new stand during the season, then name it or sell the naming rights.</li>
+            <li>Design your own home, away, third and goalkeeper kits.</li>
+            <li>Club finances in each country's own currency.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="half flip">
+        <div class="pics">
+          <figure><img src="img/newspaper.jpg" alt="A newspaper front page reporting the user's match" loading="lazy" width="1440" height="1012"><figcaption>The papers write up your actual games, in each writer's own voice.</figcaption></figure>
+        </div>
+        <div class="copy">
+          <h3><small>Story and media</small>Everybody has an opinion</h3>
+          <ul>
+            <li>A newspaper that reports the matches you played.</li>
+            <li>Press conferences before matches and a TV interview after them. Reporters chase headlines and quote your old answers back at you.</li>
+            <li>Rival managers play mind games and fans talk about every result.</li>
+            <li>A team of the week every round, and a trophy cabinet that remembers your career.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Screenshots</p>
+        <h2 id="gallery-title">From the game</h2>
+      </div>
+      <div class="grid">
+        <figure><img src="img/walkout.jpg" alt="Players lined up with mascots at the walk-out" loading="lazy" width="1440" height="810"><figcaption>Lining up for kick-off</figcaption></figure>
+        <figure><img src="img/pyro.jpg" alt="Live play with coloured smoke in the stands" loading="lazy" width="1440" height="810"><figcaption>Live play under the floodlights</figcaption></figure>
+        <figure><img src="img/celebration.jpg" alt="Close-up of teammates celebrating a goal" loading="lazy" width="1440" height="810"><figcaption>The goal celebration</figcaption></figure>
+        <figure><img src="img/trophy.jpg" alt="The title celebration on a podium in the centre circle" loading="lazy" width="1440" height="810"><figcaption>Champions</figcaption></figure>
+        <figure><img src="img/cup_final.jpg" alt="A cup final podium with confetti" loading="lazy" width="1440" height="810"><figcaption>A cup final</figcaption></figure>
+        <figure><img src="img/mascots.jpg" alt="Three costumed club mascots on the touchline" loading="lazy" width="1440" height="810"><figcaption>Club mascots</figcaption></figure>
+        <figure><img src="img/wall.jpg" alt="A defensive wall on the goal line for an indirect free kick" loading="lazy" width="1440" height="810"><figcaption>An indirect free kick in the box</figcaption></figure>
+        <figure><img src="img/outside.jpg" alt="The streets outside the ground before a match" loading="lazy" width="1440" height="810"><figcaption>Outside the ground</figcaption></figure>
+        <figure><img src="img/table.jpg" alt="The league table screen" loading="lazy" width="1440" height="810"><figcaption>The league table</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="join" id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div>
+        <div class="section-head">
+          <p class="eyebrow">The ticket office</p>
+          <h2 id="join-title">Join the beta in three steps</h2>
+          <p>The beta is free. It runs on Windows and keeps itself up to date once it is installed.</p>
+        </div>
+        <ol class="steps">
+          <li><div><strong>Download the game</strong><p>Get Pixel Stadium Soccer 1.5.93 (1.1 GB) from the beta page on GitHub. You only download it once.</p></div></li>
+          <li><div><strong>Unzip it and play</strong><p>Run PixelStadiumSoccer_Beta.exe. Windows may warn you because the game is not code-signed: choose More info, then Run anyway.</p></div></li>
+          <li><div><strong>Let it update itself</strong><p>Say yes when the game asks to check for updates, and new patches install from the main menu. The check sends nothing about you or your saves.</p></div></li>
+        </ol>
+      </div>
+      <aside class="ticket" aria-label="Beta details">
+        <h3>Admit one: public beta</h3>
+        <dl>
+          <dt>Season</dt><dd>One full season, any club</dd>
+          <dt>Price</dt><dd>Free</dd>
+          <dt>System</dt><dd>Windows 10 or 11 (64-bit), a Vulkan graphics card, 1.5 GB of space</dd>
+          <dt>Controls</dt><dd>Controller recommended, keyboard and mouse work too</dd>
+          <dt>Feedback</dt><dd>Report bugs and ideas on the GitHub Issues page</dd>
+        </dl>
+        <a class="btn btn-primary" href="https://github.com/TristanHopkins2000/Pixel-Stadium-Beta" target="_blank" rel="noopener">Go to the beta page</a>
+        <p class="url">github.com/TristanHopkins2000/Pixel-Stadium-Beta</p>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Every club, player, ground, competition, sponsor and broadcaster in Pixel Stadium Soccer is fictional. The game is not affiliated with or endorsed by any real club, league or organisation.</p>
+    <p>Made with the Godot Engine. © 2026 the Pixel Stadium Soccer developer.</p>
+  </div>
+</footer>
+
+<script>
+  // Respect reduced motion: no autoplaying trailer, the poster and controls stay.
+  try {
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      const v = document.getElementById("trailer");
+      v.removeAttribute("autoplay");
+      v.pause();
+    }
+  } catch (e) {}
+</script>
+</body>
+</html>
