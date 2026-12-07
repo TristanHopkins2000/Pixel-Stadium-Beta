@@ -1,12 +1,12 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.105
+# Pixel Stadium Soccer: Public Beta 1.5.106
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.105 (23.2 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
+1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.106 (23.4 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -42,6 +42,40 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 - **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.93` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.106
+
+This update comes from a review of the whole game's code. Most of it is fixes you won't see, plus a few things you will.
+
+**Faster saves.** The career saves after many single actions: a scouting assignment, a contract offer, a loan, a board decision. Each save used to take over three seconds and now takes about one and a half (measured on a new career).
+
+**A damaged save opens from its backup.** Each save keeps a copy of the one before it. If a save can't be read, for example because the game was cut off mid-save by a crash or a power cut, the Careers list now marks it as damaged and opens it from that copy. Before, it just said the save could not be read. The damaged file is kept beside it, and the inbox tells you what happened. Anything you did after the previous save needs doing again.
+
+![The Careers list: a damaged save opening from its backup](screenshots/1.5.106/01_careers_backup.png)
+
+![The inbox after a career was restored from its backup](screenshots/1.5.106/02_restored_news.png)
+
+**A failed save tells you.** If a save can't be written, for example because the disk is full, a message now says so and why. Before, it failed silently and progress could be lost.
+
+![The message when a save fails](screenshots/1.5.106/03_save_failed.png)
+
+**Fewer glitches.**
+- During matches, players and staff who had just left the pitch could break a celebration, a VAR review, the bench, the referee's signals and more: the rest of that moment was skipped. That is fixed in 43 places.
+- A substitute no longer walks to the bench still pointing or with his hands on his hips.
+- Nobody is left frozen mid-gesture when the final whistle goes during a stoppage.
+- A headed shot no longer shows a flick-on from an earlier header.
+- A player running at about sprinting speed no longer flickers between his run and his sprint.
+- A ball nudged against a post no longer clangs over and over.
+- Pressing Back after being sacked or resigning now takes you to the job centre, not to your old club's screens, which could not open without a club.
+- Long lines in lists, such as the Careers list, now end in "…" instead of disappearing.
+- One failed press photo no longer stops all the others for the rest of the session.
+
+**The crowd.**
+- How loud the crowd reacts now depends on how many people are in the ground. A small crowd sounds smaller, and the away fans' "ooh" at their own team's near miss is only as loud as their end is big.
+- The home crowd applauds its own keeper's saves and groans at the visiting keeper's.
+- A substituted player is applauded off by his own supporters.
+- Repeated reactions no longer sound exactly the same.
+- Headers sound like headers, and you hear the keeper catch the ball.
 
 ## What's new in 1.5.105
 
