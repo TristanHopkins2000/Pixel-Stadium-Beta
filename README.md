@@ -1,6 +1,6 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.107
+# Pixel Stadium Soccer: Public Beta 1.5.108
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
 
@@ -8,7 +8,7 @@ A retro pixel football game. You play the matches yourself and run the club arou
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.107 (23.4 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
+1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.108 (23.6 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -44,6 +44,30 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 - **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.93` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.108
+
+**Pick any club in any league, as promised.** A new beta career now lets you choose your club. Start a career from Careers, pick your outfit, and the next page is **Choose your club**: every league and every club, with no experience points needed. Press **Begin the beta season** to take charge, or **Apply for jobs instead** if you'd rather work your way up. Since 1.5.84 a new career had started you unemployed with only Division 3 jobs open, so the "any club" picker was missing. Sorry about that.
+
+![Choose your club: every league, every club, no experience needed](screenshots/1.5.108/05_beta_choose_club.png)
+
+**Already started a career without a club?** Open the job centre. Until you've had your first club, it has a **Pick any club** button.
+
+![The job centre's Pick any club button](screenshots/1.5.108/06_beta_job_centre_pick.png)
+
+**Data packs: player names now reach new careers.** If your data pack renames players and you pressed **Use for new careers**, a new career now starts in the world the pack was made from, so your player names appear. Before this, only club names, kits, crests, competitions and sponsors carried over.
+
+**A user guide and a data pack guide.** The beta now has two guides on its website. The [user guide](https://tristanhopkins2000.github.io/Pixel-Stadium-Beta/guide.html) covers installing and updating, every control, playing matches, running a career, saves, replays and settings. The [data pack guide](https://tristanhopkins2000.github.io/Pixel-Stadium-Beta/data-pack.html) takes you step by step through renaming clubs, players, grounds and competitions, recolouring kits and adding your own crests.
+
+![The user guide on the beta website](screenshots/1.5.108/04_user_guide_page.png)
+
+**Help in the game.** The main menu has a **Help** button next to Settings. In a career, Help is the last tab of Settings. The Help screen has buttons that open the user guide, the data pack guide and the page for reporting bugs, all in your web browser. The game itself still doesn't go online for any of them. The screen also lists the menu controls and shows the folder where your saves are kept, with a button to open it.
+
+![The main menu with Help next to Settings](screenshots/1.5.108/01_main_menu_help.png)
+
+![The Help screen: the guides, your files and the menu controls](screenshots/1.5.108/02_help.png)
+
+**The data pack screen** has a button that opens the data pack guide. The README that comes with an exported pack now points to the right place in the game (Settings, then Data pack, in a career) and links the guide.
 
 ## What's new in 1.5.107
 

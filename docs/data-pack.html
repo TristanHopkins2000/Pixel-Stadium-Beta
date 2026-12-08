@@ -37,7 +37,7 @@
     <p class="eyebrow">Guide · Data pack</p>
     <h1>Rename clubs, players and kits</h1>
     <p class="lede">The data pack lets you change the names of clubs, players, grounds and competitions, recolour kits, add your own crests and change shirt sponsors. You export the game's data to files, edit them, then import them back.</p>
-    <p class="meta">For the public beta, version 1.5.107. The screenshots show a test career with made-up names.</p>
+    <p class="meta">For the public beta, version 1.5.108. The screenshots show a test career with made-up names.</p>
   </div>
 </div>
 
@@ -180,7 +180,12 @@
 5,0,Michał,Zarecki,,Brazil,CB,26,89
 12,0,Tyler,Radcliffe,Kaz,England,CM,24,89</code></pre>
       <div class="note">
-        <p><b class="tag">Important</b>Every career generates its own players, so a players.csv only fits the career it was exported from. To rename players, export from the career you want to change, edit, then use <strong>Apply to current career</strong>. Club names, competitions, kits, crests and sponsors work in any career.</p>
+        <p><b class="tag">Important</b>Every career generates its own players, and players.csv finds each player by id in the career you exported from. So player names work in two ways:</p>
+        <ul>
+          <li><strong>Apply to current career</strong> on the career you exported from: the names change straight away.</li>
+          <li><strong>Use for new careers</strong> (version 1.5.108 or later): a new career starts from the same world as the career you exported from, as it was on its first day, so the names land on the same players. Players who arrived later in that career, such as youth graduates, aren't there. Every new career that uses the pack starts from that same world.</li>
+        </ul>
+        <p>Club names, competitions, kits, crests and sponsors work in any career.</p>
       </div>
 
       <h3 id="competitions">competitions.csv</h3>
@@ -293,7 +298,7 @@ cup:ENG,cup,Albion Challenge Cup</code></pre>
           <thead><tr><th>Button</th><th>What it does</th></tr></thead>
           <tbody>
             <tr><td class="nowrap"><strong>Apply to current career</strong></td><td>Changes the career you have loaded straight away. The game first copies your save as a backup next to it (named like <code>career_….save.pre_datapack.bak</code>) and adds a "Data pack applied" message to your inbox. Player names apply when the pack was exported from this career.</td></tr>
-            <tr><td class="nowrap"><strong>Use for new careers</strong></td><td>Stores the pack, and every new career you start uses its club names, competition names, kits, crests and sponsors. It doesn't change the career you have loaded.</td></tr>
+            <tr><td class="nowrap"><strong>Use for new careers</strong></td><td>Stores the pack, and every new career you start uses its club names, competition names, kits, crests and sponsors. If the pack renames players, new careers start from the world it was exported from, so the player names apply too. It doesn't change the career you have loaded.</td></tr>
           </tbody>
         </table>
       </div>
@@ -362,7 +367,7 @@ cup:ENG,cup,Albion Challenge Cup</code></pre>
             <tr><td>"only PNG crests are supported"</td><td>Save the crest as PNG.</td></tr>
             <tr><td>"file name must be an existing club id, like 400.png"</td><td>Name the crest after the club's id from clubs.csv, with nothing else in the name.</td></tr>
             <tr><td>"… px is outside 32-4096" or "too stretched"</td><td>Resize the crest: square is best, at least 32 pixels on each side.</td></tr>
-            <tr><td>"Player names were not applied"</td><td>The pack's players.csv came from a different career. Export from the career you want to change and edit that file.</td></tr>
+            <tr><td>"Player names were not applied"</td><td>You applied a players.csv from a different career. Export from the career you want to change and edit that file, or press <strong>Use for new careers</strong> and start a new career: it starts from the pack's world.</td></tr>
             <tr><td>"Nothing to import"</td><td>Nothing in the folder differs from the game's data. Check that you saved your edits, and that <strong>Pack folder</strong> points at the folder you edited.</td></tr>
             <tr><td>"made by a newer game version"</td><td>Update the game, or export a fresh pack from this version.</td></tr>
           </tbody>
