@@ -1,6 +1,6 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.108
+# Pixel Stadium Soccer: Public Beta 1.5.113
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
 
@@ -8,7 +8,7 @@ A retro pixel football game. You play the matches yourself and run the club arou
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.108 (23.6 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
+1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.113 (24.0 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -44,6 +44,69 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 - **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.93` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.113
+
+This patch brings together five updates, 1.5.109 to 1.5.113: quicker and more accurate passing, faster shots, a free-kick wall that doesn't always jump, a main stand behind the dugouts, and grounds that look like their division.
+
+**Passing is quicker and goes where you aim.**
+- A tap of A sends the pass at once. Before, the game waited a moment to see whether you would tap again for a lofted pass.
+- The pass goes to the team-mate you point at. Before, a nearer team-mate slightly off your aim often got it instead.
+- Ground passes travel about 12% faster.
+- When a defender is close, the player you pass to now steps across to meet the ball instead of waiting for it.
+- Pushing the stick as the pass goes moves your player along the line of the ball, to meet it or let it run.
+- Off the ball, your team-mates look for space away from their markers, so there is more often a forward pass on.
+
+**New buttons for lofted passes.** The lofted pass is now **X** (**B** in the Classic layout) anywhere away from the wings; from a wide position the same button crosses. The lofted through ball is **LB + Y**. Double-tapping A or Y no longer lofts the ball. Settings lists every control.
+
+![Settings: the match controls, with X for the lofted pass and LB + Y for the lofted through ball](screenshots/1.5.113/01_pass_controls.png)
+
+**Shots and free kicks fly faster.** Shots leave the boot about 15% faster at low and middle power and 10% faster at full power. Dipping and curling free kicks are quicker from range, but close in they still get up and down over the wall. Keepers react a little sooner and reach a little further, so scoring goes up only slightly: 3.33 goals a match in 12 test matches, against 3.25 before.
+
+![Time for the ball to reach the goal line, 1.5.108 and 1.5.113](screenshots/1.5.113/10_shot_pace.png)
+
+**The wall doesn't always jump.** At about one free kick in three, the wall stands its ground. Otherwise it jumps as before, so a free kick driven low under it can now be blocked.
+
+![The same free kick twice: the wall jumps, and the wall stands its ground](screenshots/1.5.113/09_free_kick_wall.png)
+
+**A main stand behind the dugouts.** The camera side of every ground now has a main stand: a modern one in each country's top division and an old grandstand lower down. The players come out of a tunnel under it. As at a real ground, the TV camera sits in this stand, so you only see it when the camera is down at pitch level looking back: at the bench after a goal, at substitutions and at the handshake at full time.
+
+![The handshake at full time, with the tunnel under the main stand](screenshots/1.5.113/03_main_stand_tunnel.png)
+
+**Grounds that look like their division.**
+- **Top division:**
+  - box nets held up by string at the back, in the home club's colour;
+  - dugouts with seats in the club's colour and its initials;
+  - a camera on cables over the pitch;
+  - LED ribbons along the upper tiers;
+  - a TV studio and camera towers;
+  - a helicopter over derbies and big matches.
+- **Middle divisions:** an older home end under a pitched roof, a temporary stand on scaffolding, tarpaulins over a closed block of the away end, and a scoreboard worked by hand.
+- **Lowest division:** floodlights on poles, an open terrace or a grass bank at one end, hand-painted adverts, old brick dugouts, a club bar, and some rust and peeling paint.
+
+![A top-division net, held up by string at the back and in the home club's colour](screenshots/1.5.113/04_top_division_net.png)
+
+![The home dugout at a top-division ground](screenshots/1.5.113/05_branded_dugout.png)
+
+![The camera on cables over a top-division pitch, with flags along the far stand's roof](screenshots/1.5.113/06_cable_camera.png)
+
+![A lowest-division ground: floodlights on poles and an open terrace at one end](screenshots/1.5.113/07_lowest_division.png)
+
+![A middle-division ground: a temporary stand on scaffolding in the corner](screenshots/1.5.113/08_middle_division.png)
+
+**Around the ground.**
+- On clear days the sky is properly blue.
+- Car parks fill the bare paving round the ground, with cones, stewards and fans walking through.
+- Scarf sellers stand on the walkway.
+- There are parked cars and traffic in the streets of the town.
+- Trains run on the railways, and boats sail on rivers, harbours and the sea.
+- Chimneys smoke on cold days.
+- Seaside grounds get a plane towing a banner.
+- The team coaches and a TV truck park outside.
+- Fans watch from nearby roofs and balconies in some countries.
+- A few touches are country by country: a cricket square at some Australian grounds, faint gridiron lines and bleachers in the USA, and rail seating with food stalls in Germany.
+
+![The camera side of a top-division ground from above: a car park with cones, the team coach and the street behind](screenshots/1.5.113/02_car_park_street.png)
 
 ## What's new in 1.5.108
 
