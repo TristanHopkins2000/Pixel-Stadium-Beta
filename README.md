@@ -1,6 +1,6 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.113
+# Pixel Stadium Soccer: Public Beta 1.5.114
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
 
@@ -8,7 +8,7 @@ A retro pixel football game. You play the matches yourself and run the club arou
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.113 (24.0 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
+1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.114 (24.7 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -44,6 +44,34 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 - **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.93` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.114
+
+This patch brings a new main menu background, bowl grounds that run all the way round, rain and snow lit up by the floodlights, a crowd that dresses for the weather, and rain pouring off the stand roofs.
+
+**A new main menu.** The menu now sits over an in-game shot: a whole ground at night from high above, with a match on.
+
+![The main menu over a night match seen from above the ground](screenshots/1.5.114/01_main_menu.png)
+
+**Bowl grounds go all the way round.** At grounds built as a bowl, the stands now carry on behind the dugouts instead of stopping at the corners. The TV camera sits in that stand, so it never gets in the way of the play. You see it when the camera is down at pitch level looking back at the bench, and from the high wide shots.
+
+![The bowl carrying on behind the home bench](screenshots/1.5.114/02_bowl_behind_bench.png)
+
+**The floodlights light up the rain and snow.** At night, raindrops and snowflakes shine where the floodlights catch them and fade outside the light. The lamps glow bigger through the weather, and beams of light show through the falling rain and snow.
+
+![Heavy rain at night, lit up under a floodlight](screenshots/1.5.114/03_floodlit_rain.png)
+
+**The crowd dresses for the weather.**
+- On cold days fans come wrapped up in coats, club jackets, scarves, woolly hats and gloves.
+- When it rains, fans with no roof over them put their hoods up, pull on cagoules and ponchos, and put up umbrellas, many in the club's colours. They do it a few at a time as the rain sets in, and put it all away a little while after it stops. Fans under a roof stay as they are.
+
+![The same crowd on a cold night: before this patch (left) and now (right)](screenshots/1.5.114/06_cold_crowd.png)
+
+![Umbrellas, hoods and cagoules at a ground with no roof](screenshots/1.5.114/04_rain_gear.png)
+
+**Rain pours off the stand roofs.** In heavy rain, water drips from every roof edge onto the seats below, and a few gutters overflow.
+
+![Heavy rain at night: umbrellas up in the open front rows, dry fans under the roof, and water pouring off the roof edge on the right](screenshots/1.5.114/05_roof_runoff.png)
 
 ## What's new in 1.5.113
 
