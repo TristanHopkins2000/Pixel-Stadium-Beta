@@ -1,6 +1,6 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.114
+# Pixel Stadium Soccer: Public Beta 1.5.115
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
 
@@ -8,7 +8,7 @@ A retro pixel football game. You play the matches yourself and run the club arou
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.114 (24.7 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
+1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.115 (24.8 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -44,6 +44,24 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 - **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.93` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.115
+
+This patch adds extra time to cup ties, following the official Laws of the Game, and stops players tiring themselves out on the walk back after a goal.
+
+**Extra time before penalties.** A cup tie, or an international semi-final or final, that is level at full time now goes to extra time instead of straight to penalties. Extra time is two short periods, with the clock running from 90 to 120 minutes. The referee tosses a coin before it starts: on a windy day the winner picks which end to attack, otherwise the winner kicks off. The teams change ends between the two periods.
+
+The game pauses before each period so you can make changes. Changes at these breaks don't use up a stoppage, and extra time gives you a sixth substitute and a fourth stoppage.
+
+![The pause menu at the end of normal time, with Start extra time](screenshots/1.5.115/01_pause_extra_time.png)
+
+![Play in the first period of extra time, the clock showing ET1 95:15](screenshots/1.5.115/02_extra_time_play.png)
+
+**Penalties if it's still level.** If no one wins in extra time, the tie goes to a penalty shoot-out. International knockout ties now have the live shoot-out too; before, it was simulated when you confirmed the result. The result screen, the match report, the cup news, the cups page and the international results all show when a match went to extra time ("a.e.t."). The other cup ties in each round also get extra time before penalties.
+
+![The result of a cup tie won on penalties after extra time](screenshots/1.5.115/03_result_aet.png)
+
+**A breather on the walk back.** After a goal, players used to sprint back for the kick-off, and the team that scored lost stamina for it. The walk back now costs nothing, so a team that scores a lot is no longer out on its feet late in the match.
 
 ## What's new in 1.5.114
 
