@@ -1,6 +1,6 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.116
+# Pixel Stadium Soccer: Public Beta 1.5.117
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
 
@@ -8,7 +8,7 @@ A retro pixel football game. You play the matches yourself and run the club arou
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.116 (25.0 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
+1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.117 (27.8 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -44,6 +44,30 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 - **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.93` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.117
+
+This patch adds detail to the players and the staff, and gets you to the kick-off sooner.
+
+**More detail on the players.** Players far from the camera used to switch to a smaller, blockier sprite. They now keep the full sprite, smoothed to fit the screen, so faces, hair, numbers and boots stay visible, and the figures flicker much less as the camera pans. It shows most on a big window: in a maximised 4K window every player in the main camera view was on the small sprite before.
+
+![Players in the main camera view in a 4K window, before and after](screenshots/1.5.117/01_players_far_4k.png)
+
+![The same in a 1920 x 1080 window, before and after](screenshots/1.5.117/02_players_far_1080.png)
+
+**More detail on the staff.** Managers, coaches and the medical team are drawn at twice the resolution in close shots: the bench cutaways, the touchline and the full-time handshake.
+
+![The bench in a cutaway, before and after](screenshots/1.5.117/03_staff_close.png)
+
+**Straight to kick-off.** After the flyover into the ground you still get the line-ups, but A or Enter now starts the match. The teams no longer walk out and shake hands first.
+
+![The line-ups, with A / Enter now going to the kick-off](screenshots/1.5.117/04_lineups.png)
+
+![Kick-off straight after the line-ups](screenshots/1.5.117/05_kickoff.png)
+
+**The full-time handshake stays wide.** The camera no longer pushes in on the two managers shaking hands at full time. It holds the wide shot of them meeting on the touchline.
+
+![The managers shaking hands at full time, in the wide shot](screenshots/1.5.117/06_fulltime_handshake.png)
 
 ## What's new in 1.5.116
 
