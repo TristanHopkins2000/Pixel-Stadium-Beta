@@ -1,6 +1,6 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.117
+# Pixel Stadium Soccer: Public Beta 1.5.118
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
 
@@ -8,7 +8,7 @@ A retro pixel football game. You play the matches yourself and run the club arou
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.117 (27.8 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
+1. **[Pixel Stadium Soccer 1.5.118 (Windows, full download, 1.2 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). Still on the 1.5.93 download? The game offers 1.5.118 as a [patch (28.0 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta), but later patches need the new download.
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -16,9 +16,9 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
 ## How to install
 
-1. Download `PixelStadiumSoccer_Beta.zip` from the [1.5.93 release](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta).
+1. Download `PixelStadiumSoccer_Beta_1.5.118_Windows.zip` from the [1.5.118 release](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta).
 2. Unzip it to a folder. Keep `PixelStadiumSoccer_Beta.exe` and `PixelStadiumSoccer_Beta.pck` together.
-3. Run `PixelStadiumSoccer_Beta.exe`. Windows may show a SmartScreen warning because the game is not code-signed. Choose **More info → Run anyway**. The main menu shows `v1.5.93`.
+3. Run `PixelStadiumSoccer_Beta.exe`. Windows may show a SmartScreen warning because the game is not code-signed. Choose **More info → Run anyway**. The main menu shows `v1.5.118`.
 4. The main menu asks whether the game may check GitHub for updates. Choose **Check for updates** to get new patches automatically, or **No thanks** to keep the game offline. You can change this later in **Settings → Updates**.
 
 **You need:**
@@ -37,13 +37,23 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
    ├── PixelStadiumSoccer_Beta.exe
    ├── PixelStadiumSoccer_Beta.pck
    └── patches/
-       └── PixelStadiumSoccer_Beta_patch_1.5.105_base_1.5.93.pck
+       └── PixelStadiumSoccer_Beta_patch_1.5.119_base_1.5.118.pck
    ```
    Restart the game. The main menu shows the version followed by "(patch)". Patches are cumulative, so you only ever need the newest one.
-- **Coming from 1.5.85 (with or without a patch)?** 1.5.93 is a new full download: replace your old game folder with the new one. Your saves are kept, because they live in `%APPDATA%\Poly Football Stadium Edition\`, not in the game folder. Patches made for 1.5.85 no longer apply.
-- **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.93` part of the name must match your full download). The game then simply runs the base version.
+- **Coming from 1.5.93 (with or without a patch)?** 1.5.118 is a new full download: replace your old game folder with the new one. Your saves are kept, because they live in `%APPDATA%\Poly Football Stadium Edition\`, not in the game folder. The 1.5.118 patch is the last one made for 1.5.93; later patches are made for 1.5.118.
+- **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.118` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.118
+
+**A new full download.** 1.5.118 is a fresh base for the game: every patch since 1.5.93 rolled into one download. New players should get this one. If you're already playing 1.5.93, the game offers 1.5.118 as a patch as usual, but patches after 1.5.118 are made for the new download, so you'll need it to keep updating. Replace your game folder with the new one; your saves are kept, because they live in `%APPDATA%\Poly Football Stadium Edition\`, not in the game folder.
+
+**The substitutes get the close-up treatment too.** 1.5.117 sharpened the managers, coaches and medical team in the bench cutaways, but the substitutes sitting next to them stayed blocky. They're now drawn at twice the resolution as well, with faces and hair, whether they're sitting, clapping or holding their heads in their hands.
+
+![The home dugout in a bench cutaway, before and after](screenshots/1.5.118/01_subs_home_dugout.png)
+
+![The away dugout in a 4K window, before and after](screenshots/1.5.118/02_subs_away_dugout_4k.png)
 
 ## What's new in 1.5.117
 
