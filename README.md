@@ -1,6 +1,6 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.115
+# Pixel Stadium Soccer: Public Beta 1.5.116
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
 
@@ -8,7 +8,7 @@ A retro pixel football game. You play the matches yourself and run the club arou
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.115 (24.8 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
+1. **[Pixel Stadium Soccer 1.5.93 (Windows, full download, 1.1 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.116 (25.0 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest).
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -44,6 +44,52 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 - **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.93` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.116
+
+This patch brings the bench into the pitch invasion, a flyover into the ground before kick-off, a matchday mess round the grounds, proper injuries with stretchers and a physio's update, an injury history for every player, and club and governing-body statements with points deductions.
+
+**The bench joins the pitch invasion.** When the fans run on at full time, your manager, his staff and the substitutes run on too. Each one runs to a player (the manager goes to his captain), hugs him, and then they celebrate together with high fives, jumps and arms round shoulders. One substitute might even end up on a player's back.
+
+![Two substitutes hug a player as the manager runs in and the fans pour on](screenshots/1.5.116/01_invasion_hug.png)
+
+![A substitute rides on a player's back in the middle of the pitch invasion](screenshots/1.5.116/02_invasion_piggyback.png)
+
+**A flyover into the ground.** Before the team sheet, the camera now flies in over the streets and circles the ground so you can take it all in. A caption gives the ground's name, the teams, the crowd and the weather. Press A or Enter to go straight to the line-ups, or Start or Esc to skip to kick-off. You can turn it off in Settings > Stadium flyover.
+
+![The camera flying in over the neighbourhood, with the ground's name, the crowd and the weather](screenshots/1.5.116/03_flyover.png)
+
+**Busier grounds.** The streets round the stands are now a proper matchday mess: more litter, wheelie bins and bin bags against the walls, and posters pasted up for season tickets, the next home match and the club lottery. The smaller grounds get tea bars with a menu board and a queue.
+
+![Posters and bins round a turnstile gate](screenshots/1.5.116/04_clutter_gate.png)
+
+![A tea bar with its menu board and a queue](screenshots/1.5.116/05_clutter_hut.png)
+
+**Injuries.** How a player leaves the pitch now depends on the injury. He walks off with the physio, is helped off by the medical team, or, if it's serious, is carried off on a stretcher while his team-mates look on. A minor knock is run off. Knee ligament damage, a broken leg, a dislocated shoulder and concussion are new injuries. The physio also walks properly now: he used to walk off bent over.
+
+When a player goes down you're told why, and once the physio has seen him you get a physio's update: the suspected injury, roughly how long he'll be out, and whether it's an old injury flaring up or he simply ran himself into the ground.
+
+![The physio's update: a suspected calf strain, about three weeks out, the same calf as before](screenshots/1.5.116/06_physio_update.png)
+
+![A player carried off on a stretcher by four bearers](screenshots/1.5.116/07_stretcher.png)
+
+Fouls can now hurt the player who was fouled. It's rare from an ordinary foul and much likelier from a reckless or red-card tackle. Tired players get hurt more often, from tackles and from muscle strains.
+
+![A player down after a heavy challenge, with the name of the player who made it](screenshots/1.5.116/08_foul_down.png)
+
+**Injury history.** Every injury now goes on the player's record, from matches, training and the warm-up. The player card lists them, and marks a player injury-prone after three. A player with a long record, or a recent injury, is more likely to break down again.
+
+![The injury history on the player card, marked injury-prone](screenshots/1.5.116/09_injury_history.png)
+
+**Statements and sanctions.** After a contentious VAR call a club may put out a statement and write to the referees' body, which replies a few days later, sometimes admitting the mistake. After crowd trouble the governing body condemns it and opens an investigation, and repeat offenders are warned that part of the ground could be closed. Criticising the referee can get you fined, and a second time in a season brings a charge. Rival managers get fined for it too.
+
+![The governing body's statement after crowd trouble, and the club's own](screenshots/1.5.116/10_club_statement.png)
+
+**Financial rules.** The league checks clubs' spending twice a season. A club well over its wage budget gets a warning letter, then a charge, and an independent commission can deduct points or hand out a fine. Deductions come off the league table and are marked there.
+
+![A six-point deduction for breaking the financial rules, shown in the league table](screenshots/1.5.116/11_table_deduction.png)
+
+**More rivalry.** Fans now trade banter when the main rival loses (or gloat when you lose), rival managers comment on each other's troubles, a heated rival you beat may refuse the handshake, and a heated derby has its own build-up in the news.
 
 ## What's new in 1.5.115
 
