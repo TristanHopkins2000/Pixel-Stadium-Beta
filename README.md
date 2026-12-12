@@ -1,6 +1,6 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.118
+# Pixel Stadium Soccer: Public Beta 1.5.122
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
 
@@ -8,7 +8,7 @@ A retro pixel football game. You play the matches yourself and run the club arou
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.118 (Windows, full download, 1.2 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). Still on the 1.5.93 download? The game offers 1.5.118 as a [patch (28.0 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta), but later patches need the new download.
+1. **[Pixel Stadium Soccer 1.5.118 (Windows, full download, 1.2 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.122 (8.7 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest). Still on the 1.5.93 download? The game offers 1.5.118 as a [patch (28.0 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta), but 1.5.122 and later patches need the 1.5.118 download.
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -37,13 +37,82 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
    ├── PixelStadiumSoccer_Beta.exe
    ├── PixelStadiumSoccer_Beta.pck
    └── patches/
-       └── PixelStadiumSoccer_Beta_patch_1.5.119_base_1.5.118.pck
+       └── PixelStadiumSoccer_Beta_patch_1.5.122_base_1.5.118.pck
    ```
    Restart the game. The main menu shows the version followed by "(patch)". Patches are cumulative, so you only ever need the newest one.
 - **Coming from 1.5.93 (with or without a patch)?** 1.5.118 is a new full download: replace your old game folder with the new one. Your saves are kept, because they live in `%APPDATA%\Poly Football Stadium Edition\`, not in the game folder. The 1.5.118 patch is the last one made for 1.5.93; later patches are made for 1.5.118.
 - **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.118` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.122
+
+This patch brings four updates at once. 1.5.119, 1.5.120 and 1.5.121 weren't released on their own, so their changes are listed below too.
+
+**Player traits.** Some players now have up to two traits, shown under their name on the player card. Hover over one to see what it does. Each trait changes one thing on the pitch, for your players and the computer's alike:
+
+- **Aerial threat:** wins more headers and heads the ball more cleanly.
+- **Clinical finisher:** finishes more accurately inside the box and scuffs fewer shots there.
+- **Dead-ball specialist:** comes over to take his side's corners and crossed free kicks, and puts them where he means to. A taker you pick yourself still comes first.
+- **Speed dribbler:** loses less pace with the ball at his feet.
+- **Engine:** tires more slowly.
+- **Long throw:** can throw the ball into the box from the touchline. These players always could; the card now says so.
+
+Traits come from a player's attributes, so your current save has them straight away, and a player who improves can earn one. About one player in ten has a trait, and most of the very best players have one.
+
+![A player card with two traits under the player's name](screenshots/1.5.122/01_traits_card.png)
+
+**The computer plays one-twos.** A computer player with a defender in front of him can now pass to a team-mate and run past the defender for the ball back. The team-mate only returns it when the runner is onside and clear of his man; otherwise he plays on. A defender with poor marking can be caught watching the ball while the runner goes past him.
+
+![A one-two: (1) the pass into the team-mate, (2) the run past the defender, (3) the ball back into the runner's path](screenshots/1.5.122/02_one_two.png)
+
+## What's new in 1.5.121
+
+**Fewer dull games.** A computer side that keeps the ball without getting anywhere now takes more risks the longer it goes on: more through balls, more crosses, more runs in behind, and full-backs who push on. Late in a level match both sides go for it.
+
+**Shots more like real football.** The computer used to shoot from almost anywhere it had a clear sight of goal. It now works the ball closer before it shoots, and shoots through a crowded box more often, so more shots are blocked and fewer come from 30 metres. A blocked shot no longer counts as on target in the match stats.
+
+**Game management.** A computer side protecting a lead late on now takes its time over restarts, and its keeper holds on to the ball. The referee adds the time on at the end of the half and books a player who keeps doing it. A player near the opponents' corner flag may take the ball there and shield it. A side chasing the game hurries instead.
+
+![A player taking the ball to the corner flag late in the game](screenshots/1.5.121/01_corner_flag.png)
+
+![A booking for time-wasting at 89 minutes, with the home side 1-0 up](screenshots/1.5.121/02_time_wasting_card.png)
+
+## What's new in 1.5.120
+
+**Home advantage.** In the matches you play, the home crowd now helps its side: slightly more accurate passing and shooting, and slower tiring, with the opposite for the visitors. The fuller and louder the home end, the bigger the effect: most in a full ground or a derby, and least in an empty ground or a final.
+
+**A preferred foot for every player.** Every player now has a stronger foot and a rating for his other foot, both shown on the player card. A player forced onto his weaker foot, with no time to shift the ball across, is less accurate and gets less pace on the ball. Most left-backs are left-footed, and some wingers play on the "wrong" side so they can cut inside onto their stronger foot.
+
+![The player card, showing his foot and how good his other foot is](screenshots/1.5.120/01_preferred_foot.png)
+
+**Offsides are back.** Forwards now wait on the last defender's shoulder and sometimes go too early, and back lines step up together. Offsides had become rare (about one every two or three matches); now there are one or two a match.
+
+![An offside given in a match](screenshots/1.5.120/02_offside.png)
+
+## What's new in 1.5.119
+
+**Window and full screen.** Settings › Display has two new options: **Window** (a window, full screen or exclusive full screen) and **Window size** (from 1280 x 720 up to 3840 x 2160). **F11** or **Alt+Enter** switches between a window and full screen. The game remembers the window's size and position for next time.
+
+**The walk-out is back for cup finals.** 1.5.117 took out the teams walking out before kick-off, which also took away the cup final's walk past the trophy with the mascots. Settings › Match › **Team entrance** now offers Off, Finals only (the default) or Every match.
+
+![The new Team entrance, Window and Window size settings](screenshots/1.5.119/01_window_and_team_entrance.png)
+
+**Faces for the staff.** The managers, coaches and medical team in close shots now have eyes, brows and mouths, like the players.
+
+![Staff in a close shot, before and after](screenshots/1.5.119/02_staff_faces.png)
+
+**A sharper referee at VAR checks.** In the VAR close shot the referee is now drawn in the same detail as the players around him.
+
+![The referee's signals in the VAR close shot, before and after](screenshots/1.5.119/03_referee_var.png)
+
+**Sharper mascots at the cup final.** The children walking out with the players are drawn at twice the resolution when the camera pans along the line-up.
+
+![The children in a cup final line-up, before and after](screenshots/1.5.119/04_cup_final_children.png)
+
+**Settings that stick.** Settings added after your full download now keep their values under a patch. Before, they went back to their defaults every time the game started.
+
+**More variety from the fans.** More forum post titles and more lines when your rival loses, so the fans repeat themselves less.
 
 ## What's new in 1.5.118
 
