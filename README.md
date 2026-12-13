@@ -1,6 +1,6 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.128
+# Pixel Stadium Soccer: Public Beta 1.5.129
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
 
@@ -8,7 +8,7 @@ A retro pixel football game. You play the matches yourself and run the club arou
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.118 (Windows, full download, 1.2 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.128 (38.1 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest). Still on the 1.5.93 download? The game offers 1.5.118 as a [patch (28.0 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta), but 1.5.122 and later patches need the 1.5.118 download.
+1. **[Pixel Stadium Soccer 1.5.118 (Windows, full download, 1.2 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.129 (38.3 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest). Still on the 1.5.93 download? The game offers 1.5.118 as a [patch (28.0 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta), but 1.5.122 and later patches need the 1.5.118 download.
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -37,13 +37,45 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
    ├── PixelStadiumSoccer_Beta.exe
    ├── PixelStadiumSoccer_Beta.pck
    └── patches/
-       └── PixelStadiumSoccer_Beta_patch_1.5.128_base_1.5.118.pck
+       └── PixelStadiumSoccer_Beta_patch_1.5.129_base_1.5.118.pck
    ```
    Restart the game. The main menu shows the version followed by "(patch)". Patches are cumulative, so you only ever need the newest one.
 - **Coming from 1.5.93 (with or without a patch)?** 1.5.118 is a new full download: replace your old game folder with the new one. Your saves are kept, because they live in `%APPDATA%\Poly Football Stadium Edition\`, not in the game folder. The 1.5.118 patch is the last one made for 1.5.93; later patches are made for 1.5.118.
 - **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.118` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.129
+
+**An interactive tutorial.** Main menu › **Tutorial** teaches the controls by having you use them on the pitch. There are 36 short lessons in seven chapters: on the ball, passing, shooting, skill moves, defending, set pieces, and two small games that put it all together. You can also open it from **Help**.
+
+![The main menu with the new Tutorial button next to Quick match](screenshots/1.5.129/01_main_menu.png)
+
+**Pick a lesson, or carry on where you stopped.** The Tutorial screen ticks off what you've done. Play the lessons in any order, and repeat any of them.
+
+![The Tutorial screen: seven chapters on the left, the lessons of the chosen chapter on the right](screenshots/1.5.129/02_tutorial_screen.png)
+
+**Each lesson starts with a card** that says what to do and when it helps in a match. Start it, or skip to the next one.
+
+![The card for the Through ball lesson](screenshots/1.5.129/03_lesson_card.png)
+
+**Then you do it on the pitch.** The lessons use the match itself, so everything works the way it does in a real game. The camera comes closer, cones and markers show where to go, and a button lights up in the panel while you hold it. The drill starts again by itself until you've done it, and a miss tells you what went wrong.
+
+![The Close control lesson: dribbling through four gates of cones with the Alt key lit up in the panel](screenshots/1.5.129/04_close_control.png)
+
+**Set pieces too:** corners, free kicks, penalties, throw-ins and saving a penalty.
+
+![The Corner lesson: aiming a cross at the marker in the box](screenshots/1.5.129/05_corner.png)
+
+**Keyboard or controller.** The panel shows the buttons of whichever you touched last, in the controller layout you chose (FC style or Classic pixel).
+
+![The Roulette lesson with the controller's right-stick directions in the panel](screenshots/1.5.129/06_controller.png)
+
+**Pause at any time** to restart the lesson, go to the next one, open the lesson list or change settings. You play with copies of your club's players, or of a top English club's if you have no career yet. Nothing you do here changes your career.
+
+![The pause menu in a lesson](screenshots/1.5.129/07_pause.png)
+
+**Also:** in the list of match controls in Settings › Controls, the rows for set pieces, penalty saves and the keyboard had the wrong names. They're right now.
 
 ## What's new in 1.5.128
 
@@ -857,6 +889,7 @@ Against a set defence the driven low cross is still the better ball, but a float
 ## Features
 
 ### On the pitch
+- An interactive tutorial: 36 short lessons on the pitch, from a short pass to saving a penalty, showing the buttons of your keyboard or controller
 - Fast arcade football with planted running, close control and a classic pixel run cycle
 - Six skill moves (step-over, drag-back, roulette, body feint, knock-on, flick-up) on the right stick
 - Team-mates who attack the box when a winger gets forward, patient CPU build-up play and realistic keepers
@@ -901,7 +934,7 @@ Against a set defence the driven low cross is still the better ball, but a float
 
 ## Known issues
 
-- This is a beta. Expect bugs, and save often. In testing, the game crashed once while closing; no progress was lost.
+- This is a beta. Expect bugs, and save often.
 - Hair shapes show mainly in the outline of the head (ponytails and braids do not hang over the shirt).
 - CPU dribblers mostly use step-overs, and only you can use the flick-up.
 - Saves from this beta may not work in later versions.

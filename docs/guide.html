@@ -37,7 +37,7 @@
     <p class="eyebrow">User guide</p>
     <h1>How to play Pixel Stadium Soccer</h1>
     <p class="lede">Everything in the public beta: installing and updating, the controls, playing matches, running a club through a season, saves, replays and settings.</p>
-    <p class="meta">For the public beta, version 1.5.128. Controller buttons use Xbox names (A, B, X, Y). The screenshots come from a test career with a made-up manager.</p>
+    <p class="meta">For the public beta, version 1.5.129. Controller buttons use Xbox names (A, B, X, Y). The screenshots come from a test career with a made-up manager.</p>
   </div>
 </div>
 
@@ -50,6 +50,7 @@
           <li><a href="#install">Install</a></li>
           <li><a href="#first-start">First start and updates</a></li>
           <li><a href="#main-menu">The main menu</a></li>
+          <li><a href="#tutorial">The tutorial</a></li>
           <li><a href="#beta">What the beta includes</a></li>
         </ol>
       </li>
@@ -115,7 +116,7 @@
       <h3 id="install">Install</h3>
       <p>You need Windows 10 or 11 (64-bit), a graphics card with Vulkan support (most cards from 2016 onwards) and about 1.5 GB of free space. A controller is recommended; keyboard and mouse work too.</p>
       <ol class="steps">
-        <li>Download <code>PixelStadiumSoccer_Beta.zip</code> from the <a href="https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.93-beta">1.5.93 release</a> (1.1 GB). You only download the full game once.</li>
+        <li>Download <code>PixelStadiumSoccer_Beta_1.5.118_Windows.zip</code> from the <a href="https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta">1.5.118 release</a> (1.2 GB). You only download the full game once; newer versions are patches for it.</li>
         <li>Unzip it to a folder of your choice. Keep <code>PixelStadiumSoccer_Beta.exe</code> and <code>PixelStadiumSoccer_Beta.pck</code> together.</li>
         <li>Run <code>PixelStadiumSoccer_Beta.exe</code>. Windows may show a SmartScreen warning because the game is not code-signed: choose <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
       </ol>
@@ -140,6 +141,7 @@
             <tr><td><strong>Continue career</strong></td><td>Opens the career you played last, where you left it.</td></tr>
             <tr><td><strong>New career</strong></td><td>Starts a new career. Your other careers stay as they are. See <a href="#career">Career: getting started</a>.</td></tr>
             <tr><td><strong>Quick match</strong></td><td>A one-off friendly. See <a href="#quick-match">Quick match</a>.</td></tr>
+            <tr><td><strong>Tutorial</strong></td><td>Next to Quick match. Short lessons on the pitch that teach the controls. See <a href="#tutorial">The tutorial</a>.</td></tr>
             <tr><td><strong>Load career</strong></td><td>Lists every career save; press <kbd>A</kbd> on one to continue it.</td></tr>
             <tr><td><strong>Replays</strong></td><td>Watch the goals and moments you saved. See <a href="#replays">Replays</a>.</td></tr>
             <tr><td><strong>Settings</strong></td><td>Match, display, sound, controls and updates. See <a href="#settings">Settings</a>.</td></tr>
@@ -147,6 +149,20 @@
             <tr><td><strong>Quit</strong></td><td>Closes the game.</td></tr>
           </tbody>
         </table>
+      </div>
+
+      <h3 id="tutorial">The tutorial</h3>
+      <p>New to the game? Start with <strong>Tutorial</strong> on the main menu (it's also in Help). It has 36 short lessons in seven chapters: on the ball, passing, shooting, skill moves, defending, set pieces, and two small games that put it all together.</p>
+      <ul>
+        <li><strong>How a lesson works:</strong> a card says what to do and when it helps. Press <kbd>A</kbd> / <kbd>J</kbd> to start, or <kbd>Y</kbd> / <kbd>L</kbd> to skip it. The drill starts again by itself until you've done it, and a miss tells you what went wrong.</li>
+        <li><strong>The buttons:</strong> the panel at the top left shows the buttons of the keyboard or controller, whichever you touched last, in your controller layout. A button lights up while you hold it.</li>
+        <li><strong>Pause</strong> (<kbd>Start</kbd> / <kbd>Esc</kbd>) to restart the lesson, go to the next one, open the lesson list or change settings.</li>
+        <li><strong>Your progress:</strong> the Tutorial screen ticks off finished lessons and continues where you stopped. You can play any lesson, in any order, as often as you like.</li>
+      </ul>
+      <p>You play with copies of your club's players, or of a top English club's if you have no career yet. Nothing in the tutorial changes your career.</p>
+      <div class="pair">
+        <figure><img src="img/guide/tutorial.png" alt="The Tutorial screen: seven chapters on the left, the lessons of the chosen chapter on the right" width="1600" height="900" loading="lazy"><figcaption>The Tutorial screen.</figcaption></figure>
+        <figure><img src="img/guide/tutorial_lesson.jpg" alt="The Close control lesson: a player dribbling towards gates of cones, with the instruction at the top left" width="1600" height="900" loading="lazy"><figcaption>A lesson: dribble through the gates.</figcaption></figure>
       </div>
 
       <h3 id="beta">What the beta includes</h3>
@@ -164,7 +180,7 @@
     <!-- 2 -->
     <section id="controls">
       <h2><span class="num">2</span>Controls</h2>
-      <p>Everything works with a controller, a keyboard or a mouse, and you can switch between them at any time. The pause menu and <strong>Settings › Controls</strong> list the controls for your chosen layout.</p>
+      <p>Everything works with a controller, a keyboard or a mouse, and you can switch between them at any time. To learn the match controls by using them, play <a href="#tutorial">the tutorial</a>. The pause menu and <strong>Settings › Controls</strong> list the controls for your chosen layout.</p>
 
       <h3 id="menu-controls">Menus</h3>
       <div class="tablewrap">
@@ -734,7 +750,7 @@
           <tbody>
             <tr><td>Windows says it protected your PC</td><td>The game isn't code-signed. Choose <strong>More info › Run anyway</strong>.</td></tr>
             <tr><td>The game doesn't start, or the screen stays black</td><td>The game needs a graphics card with Vulkan support. Update your graphics driver from the card maker's website.</td></tr>
-            <tr><td>A patch doesn't show</td><td>Check that the main menu says "(patch)" after the version. If not, the file is in the wrong folder, was renamed, or is for a different base version (the <code>base_1.5.93</code> part of its name must match your download).</td></tr>
+            <tr><td>A patch doesn't show</td><td>Check that the main menu says "(patch)" after the version. If not, the file is in the wrong folder, was renamed, or is for a different base version (the <code>base_1.5.118</code> part of its name must match your download).</td></tr>
             <tr><td>I can't find the Data pack tab</td><td>It appears in Settings once a career is loaded.</td></tr>
             <tr><td>A save was "opened from its backup"</td><td>The latest save was damaged, so the game used the backup. The damaged file is kept beside it.</td></tr>
             <tr><td>At 1280×720 the version line is pushed off the main menu</td><td>A known issue while the first-start update question is showing. Answer the question and it goes away.</td></tr>
