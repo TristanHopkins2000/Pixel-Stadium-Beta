@@ -1,6 +1,6 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.122
+# Pixel Stadium Soccer: Public Beta 1.5.128
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
 
@@ -8,7 +8,7 @@ A retro pixel football game. You play the matches yourself and run the club arou
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.118 (Windows, full download, 1.2 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.122 (8.7 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest). Still on the 1.5.93 download? The game offers 1.5.118 as a [patch (28.0 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta), but 1.5.122 and later patches need the 1.5.118 download.
+1. **[Pixel Stadium Soccer 1.5.118 (Windows, full download, 1.2 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.128 (38.1 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest). Still on the 1.5.93 download? The game offers 1.5.118 as a [patch (28.0 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta), but 1.5.122 and later patches need the 1.5.118 download.
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -37,13 +37,53 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
    ├── PixelStadiumSoccer_Beta.exe
    ├── PixelStadiumSoccer_Beta.pck
    └── patches/
-       └── PixelStadiumSoccer_Beta_patch_1.5.122_base_1.5.118.pck
+       └── PixelStadiumSoccer_Beta_patch_1.5.128_base_1.5.118.pck
    ```
    Restart the game. The main menu shows the version followed by "(patch)". Patches are cumulative, so you only ever need the newest one.
 - **Coming from 1.5.93 (with or without a patch)?** 1.5.118 is a new full download: replace your old game folder with the new one. Your saves are kept, because they live in `%APPDATA%\Poly Football Stadium Edition\`, not in the game folder. The 1.5.118 patch is the last one made for 1.5.93; later patches are made for 1.5.118.
 - **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.118` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.128
+
+This patch brings six updates at once, five of them about showing more detail in the players while keeping the pixel look. 1.5.123 to 1.5.127 weren't released on their own, so their changes are listed below too.
+
+**A crash on closing the game, fixed.** After a match at a first- or second-division ground, the game could crash while it was shutting down. Your saves and settings were already written by then, so nothing was lost. The cause was two tunnel stewards who were made for every such match but never put in the ground. They now stand either side of the tunnel.
+
+![Two stewards in hi-vis either side of the players' tunnel](screenshots/1.5.128/01_tunnel_stewards.png)
+
+## What's new in 1.5.127
+
+**Cleaner players.** Every picture of the players has been drawn again at four times the size and then reduced. Almost all the stray specks on collars and boots are gone, outlines are tidier, and thin arms no longer break up as a player runs. Players keep their size, kits and movements.
+
+![Players standing and running, before and after](screenshots/1.5.127/01_cleaner_sprites.png)
+
+## What's new in 1.5.126
+
+**Choose your camera.** Settings › Match › **Camera** offers Broadcast (the same view as before, and still the default), Close and Closer. Close makes the players about 1.3 times bigger and Closer about 1.6 times, so you see more of their faces and kits and less of the pitch. At corners and free kicks the camera stays further back, so you can see who you're aiming at.
+
+![The same moment with the Broadcast, Close and Closer cameras](screenshots/1.5.126/01_camera_distance.png)
+
+## What's new in 1.5.125
+
+**More variety between players.** Some players now have tattooed arms, tape round their socks, undershorts, a headband, or socks worn low. About two in three have at least one. A player always looks the same, and your current save has them straight away.
+
+![The same players before and after, with tattoos, low socks, sock tape, undershorts and headbands](screenshots/1.5.125/01_player_variety.png)
+
+## What's new in 1.5.124
+
+**Smoother turns.** A running player is now drawn from sixteen directions instead of eight, so he faces the way he's really going and turns in smaller steps.
+
+![Players running in the same directions, with eight facings and with sixteen](screenshots/1.5.124/01_sixteen_facings.png)
+
+## What's new in 1.5.123
+
+**Players lit by the ground.** Settings › Display › **Player lighting** has three choices. With Sunlit (the default), the side of a player facing the sun or a floodlight is bright and the other side is in shade. Soft is gentler, and Classic keeps the old look. The difference shows most in daylight and with the closer cameras. Soft and Sunlit use about 200 MB more graphics memory, so choose Classic if your graphics card is short of it.
+
+![The same moment by day, at dusk and under floodlights, with Classic lighting on the left and Sunlit on the right](screenshots/1.5.123/01_player_lighting.png)
+
+![The new Camera and Player lighting settings](screenshots/1.5.123/02_settings.png)
 
 ## What's new in 1.5.122
 
