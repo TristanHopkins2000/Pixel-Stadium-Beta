@@ -1,6 +1,6 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.129
+# Pixel Stadium Soccer: Public Beta 1.5.132
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
 
@@ -8,7 +8,7 @@ A retro pixel football game. You play the matches yourself and run the club arou
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.118 (Windows, full download, 1.2 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.129 (38.3 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest). Still on the 1.5.93 download? The game offers 1.5.118 as a [patch (28.0 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta), but 1.5.122 and later patches need the 1.5.118 download.
+1. **[Pixel Stadium Soccer 1.5.118 (Windows, full download, 1.2 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.132 (55.5 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest). Still on the 1.5.93 download? The game offers 1.5.118 as a [patch (28.0 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta), but 1.5.122 and later patches need the 1.5.118 download.
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -37,13 +37,32 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
    ├── PixelStadiumSoccer_Beta.exe
    ├── PixelStadiumSoccer_Beta.pck
    └── patches/
-       └── PixelStadiumSoccer_Beta_patch_1.5.129_base_1.5.118.pck
+       └── PixelStadiumSoccer_Beta_patch_1.5.132_base_1.5.118.pck
    ```
    Restart the game. The main menu shows the version followed by "(patch)". Patches are cumulative, so you only ever need the newest one.
 - **Coming from 1.5.93 (with or without a patch)?** 1.5.118 is a new full download: replace your old game folder with the new one. Your saves are kept, because they live in `%APPDATA%\Poly Football Stadium Edition\`, not in the game folder. The 1.5.118 patch is the last one made for 1.5.93; later patches are made for 1.5.118.
 - **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.118` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.132
+
+This cumulative Windows beta patch includes the menu and kit redesign, the new music and artwork, and the latest match and career fixes.
+
+- **Match day** brings more patient attacks, tactical substitutions, improved shooting, keeper contact and distribution, and revised goal frames and netting. Watch for the physio’s report on the substitutions screen when a player has to come off.
+- **Around the ground** you’ll see revised stands, flags, tifos, close-ups, pitch-side staff and winter conditions. Supporters can walk out and throw cups and scarves during a heavy defeat.
+- **Club → Fans → TIFOs & chants** lets you add artwork or a local MP3, WAV or Ogg Vorbis chant. Clips can run up to 90 seconds and 16 MB. Use recordings you have permission to use.
+- **Club → Finances** lets you move transfer funds into your wage limit and release unused room. Turning down a much bigger club can now unsettle a player.
+- **In the press** you’ll find match incidents, ratings for players, both managers and the referee, and questions about injuries and available cover. Answered fan and board invitations leave the inbox action queue.
+- **Presentation** includes new pixel portraits for players, the press, board, officials, commentator and physio, plus updated music, crowd reactions, match sounds, team sheets and scoreboard.
+
+![Matchday team sheet with the referee and assistants](screenshots/1.5.132/sheet.png)
+
+![The physio gives a recovery estimate and explains what to do next](screenshots/1.5.132/physio.png)
+
+![Add a club chant or choose an image for a tifo](screenshots/1.5.132/tifos.png)
+
+![Pixel portraits of the commentary team, physio, officials, board and press](screenshots/1.5.132/people.png)
 
 ## What's new in 1.5.129
 
