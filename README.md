@@ -1,6 +1,6 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.132
+# Pixel Stadium Soccer: Public Beta 1.5.133
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
 
@@ -8,7 +8,7 @@ A retro pixel football game. You play the matches yourself and run the club arou
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.118 (Windows, full download, 1.2 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.132 (55.5 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest). Still on the 1.5.93 download? The game offers 1.5.118 as a [patch (28.0 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta), but 1.5.122 and later patches need the 1.5.118 download.
+1. **[Pixel Stadium Soccer 1.5.118 (Windows, full download, 1.2 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.133 (55.7 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest). Still on the 1.5.93 download? The game offers 1.5.118 as a [patch (28.0 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta), but 1.5.122 and later patches need the 1.5.118 download.
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -37,13 +37,60 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
    ├── PixelStadiumSoccer_Beta.exe
    ├── PixelStadiumSoccer_Beta.pck
    └── patches/
-       └── PixelStadiumSoccer_Beta_patch_1.5.132_base_1.5.118.pck
+       └── PixelStadiumSoccer_Beta_patch_1.5.133_base_1.5.118.pck
    ```
    Restart the game. The main menu shows the version followed by "(patch)". Patches are cumulative, so you only ever need the newest one.
 - **Coming from 1.5.93 (with or without a patch)?** 1.5.118 is a new full download: replace your old game folder with the new one. Your saves are kept, because they live in `%APPDATA%\Poly Football Stadium Edition\`, not in the game folder. The 1.5.118 patch is the last one made for 1.5.93; later patches are made for 1.5.118.
 - **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.118` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.133
+
+**National team inbox.** Manager › International now has **Inbox**, **Player chats** and **Tournament** tabs. The national office writes before each camp with the venue, the date and any injury doubts. Results, squad changes and the fallout from a heavy defeat arrive as letters.
+
+![The national team inbox: a squad player asking for a chance, the camp briefing for the next match and the reaction to a heavy defeat](screenshots/1.5.133/01_national_inbox.png)
+
+**Talk to your players between camps.** Choose a player and offer some encouragement, ask for more in training or promise a place in the next match. You get one chat per player for each fixture. A promise is remembered: keep it and the player's trust rises, break it and they ask what changed.
+
+![Player chats: a player's caps, fitness, morale and trust, with the three things you can say](screenshots/1.5.133/02_player_chats.png)
+
+**National stadiums.** National teams now play at their own grounds, such as the 91,000-seat Crown Arch in London. They're drawn as large bowls with seats in the team colours.
+
+![A national team match in a three-tier bowl stadium](screenshots/1.5.133/03_national_stadium.png)
+
+**Kick-off times.** Fixtures have kick-off times: live TV slots at 12:30, 17:30, 19:45 and 20:00, or the traditional 15:00. Cup ties and big matches are picked for TV more often. The time shows on the home page, in the fixture list and in the match intro, and the light at the ground matches it.
+
+![Home › Fixtures with a kick-off time on every match and the live TV games marked](screenshots/1.5.133/04_tv_kickoffs.png)
+
+**Monthly awards.** When each month ends, the news names the Manager of the Month and the fans' Goal of the Month for your division. A thousand supporters vote on a shortlist of three goals. Volleys, overhead kicks and diving efforts are the most popular.
+
+![The inbox with the Fans' Goal of the Month and the Manager of the Month](screenshots/1.5.133/05_monthly_awards.png)
+
+**Next opponents.** Competitions › Cups now starts with a card listing every cup tie you still have to play: the opponent, home or away, the cup and round, and the league round it follows.
+
+![Competitions › Cups with the Next opponents card above the cup's own card](screenshots/1.5.133/06_next_opponents.png)
+
+**Celebrating with the fans.** A few supporters climb over the hoardings to embrace a scorer who celebrates in front of their stand. If the scorer cups an ear to the rival fans instead, expect a shower of plastic cups.
+
+![Supporters hugging the scorer and team-mates beside the hoardings](screenshots/1.5.133/07_fan_embrace.png)
+
+**Fans turn on the manager.** When a team is three goals down, its supporters gather by the dugout, point at the manager and throw scarves. After a heavy defeat, the papers and the supporters' feed name the manager.
+
+![Supporters by the dugout pointing at the manager at 0-4](screenshots/1.5.133/08_dugout_protest.png)
+
+**Commentary box and TV crews.** A commentary box and TV camera crews work on the main-stand side. When there's trouble in the crowd, the camera follows the stewards as they clear the pitch.
+
+![The commentary box above the tunnel, with the two commentators](screenshots/1.5.133/09_commentary_box.png)
+
+**Referees and rules**
+
+- The referee's message gives the reason, e.g. "Penalty + yellow — clear goal chance denied" or "Free kick — reckless tackle from behind".
+- Denying an obvious goal-scoring chance follows Law 12. In the box, a genuine attempt to play the ball gives a penalty and a yellow card. Holding, pulling, making no attempt to play the ball, or handball is a red card. Outside the box it is always a red. VAR checks a denial the referee missed and shows the build-up.
+- At free kicks and goal kicks, defenders pick up the runners and keep a spare player covering. They no longer follow a runner who is standing offside back towards goal.
+- Offside at a free kick is judged without the benefit of the doubt.
+- A manager who steps out to shout instructions stays in the technical area.
+- Offers from other clubs now come from every division you have unlocked.
 
 ## What's new in 1.5.132
 
