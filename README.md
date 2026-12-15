@@ -1,6 +1,6 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.133
+# Pixel Stadium Soccer: Public Beta 1.5.134
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
 
@@ -8,7 +8,7 @@ A retro pixel football game. You play the matches yourself and run the club arou
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.118 (Windows, full download, 1.2 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.133 (55.7 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest). Still on the 1.5.93 download? The game offers 1.5.118 as a [patch (28.0 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta), but 1.5.122 and later patches need the 1.5.118 download.
+1. **[Pixel Stadium Soccer 1.5.118 (Windows, full download, 1.2 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.134 (55.9 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest). Still on the 1.5.93 download? The game offers 1.5.118 as a [patch (28.0 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta), but 1.5.122 and later patches need the 1.5.118 download.
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -37,13 +37,47 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
    ├── PixelStadiumSoccer_Beta.exe
    ├── PixelStadiumSoccer_Beta.pck
    └── patches/
-       └── PixelStadiumSoccer_Beta_patch_1.5.133_base_1.5.118.pck
+       └── PixelStadiumSoccer_Beta_patch_1.5.134_base_1.5.118.pck
    ```
    Restart the game. The main menu shows the version followed by "(patch)". Patches are cumulative, so you only ever need the newest one.
 - **Coming from 1.5.93 (with or without a patch)?** 1.5.118 is a new full download: replace your old game folder with the new one. Your saves are kept, because they live in `%APPDATA%\Poly Football Stadium Edition\`, not in the game folder. The 1.5.118 patch is the last one made for 1.5.93; later patches are made for 1.5.118.
 - **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.118` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.134
+
+**Stand works you can see.** When your club is building a stand, the ground looks like a real building site. Yellow lattice tower cranes and a crawler crane stand behind the stand, and excavators and a dump truck work on the site.
+
+![A stand being rebuilt: a tower crane behind the site, two excavators, a dump truck and the site board](screenshots/1.5.134/01_stand_works.png)
+
+**The site board.** The board at the site gate shows the club's colours, the new stand's name, a drawing of the finished stand and which of the six stages the work has reached. The gate has a steel mesh panel and safety signs.
+
+![The site board: the club's name, "The new Far Stand", a drawing of the finished stand, stage 1 of 6 and "Building our future"](screenshots/1.5.134/02_site_board.png)
+
+**Excavators and dump trucks.** The excavators have tracks, a cab that turns, a boom on hydraulic rams and a toothed bucket. One digs a hole beside its spoil heap while the other works next to a waiting dump truck.
+
+![An excavator digging on the site, with the crowd behind](screenshots/1.5.134/03_excavator.png)
+
+**A whole town around the ground.** The streets now carry on behind the camera side too, where there used to be just one row of houses. Roofs have chimney pots, aerials, satellite dishes, roof windows, solar panels and patched slates. The streets have pavements, garden walls and hedges, sheds, allotments and zebra crossings.
+
+![The ground from above, with terraced streets on every side](screenshots/1.5.134/04_town_behind_camera.png)
+
+**Trees through the seasons.** There are far more trees: along the pavements, in the parks and in back gardens. They sway in the wind and cast shadows when the sun is out. They follow the calendar: blossom in spring, deep green in summer, orange and gold in autumn and bare branches in winter. The seasons are reversed in the southern hemisphere.
+
+![The same streets in spring, summer, autumn and winter, from top left to bottom right](screenshots/1.5.134/05_tree_seasons.png)
+
+**Cars and buses.** Cars now come as hatchbacks, saloons, estates, SUVs, vans and pickups, in everyday colours. Each country's taxis have their own paint. Buses run through the town, including double-deckers in England and Scotland.
+
+![Parked cars on an autumn street next to the ground](screenshots/1.5.134/06_autumn_street.png)
+
+**Matchday outside the ground.** Police vans in the country's markings park by the turnstiles, and some fans fly club flags from their cars.
+
+![Police vans in yellow and blue checks among the cars outside the turnstiles](screenshots/1.5.134/07_police_vans.png)
+
+**Lamps at night.** Car headlamps and tail lamps light up for evening kick-offs.
+
+![The street beside the ground at night, with the floodlights on, lit windows and lit car lamps](screenshots/1.5.134/08_night_street.png)
 
 ## What's new in 1.5.133
 
