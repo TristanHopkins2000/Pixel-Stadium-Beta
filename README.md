@@ -1,6 +1,6 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.134
+# Pixel Stadium Soccer: Public Beta 1.5.135
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
 
@@ -8,7 +8,7 @@ A retro pixel football game. You play the matches yourself and run the club arou
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.118 (Windows, full download, 1.2 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.134 (55.9 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest). Still on the 1.5.93 download? The game offers 1.5.118 as a [patch (28.0 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta), but 1.5.122 and later patches need the 1.5.118 download.
+1. **[Pixel Stadium Soccer 1.5.118 (Windows, full download, 1.2 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.135 (57.8 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest). Still on the 1.5.93 download? The game offers 1.5.118 as a [patch (28.0 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta), but 1.5.122 and later patches need the 1.5.118 download.
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -37,13 +37,59 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
    ├── PixelStadiumSoccer_Beta.exe
    ├── PixelStadiumSoccer_Beta.pck
    └── patches/
-       └── PixelStadiumSoccer_Beta_patch_1.5.134_base_1.5.118.pck
+       └── PixelStadiumSoccer_Beta_patch_1.5.135_base_1.5.118.pck
    ```
    Restart the game. The main menu shows the version followed by "(patch)". Patches are cumulative, so you only ever need the newest one.
 - **Coming from 1.5.93 (with or without a patch)?** 1.5.118 is a new full download: replace your old game folder with the new one. Your saves are kept, because they live in `%APPDATA%\Poly Football Stadium Edition\`, not in the game folder. The 1.5.118 patch is the last one made for 1.5.93; later patches are made for 1.5.118.
 - **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.118` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.135
+
+**From the podium to the stands**
+
+The captain lifts the trophy as CHAMPIONS flags rise above the stands and the crowd disappears into flare smoke. Then the team, manager and staff carry the cup over to the supporters. After a final, listen for the first question at the press conference and check your inbox for the board's reaction.
+
+![The captain raises the trophy under the arch with the whole stand in view](screenshots/1.5.135/01_title.png)
+
+![The winners take the cup to the supporters](screenshots/1.5.135/05_lap.png)
+
+**A second chance for the keeper**
+
+Keepers spread themselves when a striker breaks through and scramble back to tip chips over the bar. After a parry they can plant a glove, bring a knee underneath them and push off for a second save.
+
+![Twelve frames from a high dive, landing and recovery](screenshots/1.5.135/06_keeper.png)
+
+**Pick out a runner**
+
+Away from the wings, hold **X** (**B** on Classic or **I** on keyboard), aim and release. A brief hold clips the ball over the nearest player. Fill the meter to reach a run further up the pitch. The same button still crosses from wide positions.
+
+Volleys, diving headers and overhead kicks now meet the ball on the impact frame. Penalty replays start with the run-up and replays slow down around the strike. The wide broadcast view is now the default, including on upgrade. To restore the optional cutaways, turn on **Close-ups** in Settings.
+
+![A striker reaching a cross with a diving header](screenshots/1.5.135/02_header.png)
+
+![The kicking leg coming over the head during a bicycle kick](screenshots/1.5.135/03_overhead.png)
+
+**A rough afternoon in the dugout**
+
+Go three goals down and watch for protest banners and a mass walkout. Most of the debris lands beside the pitch. Six or more items on the playing surface or net will bring on the stewards at the restart.
+
+![Stewards picking up cups and scarves](screenshots/1.5.135/07_stewards.png)
+
+The TV crews now track the action from raised platforms and along the byline. Open stands have supported exits, the buildings have richer lighting and the police, stewards and crowd have more detail. All 44 international sides have distinct flags. Your own uploaded flag can travel to away games too.
+
+**Back at the club**
+
+There are new inbox icons, illustrations and current club information, three outfit presets for managers and a new press room view. Shirts, boots, faces and the silverware have extra detail.
+
+![A fitness report from the medical team](screenshots/1.5.135/08_medical.png)
+
+![Top-division trophies with new metal finishes, badges and ribbons](screenshots/1.5.135/04_trophies.png)
+
+**A clear goal chance denied**
+
+The referee and VAR apply the same card decision. A penalty for a genuine challenge for the ball or a non-deliberate handling offence means a yellow. Holding, pulling, pushing or deliberate handling by an outfield player still means red, as does denying the chance outside the box.
 
 ## What's new in 1.5.134
 
