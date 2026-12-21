@@ -1,6 +1,6 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.139
+# Pixel Stadium Soccer: Public Beta 1.5.140
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any of 1,140 clubs in 57 divisions across 19 countries, and every feature is unlocked so you can try everything.
 
@@ -8,7 +8,7 @@ A retro pixel football game. You play the matches yourself and run the club arou
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.118 (Windows, full download, 1.2 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.139 (82.4 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest). Still on the 1.5.93 download? The game offers 1.5.118 as a [patch (28.0 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta), but 1.5.122 and later patches need the 1.5.118 download.
+1. **[Pixel Stadium Soccer 1.5.118 (Windows, full download, 1.2 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.140 (82.6 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest). Still on the 1.5.93 download? The game offers 1.5.118 as a [patch (28.0 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta), but 1.5.122 and later patches need the 1.5.118 download.
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -37,13 +37,37 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
    ├── PixelStadiumSoccer_Beta.exe
    ├── PixelStadiumSoccer_Beta.pck
    └── patches/
-       └── PixelStadiumSoccer_Beta_patch_1.5.139_base_1.5.118.pck
+       └── PixelStadiumSoccer_Beta_patch_1.5.140_base_1.5.118.pck
    ```
    Restart the game. The main menu shows the version followed by "(patch)". Patches are cumulative, so you only ever need the newest one.
 - **Coming from 1.5.93 (with or without a patch)?** 1.5.118 is a new full download: replace your old game folder with the new one. Your saves are kept, because they live in `%APPDATA%\Poly Football Stadium Edition\`, not in the game folder. The 1.5.118 patch is the last one made for 1.5.93; later patches are made for 1.5.118.
 - **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.118` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.140
+
+**From the stands**
+
+Look up over the far stand at England’s arch or Tokyo’s layered skyline. The broadcast camera sits lower, commentators work from the upper seats, and smaller grounds have weathered concrete, repaired roofs and new windbreaks. Players have more distinct hair, faces and goalkeeper gloves.
+
+![England and Spain at Crown Arch](screenshots/1.5.140/england.png)
+
+**Meeting a cross**
+
+Your player loads up and jumps as the ball approaches, heads it at the top of the leap and lands. After diving headers and overhead kicks, scorers get back on their feet before celebrating.
+
+![Portsmouth Navy v Sheffield Owls at Portsmouth Road](screenshots/1.5.140/portsmouth.png)
+
+**Following the season**
+
+The inbox puts the article first. Reporters can revisit scoring runs, separate league and cup goals, and recall earlier results. Open the reporter’s name to see their profile. Club flashbacks, older banners and tifos stay with the club they belong to when you change jobs.
+
+![Japan v South Korea at Hikari Park](screenshots/1.5.140/japan.png)
+
+**European draws**
+
+An untouched old European draw can now enter the 36-club league phase even if another competition has started. Played fixtures keep their results. Clubs avoid their own association in the league phase.
 
 ## What's new in 1.5.139
 
