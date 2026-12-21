@@ -1,14 +1,14 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.137
+# Pixel Stadium Soccer: Public Beta 1.5.138
 
-A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any club in any of 33 divisions, and every feature is unlocked so you can try everything.
+A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any of 1,140 clubs in 57 divisions across 19 countries, and every feature is unlocked so you can try everything.
 
 **[Watch the trailer and see what's in the game](https://tristanhopkins2000.github.io/Pixel-Stadium-Beta/)** · **[User guide](https://tristanhopkins2000.github.io/Pixel-Stadium-Beta/guide.html)** · **[Data pack guide](https://tristanhopkins2000.github.io/Pixel-Stadium-Beta/data-pack.html)** (rename clubs, players and kits)
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.118 (Windows, full download, 1.2 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.137 (58.1 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest). Still on the 1.5.93 download? The game offers 1.5.118 as a [patch (28.0 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta), but 1.5.122 and later patches need the 1.5.118 download.
+1. **[Pixel Stadium Soccer 1.5.118 (Windows, full download, 1.2 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.138 (82.3 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest). Still on the 1.5.93 download? The game offers 1.5.118 as a [patch (28.0 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta), but 1.5.122 and later patches need the 1.5.118 download.
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -37,13 +37,42 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
    ├── PixelStadiumSoccer_Beta.exe
    ├── PixelStadiumSoccer_Beta.pck
    └── patches/
-       └── PixelStadiumSoccer_Beta_patch_1.5.137_base_1.5.118.pck
+       └── PixelStadiumSoccer_Beta_patch_1.5.138_base_1.5.118.pck
    ```
    Restart the game. The main menu shows the version followed by "(patch)". Patches are cumulative, so you only ever need the newest one.
 - **Coming from 1.5.93 (with or without a patch)?** 1.5.118 is a new full download: replace your old game folder with the new one. Your saves are kept, because they live in `%APPDATA%\Poly Football Stadium Edition\`, not in the game folder. The 1.5.118 patch is the last one made for 1.5.93; later patches are made for 1.5.118.
 - **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.118` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.138
+
+**See the starting XI take shape**
+
+The goalkeeper appears first, then each line of the team takes its place. See player portraits in the match kits, squad numbers and the captain alongside the substitutes and manager. Use **LB / RB** or the left and right arrows to switch teams. Press up or down to compare both lists. **A / Enter** continues to kickoff or the team entrance.
+
+![Seoul Bears lineup with the selected kit, captain and bench](screenshots/1.5.138/lineup.png)
+
+**Take charge in eight more countries**
+
+China, South Korea, Denmark, Sweden, Norway, Finland, Iceland and Serbia each add three divisions and a domestic cup. Japan keeps its three divisions, with more variation in ground size. The game now has **1,140 clubs in 57 divisions across 19 countries**. Look out for new skylines, stand details and sections of the crowd raising their scarves together.
+
+![An Icelandic matchday at Reykjavík Sólvöllur](screenshots/1.5.138/reykjavik.png)
+
+**Answer to the board, the fans and the referee**
+
+- A five-question job interview draws on the squad, your record, finances and earlier answers. Review your answers before sending them.
+- Meet the directors or the supporter forum. Help with travel costs, hold an open training session or make a promise the club will check after three league games.
+- Managers clap, point, call instructions and argue decisions with the fourth official. A referee can warn, book or dismiss a manager. A dismissal in a competitive club match brings a one-match touchline ban. The assistant takes over at pitch level.
+- Read about quick replies, hat-tricks, comebacks, late saves and disputes in the technical area. A reporter may ask you to explain your own conduct after the match.
+
+![A job interview in China](screenshots/1.5.138/interview.png)
+
+**Choose a menu language**
+
+The title screen and display settings offer English, Simplified Chinese, Japanese, Korean, Danish, Swedish, Norwegian Bokmål, Finnish, Icelandic and Serbian in Latin script. This first pass covers common menus and controls. Stories, interviews and some screens remain in English.
+
+![Simplified Chinese menu at Shanghai Xinghe](screenshots/1.5.138/shanghai.png)
 
 ## What's new in 1.5.137
 
