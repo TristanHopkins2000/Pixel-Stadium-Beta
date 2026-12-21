@@ -8,7 +8,7 @@ A retro pixel football game. You play the matches yourself and run the club arou
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.118 (Windows, full download, 1.2 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.138 (82.3 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest). Still on the 1.5.93 download? The game offers 1.5.118 as a [patch (28.0 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta), but 1.5.122 and later patches need the 1.5.118 download.
+1. **[Pixel Stadium Soccer 1.5.118 (Windows, full download, 1.2 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.138 (82.4 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest). Still on the 1.5.93 download? The game offers 1.5.118 as a [patch (28.0 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta), but 1.5.122 and later patches need the 1.5.118 download.
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -46,6 +46,30 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
 
 ## What's new in 1.5.138
+
+**Follow the goals as they go in**
+
+During a league game, the score strip shows goals from other grounds in your division. The scoring side lights up beside the minute and both crests. Earlier kick-offs can show a full-time score. Later games stay quiet until they start.
+
+![A goal at another ground appears below the clock](screenshots/1.5.138/goal-flash.png)
+
+**Play under the lights**
+
+The European Crown, European Alliance Cup and new European Horizon Cup each draw 32 different clubs. Look for three original emblems, evening TV kick-offs and animated introductions. England, Scotland, Japan and Finland get a second domestic competition, taking the total to 29 knockouts. Press **A / Enter** to skip the opening graphic. Established saves keep their draws, with the new competitions available at the next season draw.
+
+![The European Alliance Cup opening sequence](screenshots/1.5.138/alliance.png)
+
+See the [Crown](screenshots/1.5.138/crown.png), [Horizon Cup](screenshots/1.5.138/horizon.png) and [Founders League Cup](screenshots/1.5.138/founders.png) openings.
+
+**Decide when to sell**
+
+A private approach can turn into a bid. An agent’s story may also fall apart when the club checks it. Make a lower offer and negotiate the fee over several rounds. As a seller you can ask for more. A lucrative bid from higher up the pyramid can unsettle a player and prompt the directors to approve the sale over your objections. The inbox spells out the risk before you decide.
+
+![A transfer bid and a warning from the board](screenshots/1.5.138/inbox.png)
+
+**Read the back pages**
+
+Fresh pixel icons and illustrations distinguish agents, rumours, bids and board decisions. See fictional 90-minute odds on the dashboard and in the paper. Reporters follow treble bids and celebrate the third trophy. Rare failed drug tests bring dated suspensions across club and international football.
 
 **See the starting XI take shape**
 

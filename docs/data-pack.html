@@ -192,7 +192,10 @@
       <p>One row per competition. Change only the <code>name</code> (up to 34 characters). Keep <code>key</code> and <code>kind</code> as they are. Leagues have keys like <code>league:0</code>; cups have keys like <code>cup:ENG</code>. Two competitions can't share a name.</p>
 <pre><code>key,kind,name
 league:0,league,Crownfield League
-cup:ENG,cup,Albion Challenge Cup</code></pre>
+cup:ENG,cup,Albion Challenge Cup
+cup:ENG2,cup,Founders League Cup
+cup:EUR3,cup,European Horizon Cup</code></pre>
+      <p>Use the keys in a fresh export. The additional domestic competitions use ENG2, SCO2, JPN2 and FIN2. The three European competitions use EUR1, EUR2 and EUR3.</p>
 
       <h3 id="kits">kits.json</h3>
       <p>Open <code>kits.json</code> in a text editor such as Notepad. Each club has an entry under <code>"clubs"</code>, found by its id, with up to five kits: <code>home</code>, <code>away</code>, <code>third</code>, <code>keeper</code> and <code>keeper_alt</code>. Change the values and leave the names in quotes on the left as they are.</p>
