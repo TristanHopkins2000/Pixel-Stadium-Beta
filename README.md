@@ -1,6 +1,6 @@
 <p align="center"><img src="images/logo.png" alt="Pixel Stadium Soccer" width="320"></p>
 
-# Pixel Stadium Soccer: Public Beta 1.5.143
+# Pixel Stadium Soccer: Public Beta 1.5.145
 
 A retro pixel football game. You play the matches yourself and run the club around them. This public beta gives you **one full season**: pick any of 1,140 clubs in 57 divisions across 19 countries, and every feature is unlocked so you can try everything.
 
@@ -8,7 +8,7 @@ A retro pixel football game. You play the matches yourself and run the club arou
 
 **Install in one step: download the game, unzip it and play. It can keep itself up to date.**
 
-1. **[Pixel Stadium Soccer 1.5.118 (Windows, full download, 1.2 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.143 (132.2 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest). Still on the 1.5.93 download? The game offers 1.5.118 as a [patch (28.0 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta), but 1.5.122 and later patches need the 1.5.118 download.
+1. **[Pixel Stadium Soccer 1.5.118 (Windows, full download, 1.2 GB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta)**: you only download this once. New patches can then be installed by the game itself (it asks you first). The newest patch is [1.5.145 (132.8 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/latest). Still on the 1.5.93 download? The game offers 1.5.118 as a [patch (28.0 MB)](https://github.com/TristanHopkins2000/Pixel-Stadium-Beta/releases/tag/v1.5.118-beta), but 1.5.122 and later patches need the 1.5.118 download.
 
 Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
 
@@ -37,13 +37,23 @@ Please read the [beta conditions](BETA_CONDITIONS.md) before you play.
    ├── PixelStadiumSoccer_Beta.exe
    ├── PixelStadiumSoccer_Beta.pck
    └── patches/
-       └── PixelStadiumSoccer_Beta_patch_1.5.143_base_1.5.118.pck
+       └── PixelStadiumSoccer_Beta_patch_1.5.145_base_1.5.118.pck
    ```
    Restart the game. The main menu shows the version followed by "(patch)". Patches are cumulative, so you only ever need the newest one.
 - **Coming from 1.5.93 (with or without a patch)?** 1.5.118 is a new full download: replace your old game folder with the new one. Your saves are kept, because they live in `%APPDATA%\Poly Football Stadium Edition\`, not in the game folder. The 1.5.118 patch is the last one made for 1.5.93; later patches are made for 1.5.118.
 - **Patch not showing?** Check that the menu says "(patch)". If it does not, the file is in the wrong folder, renamed, or meant for a different base version (the `base_1.5.118` part of the name must match your full download). The game then simply runs the base version.
 - **What the update check sends:** one request to GitHub for the latest beta release when the game starts, and the patch download itself. GitHub sees your IP address, as with any download. Nothing about you or your saves is sent. With update checks off, the game never goes online.
 - **A new base version:** now and then a new full download replaces the base. The game tells you and links to the download page.
+
+## What's new in 1.5.145
+
+**Who gets the last word?**
+
+- During match week, use Home → Next match to challenge another manager, defend your squad or arrange a private truce. Read their response after the final whistle.
+- Under Transfers → Search, select an eligible senior player during an open window. Scroll below Make bid and choose Tap up player. Check the odds before you call. A leak can cost you board confidence and a higher asking price.
+- Directors revisit promises and compare your progress. Supporter groups bring different priorities. Look for scoring debuts, streaks and previous meetings in the match coverage.
+- The player receiving your pass gets support earlier. Watch for a midfielder moving inside a winger and a full-back offering a safe pass back.
+- The wide camera shows more of the stands. Look for new crowd detail, lighting and streets around the stadium. Listen for different strikes, catches, parries and crowd reactions.
 
 ## What's new in 1.5.143
 
